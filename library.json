@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-11-30T23:57Z",
+ "updated": "2026-12-03T13:03Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -20,6 +20,13 @@
    "name": "Hikayeler",
    "emoji": "📖",
    "order": 3
+  },
+  {
+   "id": "gizemli-dunya",
+   "name": "Gizemli Dünya",
+   "emoji": "🕵️",
+   "order": 4,
+   "note": "Her bölümün cevabı bir sonraki bölümde: #1’den sırayla yayınla."
   }
  ],
  "items": [
@@ -1784,6 +1791,54 @@
    "dur": 27.3,
    "video": "videos/ters-kose/ters_kose_10.mp4",
    "img": "thumbs/ters-kose/ters_kose_10.jpg"
+  },
+  {
+   "cat": "gizemli-dunya",
+   "n": 1,
+   "title": "Pusulayı Kim Çaldı? 🕵️ Şifreyi çözen hırsızı bulur | Gizemli Dünya #1",
+   "desc": "Gece sağanak yağmurda saatçinin kasası açıldı, gümüş pusula çalındı. Kasanın şifresi bir bulmacaydı: aynadaki saatin GERÇEK saati. Kasa ilk denemede açıldı ve üç şüphelinin cebinden birer şifre çıktı. Bulmacayı çöz, hırsızı bul!\n\nCevabını yoruma yaz 👇 Doğru cevap bir sonraki bölümde!\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#gizemlidünya #zekasorusu #dedektif #gizem #bulmaca #aynasaati #mantıksorusu #shorts #nutzdevgames",
+   "tags": "gizemli dünya, gizem dosyası, zeka sorusu, dedektif sorusu, hırsız kim, ayna saati sorusu, aynadaki saat, mantık sorusu, bulmaca, gizem hikayesi, beyin jimnastiği, IQ testi, nutz dev games, shorts",
+   "insta": "🕵️ Pusulayı kim çaldı?\n\nGece sağanak yağmurda saatçinin kasası açıldı, gümüş pusula çalındı. Kasanın şifresi bir bulmacaydı: aynadaki saatin GERÇEK saati. Kasa ilk denemede açıldı ve üç şüphelinin cebinden birer şifre çıktı. Bulmacayı çöz, hırsızı bul!\n\nCevabını yorumlara yaz 👇 Doğru cevap bir sonraki bölümde!\nDedektif arkadaşını etiketle 🔍\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#gizemlidünya #zekasorusu #dedektif #gizem #bulmaca #aynasaati #mantıksorusu #nutzdevgames #reels #keşfet",
+   "tiktok": "🕵️ Pusulayı kim çaldı? Şifreyi çözen hırsızı bulur!\nKasanın şifresi: aynadaki saatin gerçek saati ⏰ Cevabını yorumlara yaz, doğrusu bir sonraki bölümde 👇\n\n#gizemlidünya #zekasorusu #dedektif #gizem #bulmaca #aynasaati #keşfet #fyp #nutzdevgames",
+   "yt_h": [
+    "#gizemlidünya",
+    "#zekasorusu",
+    "#dedektif",
+    "#gizem",
+    "#bulmaca",
+    "#aynasaati",
+    "#mantıksorusu",
+    "#shorts",
+    "#nutzdevgames"
+   ],
+   "ig_h": [
+    "#gizemlidünya",
+    "#zekasorusu",
+    "#dedektif",
+    "#gizem",
+    "#bulmaca",
+    "#aynasaati",
+    "#mantıksorusu",
+    "#nutzdevgames",
+    "#reels",
+    "#keşfet"
+   ],
+   "tk_h": [
+    "#gizemlidünya",
+    "#zekasorusu",
+    "#dedektif",
+    "#gizem",
+    "#bulmaca",
+    "#aynasaati",
+    "#keşfet",
+    "#fyp",
+    "#nutzdevgames"
+   ],
+   "plan": "",
+   "voice": "Şifreyi çözen hırsızı bulur. Bu bir zeka sorusu!\nGece saat 10'da sağanak yağmur başladı. 22:30'da kasa açıldı, gümüş pusula çalındı.\nKasanın şifresi bir bulmacaydı: aynadaki saatin gerçek saati. Kasa ilk denemede açıldı, yani hırsız bu bulmacayı çözmüş!\nÜç şüphelinin cebinden birer şifre çıktı.\nBekçi: \"Bütün gece dışarıda nöbet tuttum.\"\nKurye: \"Paketi 22:45'te bıraktım, içeri girmedim.\"\nÇırak: \"Üst katta uyuyordum, hiçbir şey duymadım.\"\nPusulayı kim çaldı? Cevabını yoruma yaz, cevap bir sonraki videoda!",
+   "dur": 37.7,
+   "video": "videos/gizemli-dunya/gizemli_dunya_1.mp4",
+   "img": "thumbs/gizemli-dunya/gizemli_dunya_1.jpg"
   }
  ]
 }
