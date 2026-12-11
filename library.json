@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:30Z",
+ "updated": "2026-12-11T00:35Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1906,7 +1906,7 @@
     "#nutzdevgames"
    ],
    "plan": "18 Aralık Cum · 19:30",
-   "voice": "Bunu 10 saniyede çözebilir misin? Dünden önceki gün Pazar'dı. Peki yarından sonraki gün hangi gün?\nHazır mısın? Başla!\n10… 9… 8… 7… 6… 5… 4… 3… 2… 1… Süre doldu!\nCevap: Perşembe! Dünden önceki gün Pazar'sa dün Pazartesi, bugün Salı, yarın Çarşamba. Yarından sonraki gün de Perşembe!\nDoğru bildin mi? Yorumlara yaz!",
+   "voice": "Bunu 10 saniyede çözebilir misin? Dünden önceki gün Pazar'dı. Peki yarından sonraki gün hangi gün?\nHazır mısın? Başla!\n3… 2… 1… Süre doldu!\nCevap: Perşembe! Dünden önceki gün Pazar'sa dün Pazartesi, bugün Salı, yarın Çarşamba. Yarından sonraki gün de Perşembe!\nDoğru bildin mi? Yorumlara yaz!",
    "dur": 45.0,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_23.mp4",
@@ -1964,7 +1964,7 @@
     "#nutzdevgames"
    ],
    "plan": "19 Aralık Cmt · 19:30",
-   "voice": "Bunu 10 saniyede çözebilir misin? Elif'in 4 erkek kardeşi var. Her erkek kardeşin de 1 kız kardeşi var. Ailede kaç çocuk var?\nHazır mısın? Başla!\n10… 9… 8… 7… 6… 5… 4… 3… 2… 1… Süre doldu!\nCevap: 5 çocuk! Erkeklerin tek kız kardeşi Elif'in kendisi. 4 erkek artı Elif, toplam 5 çocuk. 8 diyenler tuzağa düştü!\nDoğru bildin mi? Yorumlara yaz!",
+   "voice": "Bunu 10 saniyede çözebilir misin? Elif'in 4 erkek kardeşi var. Her erkek kardeşin de 1 kız kardeşi var. Ailede kaç çocuk var?\nHazır mısın? Başla!\n3… 2… 1… Süre doldu!\nCevap: 5 çocuk! Erkeklerin tek kız kardeşi Elif'in kendisi. 4 erkek artı Elif, toplam 5 çocuk. 8 diyenler tuzağa düştü!\nDoğru bildin mi? Yorumlara yaz!",
    "dur": 45.0,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_24.mp4",
@@ -2022,7 +2022,7 @@
     "#nutzdevgames"
    ],
    "plan": "20 Aralık Paz · 19:30",
-   "voice": "Bunu 10 saniyede çözebilir misin? 1'den 100'e kadar bütün sayıları tek tek yazıyorsun. Kaç tane 9 rakamı yazarsın?\nHazır mısın? Başla!\n10… 9… 8… 7… 6… 5… 4… 3… 2… 1… Süre doldu!\nCevap: 20 tane! Birler basamağında 9, 19, 29 diye 99'a kadar 10 tane. Onlar basamağında 90'dan 99'a 10 tane daha. 99'da iki tane 9 var, toplam 20!\nDoğru bildin mi? Yorumlara yaz!",
+   "voice": "Bunu 10 saniyede çözebilir misin? 1'den 100'e kadar bütün sayıları tek tek yazıyorsun. Kaç tane 9 rakamı yazarsın?\nHazır mısın? Başla!\n3… 2… 1… Süre doldu!\nCevap: 20 tane! Birler basamağında 9, 19, 29 diye 99'a kadar 10 tane. Onlar basamağında 90'dan 99'a 10 tane daha. 99'da iki tane 9 var, toplam 20!\nDoğru bildin mi? Yorumlara yaz!",
    "dur": 45.0,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_25.mp4",
