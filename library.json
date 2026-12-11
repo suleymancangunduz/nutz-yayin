@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-11T00:35Z",
+ "updated": "2026-12-11T00:45Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1965,7 +1965,7 @@
    ],
    "plan": "19 Aralık Cmt · 19:30",
    "voice": "Bunu 10 saniyede çözebilir misin? Elif'in 4 erkek kardeşi var. Her erkek kardeşin de 1 kız kardeşi var. Ailede kaç çocuk var?\nHazır mısın? Başla!\n3… 2… 1… Süre doldu!\nCevap: 5 çocuk! Erkeklerin tek kız kardeşi Elif'in kendisi. 4 erkek artı Elif, toplam 5 çocuk. 8 diyenler tuzağa düştü!\nDoğru bildin mi? Yorumlara yaz!",
-   "dur": 45.0,
+   "dur": 45.1,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_24.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_24_kucuk_resim.jpg"
@@ -2023,7 +2023,7 @@
    ],
    "plan": "20 Aralık Paz · 19:30",
    "voice": "Bunu 10 saniyede çözebilir misin? 1'den 100'e kadar bütün sayıları tek tek yazıyorsun. Kaç tane 9 rakamı yazarsın?\nHazır mısın? Başla!\n3… 2… 1… Süre doldu!\nCevap: 20 tane! Birler basamağında 9, 19, 29 diye 99'a kadar 10 tane. Onlar basamağında 90'dan 99'a 10 tane daha. 99'da iki tane 9 var, toplam 20!\nDoğru bildin mi? Yorumlara yaz!",
-   "dur": 45.0,
+   "dur": 49.1,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_25.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_25_kucuk_resim.jpg"
