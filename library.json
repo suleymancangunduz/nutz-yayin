@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-03T13:03Z",
+ "updated": "2026-12-11T00:10Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -27,6 +27,20 @@
    "emoji": "🕵️",
    "order": 4,
    "note": "Her bölümün cevabı bir sonraki bölümde: #1’den sırayla yayınla."
+  },
+  {
+   "id": "oyun-tanitim",
+   "name": "Oyun Tanıtım",
+   "emoji": "🎮",
+   "order": 5,
+   "note": "Nutz oyunlarının tanıtım videoları."
+  },
+  {
+   "id": "0317-kayip-hafiza",
+   "name": "03:17 Kayıp Hafıza",
+   "emoji": "🕒",
+   "order": 6,
+   "note": "Her bölüm A/B oylamasıyla biter: yalnızca kazanan dalı sırayla yayınla."
   }
  ],
  "items": [
