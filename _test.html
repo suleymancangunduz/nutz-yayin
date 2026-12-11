@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nutz Yayın</title>
+<style>
+:root{--bg:#17183F;--card:#22235A;--line:#34367A;--yel:#FFCD3C;--org:#FF8032;--grn:#2FCB7E;--txt:#FFFFFF;--mut:#CFCBF5}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--txt);font-family:"Segoe UI",Poppins,system-ui,sans-serif}
+header{position:sticky;top:0;z-index:5;background:rgba(23,24,63,.96);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);padding:16px 28px;display:flex;align-items:center;gap:18px;flex-wrap:wrap}
+h1{margin:0;font-size:22px;font-weight:800}
+h1 b{color:var(--yel)}
+.stat{color:var(--mut);font-size:14px}
+.filters{margin-left:auto;display:flex;gap:8px}
+.filters button{background:transparent;border:1px solid var(--line);color:var(--mut);padding:8px 14px;border-radius:999px;cursor:pointer;font:inherit;font-size:14px}
+.filters button.on{background:var(--yel);color:var(--bg);border-color:var(--yel);font-weight:700}
+main{max-width:1200px;margin:0 auto;padding:24px 20px 60px;display:grid;gap:20px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px;display:grid;grid-template-columns:400px minmax(0,1fr);gap:22px}
+.media{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-content:start}
+.media img,.media video{width:100%;aspect-ratio:9/16;border-radius:12px;display:block;border:1px solid var(--line);background:#000;object-fit:cover}
+.cap{font-size:12px;letter-spacing:.06em;color:var(--mut);margin-bottom:6px}
+.dl{display:block;width:100%;margin-top:8px;background:var(--org);color:#fff;border:0;padding:12px 6px;border-radius:12px;font:inherit;font-weight:700;font-size:14px;cursor:pointer;min-height:44px}
+.dl[disabled]{opacity:.6}
+.share{display:block;width:100%;margin-top:14px;border:0;border-radius:14px;padding:15px;font:inherit;font-size:17px;font-weight:800;color:#fff;cursor:pointer;min-height:52px}
+.share.yt{background:#E53935}.share.ig{background:linear-gradient(90deg,#F58529,#DD2A7B,#8134AF)}.share.tk{background:#111;border:2px solid #25F4EE;box-shadow:3px 3px 0 #FE2C55}
+.sharenote{font-size:13px;color:var(--mut);margin-top:6px;text-align:center}
+.hint{font-size:12px;color:var(--mut);margin-top:6px;line-height:1.35}
+.card.done{opacity:.55}
+.thumb img{cursor:zoom-in}
+.top{display:flex;align-items:center;gap:12px;margin-bottom:8px}
+.num{background:var(--yel);color:var(--bg);font-weight:800;border-radius:999px;padding:3px 12px;font-size:13px}
+.num.hard{background:var(--org);color:#fff}
+.plan{color:var(--yel);font-weight:700;font-size:14px}
+label.chk{margin-left:auto;color:var(--mut);font-size:14px;display:flex;gap:6px;align-items:center;cursor:pointer}
+.field{margin-top:12px}
+.lab{display:flex;justify-content:space-between;align-items:center;font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);margin-bottom:5px}
+.box{background:#15163A;border:1px solid var(--line);border-radius:10px;padding:10px 12px;white-space:pre-wrap;font-size:14.5px;line-height:1.45;max-height:150px;overflow:auto}
+.title .box{font-size:18px;font-weight:700}
+.cp{background:transparent;border:1px solid var(--line);color:var(--txt);border-radius:8px;padding:4px 12px;cursor:pointer;font:inherit;font-size:12px;text-transform:none;letter-spacing:0}
+.cp:hover{border-color:var(--yel);color:var(--yel)}
+.cp.ok{background:var(--grn);border-color:var(--grn);color:#fff}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.tabs{display:flex;gap:6px;margin-top:14px;border-bottom:1px solid var(--line)}
+.tabs button{background:transparent;border:0;border-bottom:3px solid transparent;color:var(--mut);padding:8px 14px;font:inherit;font-weight:700;cursor:pointer}
+.tabs button.on{color:var(--yel);border-bottom-color:var(--yel)}
+.pane{display:none}.pane.on{display:block}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.chip{background:#15163A;border:1px solid var(--line);color:var(--txt);border-radius:999px;padding:6px 12px;font:inherit;font-size:14px;cursor:pointer}
+.chip:hover{border-color:var(--yel);color:var(--yel)}
+.chip.ok{background:var(--grn);border-color:var(--grn);color:#fff}
+.cats{display:flex;flex-wrap:wrap;gap:8px;padding:12px 20px 0;max-width:1200px;margin:0 auto}
+.cats button{flex:none;background:var(--card);border:1px solid var(--line);color:var(--mut);border-radius:14px;padding:10px 16px;font:inherit;font-weight:700;font-size:15px;cursor:pointer;min-height:44px}
+.cats button.on{background:var(--yel);border-color:var(--yel);color:var(--bg)}
+.cats button em{font-style:normal;font-weight:600;opacity:.75;margin-left:6px;font-size:13px}
+.note{max-width:1200px;margin:8px auto 0;padding:0 20px;color:var(--org);font-size:14px;font-weight:700}
+.note:empty{display:none}
+.empty{color:var(--mut);text-align:center;padding:40px 10px}
+#zoom{position:fixed;inset:0;background:rgba(0,0,0,.85);display:none;align-items:center;justify-content:center;z-index:9;cursor:zoom-out}
+#zoom img{max-height:94vh;border-radius:14px}
+@media (max-width:900px){.card{grid-template-columns:minmax(0,1fr)}.two{grid-template-columns:minmax(0,1fr)}}
+@media (max-width:600px){header{padding:12px 14px;gap:8px}h1{font-size:19px}.filters{margin-left:0;width:100%;overflow-x:auto}.filters button{flex:none;min-height:40px}main{padding:14px 10px 40px;gap:14px}.card{padding:12px}.box{font-size:15px;max-height:220px}.cp{min-height:36px;padding:6px 14px}.chip{min-height:38px}.tabs button{flex:1;min-height:44px}.cats{padding:10px 10px 0;gap:6px}.cats button{padding:8px 12px;font-size:14px;min-height:40px}}
+</style>
+</head>
+<body>
+<header>
+  <h1><b>Nutz</b> · Yayın</h1>
+  <button class="cp" id="reload">↻ Yenile</button>
+  <span class="stat" id="stat"></span>
+  <div class="filters"><button data-f="all">Tümü</button><button data-f="todo" class="on">Yayınlanmayanlar</button><button data-f="done">Yayınlananlar</button></div>
+</header>
+<nav class="cats" id="cats"></nav>
+<p class="note" id="note"></p>
+<main id="list"><p class="stat">Kütüphane yükleniyor…</p></main>
+<div id="zoom"><img alt=""></div>
+<script>
+// Kütüphane: Claude yeni video ekledikçe bu adresteki library.json güncellenir, uygulama kendiliğinden gösterir.
+const LIB_BASE = "http://127.0.0.1:8765/";
+const LIB_CACHE = "nutz_lib_cache";
+let LIB = { categories: [], items: [] };
+let DATA = [];
+let cat = null;
+try { cat = localStorage.getItem("nutz_cat"); } catch (e) {}
+const KEY = "nutz_done";
+let done = {};
+try { done = JSON.parse(localStorage.getItem(KEY) || "{}"); } catch (e) {}
+// eski Zeka Soruları uygulamasındaki işaretleri taşı
+try { const old = JSON.parse(localStorage.getItem("nutz_zq_done") || "null") || {1:true,2:true,3:true,4:true}; Object.keys(old).forEach(n => { if (!("zeka-sorulari:" + n in done)) done["zeka-sorulari:" + n] = old[n]; }); } catch (e) {}
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} };
+const kid = it => it.cat + ":" + it.n;
+const url = p => /^https?:/.test(p) ? p : LIB_BASE + p;
+let filter = "todo";
+const esc = s => String(s == null ? "" : s).replace(/[&<>"]/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+function setLib(lib) {
+  if (!lib || !Array.isArray(lib.categories)) return;
+  LIB = lib;
+  LIB.categories.sort((a, b) => (a.order || 99) - (b.order || 99));
+  if (!cat || !LIB.categories.some(c => c.id === cat)) cat = LIB.categories.length ? LIB.categories[0].id : null;
+  renderCats(); render();
+}
+async function loadLib(manual) {
+  const r = document.getElementById("reload");
+  if (manual) r.textContent = "Yenileniyor…";
+  try {
+    const res = await fetch(LIB_BASE + "library.json?t=" + Date.now(), { cache: "no-store" });
+    if (!res.ok) throw new Error(res.status);
+    const lib = await res.json();
+    try { localStorage.setItem(LIB_CACHE, JSON.stringify(lib)); } catch (e) {}
+    setLib(lib);
+    if (manual) r.textContent = "Güncel ✓";
+  } catch (e) {
+    if (!LIB.items.length) document.getElementById("list").innerHTML = '<p class="empty">Kütüphaneye ulaşılamadı. İnternet bağlantını kontrol edip "Yenile"ye bas.</p>';
+    if (manual) r.textContent = "Bağlantı yok";
+  }
+  if (manual) setTimeout(() => r.textContent = "↻ Yenile", 1800);
+}
+function renderCats() {
+  const N = document.getElementById("cats");
+  N.innerHTML = LIB.categories.map(c => { const all = LIB.items.filter(i => i.cat === c.id); const left = all.filter(i => !done[kid(i)]).length; return `<button data-c="${esc(c.id)}" class="${c.id === cat ? "on" : ""}">${esc(c.emoji || "")} ${esc(c.name)}<em>${all.length ? left + " bekliyor" : "yakında"}</em></button>`; }).join("");
+  const c = LIB.categories.find(x => x.id === cat);
+  document.getElementById("note").textContent = c && c.note ? c.note : "";
+}
+function field(label, key, it, cls = "") {
+  return `<div class="field ${cls}"><div class="lab">${label}<button class="cp" data-id="${esc(kid(it))}" data-k="${key}">Kopyala</button></div><div class="box">${esc(it[key])}</div></div>`;
+}
+function chips(label, key, it) {
+  return `<div class="field"><div class="lab">${label}<button class="cp" data-id="${esc(kid(it))}" data-k="${key}">Hepsini kopyala</button></div><div class="chips">${(it[key] || []).map(h => `<button class="chip">${esc(h)}</button>`).join("")}</div></div>`;
+}
+async function copy(txt) {
+  if (window.Android) { Android.copy(txt); return; }
+  try { await navigator.clipboard.writeText(txt); }
+  catch (err) { const t = document.createElement("textarea"); t.value = txt; document.body.appendChild(t); t.select(); document.execCommand("copy"); t.remove(); }
+}
+const tabState = {};
+const BLOBS = {};
+async function getVideoFile(it) {
+  if (!BLOBS[kid(it)]) {
+    const b = await (await fetch(url(it.video))).blob();
+    BLOBS[kid(it)] = new File([b], it.video.split("/").pop(), { type: "video/mp4" });
+  }
+  return BLOBS[kid(it)];
+}
+const canShareFiles = () => { try { return !!(navigator.canShare && navigator.canShare({ files: [new File([""], "a.mp4", { type: "video/mp4" })] })); } catch (e) { return false; } };
+async function webShare(btn, it, text) {
+  const label = btn.dataset.label || (btn.dataset.label = btn.textContent);
+  await copy(text);
+  if (!canShareFiles()) { btn.textContent = "Metin kopyalandı · videoyu \"Videoyu kaydet\" ile indir"; setTimeout(() => btn.textContent = label, 3000); return; }
+  const ready = !!BLOBS[kid(it)];
+  let file;
+  try { if (!ready) btn.textContent = "Video hazırlanıyor…"; file = await getVideoFile(it); }
+  catch (e) { btn.textContent = "Video yüklenemedi"; setTimeout(() => btn.textContent = label, 2500); return; }
+  try {
+    await navigator.share({ files: [file], title: it.title, text });
+    btn.textContent = "Paylaşıldı ✓ · açıklama panoda";
+  } catch (e) {
+    if (e && e.name === "AbortError") btn.textContent = label;
+    else btn.textContent = "Hazır · paylaşmak için tekrar dokun";
+  }
+  setTimeout(() => { if (btn.textContent !== label) btn.textContent = label; }, 4000);
+}
+function render() {
+  const L = document.getElementById("list"); L.innerHTML = "";
+  DATA = LIB.items.filter(i => i.cat === cat).sort((a, b) => a.n - b.n);
+  const C = LIB.categories.find(x => x.id === cat) || { name: "" };
+  let c = 0;
+  if (!LIB.categories.length) { L.innerHTML = '<p class="empty">Kütüphaneye henüz ulaşılamadı. İnternet bağlantını kontrol edip "Yenile"ye bas.</p>'; document.getElementById("stat").textContent = ""; return; }
+  if (!DATA.length) L.innerHTML = '<p class="empty">Bu kategoride henüz video yok. Claude ile yeni bir video kararlaştırdığında burada görünecek.</p>';
+  DATA.forEach(it => {
+    const k = kid(it), dn = !!done[k];
+    if (dn) c++;
+    if (filter === "todo" && dn) return;
+    if (filter === "done" && !dn) return;
+    const fn = it.video.split("/").pop(), tn = it.img.split("/").pop();
+    const d = document.createElement("section");
+    d.className = "card" + (dn ? " done" : "");
+    d.innerHTML = `<div class="media"><div class="thumb"><div class="cap">Küçük resim</div><img src="${esc(url(it.img))}" loading="lazy" alt="${esc(C.name)} #${it.n} küçük resim"><button class="dl" data-src="${esc(url(it.img))}" data-fn="${esc(tn)}">Resmi kaydet</button></div><div><div class="cap">Video</div><video src="${esc(url(it.video))}" poster="${esc(url(it.img))}" controls preload="none" playsinline></video><button class="dl" data-src="${esc(url(it.video))}" data-fn="${esc(fn)}">Videoyu kaydet</button></div></div>
+      <div><div class="top"><span class="num">#${it.n}</span>${it.plan ? `<span class="plan">📅 ${esc(it.plan)}</span>` : ""}<label class="chk"><input type="checkbox" data-id="${esc(k)}" ${dn ? "checked" : ""}> Yayınlandı</label></div>
+      <div class="tabs"><button class="on" data-p="yt">YouTube</button><button data-p="ig">Instagram</button><button data-p="tk">TikTok</button></div>
+      <div class="pane on" data-p="yt"><button class="share yt" data-id="${esc(k)}" data-p="yt">▶ YouTube'da paylaş</button>${field("Başlık", "title", it, "title")}${field("Açıklama", "desc", it)}${field("Etiketler kutusu (virgüllü)", "tags", it)}${chips("Hashtag'ler · tıkla, tek tek kopyala", "yt_h", it)}</div>
+      <div class="pane" data-p="ig"><button class="share ig" data-id="${esc(k)}" data-p="ig">📸 Instagram'da paylaş</button>${field("Açıklama", "insta", it)}${chips("Hashtag'ler · tıkla, tek tek kopyala", "ig_h", it)}</div>
+      <div class="pane" data-p="tk"><button class="share tk" data-id="${esc(k)}" data-p="tk">🎵 TikTok'ta paylaş</button>${field("Açıklama", "tiktok", it)}${chips("Hashtag'ler · tıkla, tek tek kopyala", "tk_h", it)}</div>
+      ${it.voice ? `<details class="field"><summary class="lab">Seslendirme metni</summary>${field("Seslendirme", "voice", it)}</details>` : ""}</div>`;
+    L.appendChild(d);
+  });
+  document.getElementById("stat").textContent = DATA.length ? `${C.name}: ${c} / ${DATA.length} yayınlandı` : "";
+}
+const find = id => LIB.items.find(x => kid(x) === id);
+document.addEventListener("click", async e => {
+  const b = e.target.closest(".cp");
+  if (b) {
+    const it = find(b.dataset.id); let txt = it[b.dataset.k]; if (Array.isArray(txt)) txt = txt.join("\n");
+    await copy(txt); const old = b.textContent;
+    b.textContent = "Kopyalandı ✓"; b.classList.add("ok");
+    setTimeout(() => { b.textContent = old; b.classList.remove("ok"); }, 1400);
+  }
+  const g = e.target.closest(".dl");
+  if (g) {
+    const old = g.textContent; g.disabled = true; g.textContent = "Kaydediliyor…";
+    if (window.Android) { Android.saveUrl(g.dataset.src, g.dataset.fn, g.dataset.fn.endsWith(".mp4") ? "video/mp4" : "image/jpeg"); g.textContent = "Galeriye kaydedildi ✓"; }
+    else { const a = document.createElement("a"); a.href = g.dataset.src; a.download = g.dataset.fn; document.body.appendChild(a); a.click(); a.remove(); g.textContent = "İndiriliyor ✓"; }
+    setTimeout(() => { g.textContent = old; g.disabled = false; }, 1800);
+    return;
+  }
+  const sh = e.target.closest(".share");
+  if (sh) {
+    const it = find(sh.dataset.id); const p = sh.dataset.p;
+    const text = p === "yt" ? it.desc : p === "ig" ? it.insta : it.tiktok;
+    if (window.Android) { Android.shareUrl(p, url(it.video), it.video.split("/").pop(), text, it.title); return; }
+    await webShare(sh, it, text);
+    return;
+  }
+  const c = e.target.closest(".chip");
+  if (c) { await copy(c.textContent); c.classList.add("ok"); setTimeout(() => c.classList.remove("ok"), 1000); }
+  const tb = e.target.closest(".tabs button");
+  if (tb) { const it0 = find(tb.closest(".card").querySelector(".share").dataset.id); if (canShareFiles()) getVideoFile(it0).catch(() => {}); const card = tb.closest(".card"); card.querySelectorAll(".tabs button").forEach(x => x.classList.toggle("on", x === tb)); card.querySelectorAll(".pane").forEach(p => p.classList.toggle("on", p.dataset.p === tb.dataset.p)); }
+  const cb = e.target.closest(".cats button");
+  if (cb) { cat = cb.dataset.c; try { localStorage.setItem("nutz_cat", cat); } catch (er) {} renderCats(); render(); window.scrollTo(0, 0); return; }
+  if (e.target.id === "reload") { loadLib(true); return; }
+  const f = e.target.closest(".filters button");
+  if (f) { document.querySelectorAll(".filters button").forEach(x => x.classList.toggle("on", x === f)); filter = f.dataset.f; render(); }
+  if (e.target.matches(".thumb img")) { const z = document.getElementById("zoom"); z.querySelector("img").src = e.target.src; z.style.display = "flex"; }
+  if (e.target.closest("#zoom")) document.getElementById("zoom").style.display = "none";
+});
+document.addEventListener("change", e => {
+  if (e.target.matches("input[type=checkbox]")) { done[e.target.dataset.id] = e.target.checked; save(); renderCats(); render(); }
+});
+try { const c0 = JSON.parse(localStorage.getItem(LIB_CACHE) || "null"); if (c0) setLib(c0); } catch (e) {}
+loadLib(false);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) loadLib(false); });
+</script>
+</body>
+</html>
