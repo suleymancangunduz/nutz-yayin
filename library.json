@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-12T11:30Z",
+ "updated": "2026-12-14T10:25Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -19,7 +19,8 @@
    "id": "hikayeler",
    "name": "Hikayeler",
    "emoji": "📖",
-   "order": 3
+   "order": 3,
+   "note": "Son Sinyal: her bölüm A/B oylamasıyla biter, kazanan dalı sırayla yayınla."
   },
   {
    "id": "gizemli-dunya",
@@ -41,6 +42,19 @@
    "emoji": "🕒",
    "order": 6,
    "note": "Her bölüm A/B oylamasıyla biter: yalnızca kazanan dalı sırayla yayınla."
+  },
+  {
+   "id": "formulsuz-fizik",
+   "name": "Formülsüz Fizik",
+   "emoji": "⚛️",
+   "order": 7,
+   "note": "Soru ve cevap aynı videoda: sıra fark etmez."
+  },
+  {
+   "id": "bilimin-hikayesi",
+   "name": "Bilimin Hikâyesi",
+   "emoji": "🧪",
+   "order": 8
   }
  ],
  "items": [
@@ -1391,6 +1405,134 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_25.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_25_kucuk_resim.jpg"
+  },
+  {
+   "cat": "gizemli-dunya",
+   "n": 2,
+   "title": "Altınları Kim Aldı? ❄️ Karda tek iz | Gizemli Dünya #2 #gizem #zekasorusu",
+   "desc": "Önce geçen dosyanın cevabı: pusulayı BEKÇİ çaldı! Sonra yeni dosya: gece boyunca kar yağdı, sabah dağ evindeki kasadan altınlar kayboldu. Karda tek bir iz var ve üç şüpheliden biri yalan söylüyor.\n\nYalancı kim? Cevabını yoruma yaz 👇 Doğru cevap bir sonraki bölümde!\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#gizemlidünya #dedektif #bulmaca #kimyalansöylüyor #nutzdevgames",
+   "tags": "gizemli dünya, gizem dosyası, zeka sorusu, dedektif sorusu, kim yalan söylüyor, hırsız kim, karda ayak izi, mantık sorusu, bulmaca, gizem hikayesi, beyin jimnastiği, nutz dev games",
+   "insta": "🕵️ Geçen dosyanın cevabı: BEKÇİ! Aynadaki 08:20 gerçekte 03:40'tı ve bütün gece yağmurda olduğunu söylerken kupkuruydu.\n\nYeni dosya ❄️ Gece boyunca kar yağdı, sabah kasadaki altınlar yoktu. Karda tek bir iz var. Üç şüpheliden biri yalan söylüyor. Sence kim?\n\nCevabını yorumlara yaz 👇 Doğru cevap bir sonraki bölümde!\nDedektif arkadaşını etiketle 🔍\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n\n#gizemlidünya #zekasorusu #keşfet #gizem #bulmaca",
+   "tiktok": "🕵️ Geçen dosyanın cevabı: BEKÇİ! Yeni dosya: karda tek iz var, üç şüpheliden biri yalan söylüyor ❄️ Sence kim? Doğrusu bir sonraki bölümde 👇\n\n#gizemlidünya #zekasorusu #keşfet #fyp #gizem",
+   "yt_h": [
+    "#gizem",
+    "#zekasorusu"
+   ],
+   "ig_h": [
+    "#gizemlidünya",
+    "#zekasorusu",
+    "#keşfet",
+    "#gizem",
+    "#bulmaca"
+   ],
+   "tk_h": [
+    "#gizemlidünya",
+    "#zekasorusu",
+    "#keşfet",
+    "#fyp",
+    "#gizem"
+   ],
+   "plan": "",
+   "voice": "Geçen dosyanın cevabı: Bekçi!\nAynadaki 08:20, gerçekte 03:40'tı. Doğru şifre onun cebindeydi.\nÜstelik bütün gece yağmurda nöbet tuttuğunu söyledi ama kupkuruydu.\nŞimdi yeni dosya...\nGece boyunca kar yağdı. Sabah, kasadaki altınlar yoktu.\nİpuçları: Kar sabah 06.00'da durdu. Karda tek bir iz var: evden çıkıp geri dönen. Kasa içeriden açılmış, hırsız evden biri.\nÜç şüpheli var.\nAşçı Zeynep: \"Sabah 06.30'da odun almaya çıktım, sonra hep mutfaktaydım.\"\nMisafir Kerem: \"Bütün gece uyudum. Hiçbir ses duymadım.\"\nBahçıvan Rıza: \"Geceyi köydeki evimde geçirdim. Sabah 07.00'de yürüyerek geldim.\"\nBiri yalan söylüyor. Sence kim? Cevabını yorumlara yaz, çözüm bir sonraki videoda!",
+   "dur": 38.1,
+   "video": "videos/gizemli-dunya/gizemli_dunya_2.mp4",
+   "img": "thumbs/gizemli-dunya/gizemli_dunya_2.jpg"
+  },
+  {
+   "cat": "formulsuz-fizik",
+   "n": 1,
+   "title": "Hangisi önce düşer? ⚛️ Çoğu kişi yanlış biliyor | Formülsüz Fizik #1 #fizik #bilim",
+   "desc": "Aynı yükseklikten bir top yana fırlatılıyor, diğeri sadece bırakılıyor. Hangisi yere önce düşer? 5 saniye düşün, sonra animasyonla cevabı gör: yana doğru hız düşüşü değiştirmez!\n\nDoğru bildin mi? Yoruma yaz 👇 Her hafta formülsüz bir fizik sorusu için abone ol.\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#formülsüzfizik #yerçekimi #bilimselgerçekler #bunubiliyormuydun #nutzdevgames",
+   "tags": "formülsüz fizik, fizik sorusu, yerçekimi, serbest düşme, yatay atış, hangisi önce düşer, bilim, basit fizik, bunu biliyor muydun, eğlenceli bilim, nutz dev games",
+   "insta": "⚛️ Biri fırlatılıyor, biri bırakılıyor. Hangisi yere önce düşer?\n\nÇoğu kişi fırlatılanın daha geç düştüğünü sanıyor. Cevap videoda: ikisi AYNI ANDA yere değer! Yana doğru hız, düşüşü değiştirmez.\n\nİlk tahminin neydi? Yorumlara yaz 👇\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n\n#formülsüzfizik #fizik #keşfet #bilim #yerçekimi",
+   "tiktok": "⚛️ Biri fırlatılıyor, biri bırakılıyor. Hangisi önce düşer? Cevap seni şaşırtabilir 👀\n\n#fizik #bilim #keşfet #fyp #formülsüzfizik",
+   "yt_h": [
+    "#fizik",
+    "#bilim"
+   ],
+   "ig_h": [
+    "#formülsüzfizik",
+    "#fizik",
+    "#keşfet",
+    "#bilim",
+    "#yerçekimi"
+   ],
+   "tk_h": [
+    "#fizik",
+    "#bilim",
+    "#keşfet",
+    "#fyp",
+    "#formülsüzfizik"
+   ],
+   "plan": "",
+   "voice": "Bunu çoğu kişi yanlış biliyor.\nAynı yükseklikten A fırlatılıyor, B bırakılıyor. Hangisi yere önce düşer?\nA önce mi, B önce mi, yoksa aynı anda mı? 5, 4, 3, 2, 1...\nİzle... Aynı anda!\nYana doğru hız, düşüşü değiştirmez. Yerçekimi ikisini de aynı şekilde aşağı çeker.\nKesikli çizgilere bak: her an aynı yükseklikteler.",
+   "dur": 25.5,
+   "video": "videos/formulsuz-fizik/formulsuz_fizik_1.mp4",
+   "img": "thumbs/formulsuz-fizik/formulsuz_fizik_1.jpg"
+  },
+  {
+   "cat": "bilimin-hikayesi",
+   "n": 1,
+   "title": "Dağınık bir masa milyonlarca hayat kurtardı 🧪 | Bilimin Hikâyesi #1 #bilim #penisilin",
+   "desc": "1928, Londra. Alexander Fleming laboratuvarını dağınık bırakıp tatile gitti. Döndüğünde bir kapta küf üremişti ve küfün çevresindeki bakteriler ölmüştü. Penisilinin kazayla başlayan hikâyesi.\n\nBaşka hangi kazara keşfi merak ediyorsun? Yoruma yaz 👇\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#bilimtarihi #fleming #keşif #bunubiliyormuydun #nutzdevgames",
+   "tags": "bilimin hikayesi, penisilin, alexander fleming, antibiyotik, bilim tarihi, kazara keşifler, 1928, nobel ödülü, bilim, bunu biliyor muydun, nutz dev games",
+   "insta": "🧪 1928, Londra. Bir bilim insanı laboratuvarını dağınık bırakıp tatile gitti...\n\nDöndüğünde bir kapta küf üremişti ve küfün çevresindeki bakteriler ölmüştü. Bu kaza, penisilinin keşfiydi.\n\nBaşka hangi kazara keşfi anlatalım? Yorumlara yaz 👇\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n\n#bilimtarihi #bilim #keşfet #penisilin #bunubiliyormuydun",
+   "tiktok": "🧪 Dağınık bir masa milyonlarca hayat kurtardı. Penisilinin kazayla başlayan hikâyesi 👇\n\n#bilim #bilimtarihi #keşfet #fyp #penisilin",
+   "yt_h": [
+    "#bilim",
+    "#penisilin"
+   ],
+   "ig_h": [
+    "#bilimtarihi",
+    "#bilim",
+    "#keşfet",
+    "#penisilin",
+    "#bunubiliyormuydun"
+   ],
+   "tk_h": [
+    "#bilim",
+    "#bilimtarihi",
+    "#keşfet",
+    "#fyp",
+    "#penisilin"
+   ],
+   "plan": "",
+   "voice": "1928, Londra. Bir bilim insanı laboratuvarını dağınık bırakıp tatile gitti.\nDöndüğünde kaplardan birinde küf üremişti.\nAma asıl tuhaf olan başka bir şeydi...\nKüfün çevresindeki bakteriler ölmüştü.\nBilim insanı Alexander Fleming, bu maddeye penisilin adını verdi.\nSonrası... 1928: Küfün bakteri öldürdüğü fark edildi. 1941: Penisilin ilk kez bir hastada denendi. 1945: Nobel Ödülü; Fleming, Florey ve Chain.\nBazen en büyük keşifler bir kazayla başlar.",
+   "dur": 31.4,
+   "video": "videos/bilimin-hikayesi/bilimin_hikayesi_1.mp4",
+   "img": "thumbs/bilimin-hikayesi/bilimin_hikayesi_1.jpg"
+  },
+  {
+   "cat": "hikayeler",
+   "n": 1,
+   "title": "Kendinden gelen mesaj 📡 | Son Sinyal · Bölüm 1 #bilimkurgu #hikaye",
+   "desc": "Yıl 2187. Keşif gemisi ARDA Dünya'ya dönüyor ve uyanık tek kişi mühendis Defne. Dünya'dan gelen bir sinyal var. Mesajı gönderen... kendisi. Ve mesajın tarihi 3 gün sonrası.\n\nSen olsan ne yapardın? A: Rotayı değiştir, B: Dünya'ya dönmeye devam. Yoruma yaz 👇 Bölüm 2'yi yorumlar belirleyecek!\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#sonsinyal #uzay #interaktifhikaye #gizem #nutzdevgames",
+   "tags": "son sinyal, bilimkurgu, bilimkurgu hikayesi, uzay hikayesi, interaktif hikaye, sen seç, gizem, zaman yolculuğu, türkçe bilimkurgu, animasyon hikaye, nutz dev games",
+   "insta": "📡 Yıl 2187. Dünya'ya dönen ARDA gemisinde uyanık tek kişi var: Defne.\n\nDünya'dan bir sinyal geliyor. Mesajı gönderen... kendisi. \"Dünya'ya dönme. Kapıyı açma.\" Mesajın tarihi: 3 gün sonrası.\n\nSen olsan ne yapardın?\nA: Rotayı değiştir\nB: Dünya'ya dönmeye devam\nYorumlara yaz 👇 Bölüm 2'yi siz seçeceksiniz!\n\n🎮 Daha fazla zeka oyunu: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n\n#bilimkurgu #hikaye #keşfet #sonsinyal #uzay",
+   "tiktok": "📡 Mesajı gönderen kendisiydi... ve tarih 3 gün sonrası. A mı B mi? Bölüm 2'yi yorumlar seçecek 👇\n\n#bilimkurgu #hikaye #keşfet #fyp #sonsinyal",
+   "yt_h": [
+    "#bilimkurgu",
+    "#hikaye"
+   ],
+   "ig_h": [
+    "#bilimkurgu",
+    "#hikaye",
+    "#keşfet",
+    "#sonsinyal",
+    "#uzay"
+   ],
+   "tk_h": [
+    "#bilimkurgu",
+    "#hikaye",
+    "#keşfet",
+    "#fyp",
+    "#sonsinyal"
+   ],
+   "plan": "",
+   "voice": "Yıl 2187. Keşif gemisi ARDA, Dünya'ya dönüş yolunda.\nMürettebat uykuda. Uyanık tek kişi: mühendis Defne.\nGelen sinyal. Kaynak: Dünya. Gönderen: Defne Aras... Bu benim adım.\nMesajı gönderen... kendisiydi.\nMesaj: \"Defne, Dünya'ya dönme. Ne olursa olsun, kapıyı açma.\"\nMesajın tarihi: 3 gün sonrası.\nSen olsan ne yapardın? A: Rotayı değiştir. B: Dünya'ya dönmeye devam. Bölüm 2'yi yorumlar belirleyecek.",
+   "dur": 31.2,
+   "video": "videos/hikayeler/son_sinyal_1.mp4",
+   "img": "thumbs/hikayeler/son_sinyal_1.jpg"
   }
  ]
 }
