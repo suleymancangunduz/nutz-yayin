@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T01:50Z",
+ "updated": "2026-12-15T01:55Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1748,7 +1748,7 @@
    "plan": "Cevap: SIR (mors) · Gizemli Dünya · Seslendirildi",
    "voice": "Bir mesaj var.\n(Işık mors koduyla yanıp sönüyor)\nÇözebilen var mı? Cevabı yorumlara yaz. Tekrar izle, dikkatli bak.",
    "dur": 20.1,
-   "video": "videos/gizemli-dunya/gizem_mors_sesli.mp4",
+   "video": "videos/gizemli-dunya/gizem_mors_bip.mp4",
    "img": "thumbs/gizemli-dunya/gizem_mors.jpg"
   },
   {
