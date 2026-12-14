@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T01:40Z",
+ "updated": "2026-12-15T01:50Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1709,10 +1709,10 @@
     "#fyp",
     "#zekasorusu"
    ],
-   "plan": "Tanıtım · Ters Köşe",
+   "plan": "Tanıtım · Ters Köşe · Seslendirildi",
    "voice": "Kolay görünecek.\nDeğil.\nCevabı bildiğini düşüneceksin.\nBilmiyorsun.\nİlk aklına gelen cevap...\nhep yanlış.\nTers Köşe. Her bölümde yeni bir tuzak. Çok yakında.",
-   "dur": 16.0,
-   "video": "videos/ters-kose/ters_kose_tanitim_v2.mp4",
+   "dur": 16.5,
+   "video": "videos/ters-kose/ters_kose_tanitim_sesli.mp4",
    "img": "thumbs/ters-kose/ters_kose_tanitim_v2.jpg"
   },
   {
