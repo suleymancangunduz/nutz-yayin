@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T14:45Z",
+ "updated": "2026-12-14T14:55Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1710,11 +1710,11 @@
   {
    "cat": "ters-kose",
    "n": 0,
-   "title": "Mart mı dedin? 👀 Ters Köşe geliyor #terskoşe #tuzaksoru",
-   "desc": "Ayşe'nin annesinin 3 çocuğu var: Ocak, Şubat ve...? 3 saniyen var! 👀 Mart mı dedin? Ters köşe oldun. Yeni seri Ters Köşe'de ilk aklına gelen cevap hep yanlış olacak.\n\nHer bölümde yeni bir tuzak, cevap bir sonraki bölümde. Kaçırmamak için abone ol!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#zekasorusu #yeniseri #çokyakında #nutzdevgames #shorts",
+   "title": "Kolay görünecek. Değil. 👀 Ters Köşe geliyor #terskoşe #yeniseri",
+   "desc": "Kolay görünecek. Değil. Cevabı bildiğini düşüneceksin. Bilmiyorsun. İlk aklına gelen cevap... hep yanlış. 👀 Yeni seri Ters Köşe çok yakında!\n\nHer bölümde yeni bir tuzak, cevap bir sonraki bölümde. Kaçırmamak için abone ol!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#tuzaksoru #zekasorusu #çokyakında #nutzdevgames #shorts",
    "tags": "ters köşe, tuzak soru, zeka sorusu, mantık sorusu, ilk cevabın yanlış, yeni seri, nutz dev games, bilmece",
-   "insta": "Ayşe'nin annesinin 3 çocuğu var: Ocak, Şubat ve...? 3 saniyen var! 👀 Mart mı dedin? Ters köşe oldun. Yeni seri Ters Köşe'de ilk aklına gelen cevap hep yanlış olacak.\n\nTakip et, ilk bölümü kaçırma! 🔔\n\n#terskoşe #tuzaksoru #keşfet #zekasorusu #yeniseri",
-   "tiktok": "Mart mı dedin? 👀 Ters köşe oldun! Yeni seri geliyor.\n\n#terskoşe #tuzaksoru #keşfet #fyp #zekasorusu",
+   "insta": "Kolay görünecek. Değil. Cevabı bildiğini düşüneceksin. Bilmiyorsun. İlk aklına gelen cevap... hep yanlış. 👀 Yeni seri Ters Köşe çok yakında!\n\nTakip et, ilk bölümü kaçırma! 🔔\n\n#terskoşe #tuzaksoru #keşfet #zekasorusu #yeniseri",
+   "tiktok": "Kolay görünecek. Değil. 👀 Ters Köşe çok yakında!\n\n#terskoşe #tuzaksoru #keşfet #fyp #yeniseri",
    "yt_h": [
     "#terskoşe",
     "#tuzaksoru",
@@ -1739,10 +1739,10 @@
     "#zekasorusu"
    ],
    "plan": "Tanıtım: #1'den önce paylaş",
-   "voice": "Hızlı ol. Üç saniyen var.\nAyşe'nin annesinin üç çocuğu var: Ocak, Şubat ve... Üçüncü çocuğun adı ne?\nÜç... iki... bir...\nMart mı dedin? Yanlış!\nCevap: Ayşe. Soru zaten söylüyordu.\nİlk aklına gelen cevap hep yanlış olacak.\nTers Köşe. Her bölümde yeni bir tuzak. Çok yakında.",
-   "dur": 19.5,
-   "video": "videos/ters-kose/ters_kose_tanitim.mp4",
-   "img": "thumbs/ters-kose/ters_kose_tanitim.jpg"
+   "voice": "Kolay görünecek.\nDeğil.\nCevabı bildiğini düşüneceksin.\nBilmiyorsun.\nİlk aklına gelen cevap...\nhep yanlış.\nTers Köşe. Her bölümde yeni bir tuzak. Çok yakında.",
+   "dur": 16.0,
+   "video": "videos/ters-kose/ters_kose_tanitim_v2.mp4",
+   "img": "thumbs/ters-kose/ters_kose_tanitim_v2.jpg"
   }
  ]
 }
