@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T01:55Z",
+ "updated": "2026-12-15T02:10Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -108,7 +108,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_1.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_1_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "125",
+   "answer_note": "Her satırda sayı hep aynı sayıyla çarpılıyor: 25 × 5 = 125",
+   "question": "2, 4, 8… 3, 9, 27… 5, 25, ? Tablodaki gizli kuralı 10 saniyede bulabilir misin?",
+   "answer_copy": "✅ Cevap: 125\nHer satırda sayı hep aynı sayıyla çarpılıyor: 25 × 5 = 125"
   },
   {
    "n": 2,
@@ -146,7 +150,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_2.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_2_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "33",
+   "answer_note": "▲ = 5, ■ = 6, ● = 3. Önce çarpma yapılır: 3 + 5 × 6 = 33",
+   "question": "Üçgen, kare ve daire… Her şeklin bir değeri var. Son satırdaki sonucu 10 saniyede bulabilir misin? Dikkat, işlem sırası önemli!",
+   "answer_copy": "✅ Cevap: 33\n▲ = 5, ■ = 6, ● = 3. Önce çarpma yapılır: 3 + 5 × 6 = 33"
   },
   {
    "n": 3,
@@ -184,7 +192,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_3.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_3_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "42",
+   "answer_note": "Farklar +4, +6, +8, +10, +12 artıyor: 30 + 12 = 42",
+   "question": "2, 6, 12, 20, 30… Sıradaki sayıyı 10 saniyede bulabilir misin? Dizinin gizli kuralını çöz!",
+   "answer_copy": "✅ Cevap: 42\nFarklar +4, +6, +8, +10, +12 artıyor: 30 + 12 = 42"
   },
   {
    "n": 4,
@@ -222,7 +234,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_4.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_4_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "18",
+   "answer_note": "🍎 = 10, 🍌 = 4, 🍓 = 2. Önce çarpma: 10 + 4 × 2 = 18",
+   "question": "Elma, muz ve çilek… Her meyvenin bir değeri var. Son satırdaki sonucu 10 saniyede bulabilir misin? Dikkat, işlem sırası önemli!",
+   "answer_copy": "✅ Cevap: 18\n🍎 = 10, 🍌 = 4, 🍓 = 2. Önce çarpma: 10 + 4 × 2 = 18"
   },
   {
    "n": 5,
@@ -260,7 +276,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_5.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_5_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "8",
+   "answer_note": "Ortadaki sayı, köşelerdeki sayıların toplamı",
+   "question": "Her üçgenin ortasında bir sayı var. Son üçgende eksik olan sayıyı 10 saniyede bulabilir misin?",
+   "answer_copy": "✅ Cevap: 8\nOrtadaki sayı, köşelerdeki sayıların toplamı"
   },
   {
    "n": 6,
@@ -298,7 +318,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_6.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_6_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "13",
+   "answer_note": "Her sayı önceki ikisinin toplamı: 5 + 8 = 13",
+   "question": "1, 1, 2, 3, 5, 8… Bu dizi doğanın her yerinde karşına çıkıyor. Sıradaki sayıyı 10 saniyede bulabilir misin?",
+   "answer_copy": "✅ Cevap: 13\nHer sayı önceki ikisinin toplamı: 5 + 8 = 13"
   },
   {
    "n": 7,
@@ -336,7 +360,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_7.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_7_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "17",
+   "answer_note": "Kural: sayının karesini al, 1 ekle → 4² + 1 = 17",
+   "question": "3 → 10, 5 → 26, 7 → 50… Peki 4 neye dönüşür? Gizli kuralı 10 saniyede çözebilir misin?",
+   "answer_copy": "✅ Cevap: 17\nKural: sayının karesini al, 1 ekle → 4² + 1 = 17"
   },
   {
    "n": 8,
@@ -374,7 +402,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_8.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_8_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "14",
+   "answer_note": "9 küçük kare + 4 tane 2×2 kare + 1 büyük kare = 14",
+   "question": "Bu ızgarada kaç kare görüyorsun? Sadece küçük kareleri sayarsan yanılırsın! 10 saniyen var.",
+   "answer_copy": "✅ Cevap: 14\n9 küçük kare + 4 tane 2×2 kare + 1 büyük kare = 14"
   },
   {
    "n": 9,
@@ -412,7 +444,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_9.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_9_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "37",
+   "answer_note": "Ali 6 yaşındayken kız kardeşi 3 yaşındaydı; aradaki fark hep 3 yaş: 40 − 3 = 37",
+   "question": "Ali 6 yaşındayken kız kardeşi onun yarı yaşındaydı. Ali şimdi 40 yaşında. Kız kardeşi kaç yaşında? Çoğu kişi bu tuzağa düşüyor!",
+   "answer_copy": "✅ Cevap: 37\nAli 6 yaşındayken kız kardeşi 3 yaşındaydı; aradaki fark hep 3 yaş: 40 − 3 = 37"
   },
   {
    "n": 10,
@@ -450,7 +486,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_10.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_10_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "20",
+   "answer_note": "Kural: sayıyı bir eksiğiyle çarp → 5 × 4 = 20",
+   "question": "8 → 56, 7 → 42, 6 → 30… Peki 5 kaç olur? Makinenin kuralını 10 saniyede bulabilir misin?",
+   "answer_copy": "✅ Cevap: 20\nKural: sayıyı bir eksiğiyle çarp → 5 × 4 = 20"
   },
   {
    "n": 11,
@@ -488,7 +528,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_11.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_11_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "100",
+   "answer_note": "Sayılar sırayla kareler: 2², 3², 4²… 10² = 100",
+   "question": "4, 9, 16, 25, 36, 49, 64, 81… Tablodaki son sayıyı 10 saniyede bulabilir misin?",
+   "answer_copy": "✅ Cevap: 100\nSayılar sırayla kareler: 2², 3², 4²… 10² = 100"
   },
   {
    "n": 12,
@@ -526,7 +570,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_12.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_12_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "1",
+   "answer_note": "Soru zaten söylüyor: 1 = 5 ise 5 = 1",
+   "question": "1 = 5, 2 = 10, 3 = 15, 4 = 20… Peki 5 neye eşit? Cevap sandığın kadar kolay değil!",
+   "answer_copy": "✅ Cevap: 1\nSoru zaten söylüyor: 1 = 5 ise 5 = 1"
   },
   {
    "n": 13,
@@ -564,7 +612,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_13.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_13_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "10",
+   "answer_note": "Önce bölme ve çarpma: 8 ÷ 2 = 4, 2 × 3 = 6 → 4 + 6 = 10",
+   "question": "8 ÷ 2 + 2 × 3 = ? İnternette herkesin farklı cevap verdiği soru. Sen 10 saniyede doğru cevabı bulabilir misin?",
+   "answer_copy": "✅ Cevap: 10\nÖnce bölme ve çarpma: 8 ÷ 2 = 4, 2 × 3 = 6 → 4 + 6 = 10"
   },
   {
    "n": 14,
@@ -602,7 +654,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_14.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_14_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "29. gün",
+   "answer_note": "Nilüferler her gün ikiye katlanıyor; 30. günde tamamen doluysa, bir gün önce yarısı doludur",
+   "question": "Nilüferler her gün iki katına çıkıyor ve havuz 30 günde doluyor. Peki havuzun yarısı kaçıncı günde dolar?",
+   "answer_copy": "✅ Cevap: 29. gün\nNilüferler her gün ikiye katlanıyor; 30. günde tamamen doluysa, bir gün önce yarısı doludur"
   },
   {
    "n": 15,
@@ -640,7 +696,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_15.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_15_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "50",
+   "answer_note": "Önce bölme ve çarpma: 7 ÷ 7 = 1, 7 × 7 = 49 → 7 + 1 + 49 − 7 = 50",
+   "question": "7 + 7 ÷ 7 + 7 × 7 − 7 = ? Sadece yedilerden oluşan bu işlemi 10 saniyede çözebilir misin?",
+   "answer_copy": "✅ Cevap: 50\nÖnce bölme ve çarpma: 7 ÷ 7 = 1, 7 × 7 = 49 → 7 + 1 + 49 − 7 = 50"
   },
   {
    "n": 16,
@@ -678,7 +738,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_16.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_16_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "312211",
+   "answer_note": "Her satır bir öncekinin okunuşu: 111221 → üç 1, iki 2, bir 1",
+   "question": "1, 11, 21, 1211, 111221… Bu dizinin kuralını bulanlar çok az. Son satıra ne gelmeli? Gerçekten zor bir soru!",
+   "answer_copy": "✅ Cevap: 312211\nHer satır bir öncekinin okunuşu: 111221 → üç 1, iki 2, bir 1"
   },
   {
    "n": 17,
@@ -716,7 +780,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_17.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_17_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "45",
+   "answer_note": "Kural: büyüğün karesi eksi küçüğün karesi → 81 − 36 = 45",
+   "question": "5 ve 3 → 16, 7 ve 4 → 33. Peki 9 ve 6 kaç eder? İlk satır seni yanıltabilir!",
+   "answer_copy": "✅ Cevap: 45\nKural: büyüğün karesi eksi küçüğün karesi → 81 − 36 = 45"
   },
   {
    "n": 18,
@@ -754,7 +822,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_18.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_18_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "5 TL",
+   "answer_note": "Top 5 TL, sopa 105 TL. Toplam 110, fark 100",
+   "question": "Sopa ve top toplam 110 TL. Sopa, toptan 100 TL pahalı. Top kaç TL? Üniversite öğrencilerinin bile çoğunun yanlış bildiği soru!",
+   "answer_copy": "✅ Cevap: 5 TL\nTop 5 TL, sopa 105 TL. Toplam 110, fark 100"
   },
   {
    "n": 19,
@@ -792,7 +864,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_19.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_19_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "5 dakika",
+   "answer_note": "Her makine 1 ürünü 5 dakikada üretir; 100 makine aynı anda 100 ürün üretir",
+   "question": "5 makine 5 ürünü 5 dakikada üretiyor. 100 makine 100 ürünü kaç dakikada üretir? İlk aklına gelen cevap yanlış olabilir!",
+   "answer_copy": "✅ Cevap: 5 dakika\nHer makine 1 ürünü 5 dakikada üretir; 100 makine aynı anda 100 ürün üretir"
   },
   {
    "n": 20,
@@ -830,7 +906,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_20.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_20_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "94",
+   "answer_note": "Sayıların kareleri ters yazılmış: 7² = 49 → 94",
+   "question": "1, 4, 9, 61, 52, 63… Bu dizi kafa karıştırıyor! Soru işaretinin yerine hangi sayı gelmeli?",
+   "answer_copy": "✅ Cevap: 94\nSayıların kareleri ters yazılmış: 7² = 49 → 94"
   },
   {
    "n": 21,
@@ -868,7 +948,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_21.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_21_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "11 saniye",
+   "answer_note": "6 vuruşta 5 boşluk var (5 saniye), 12 vuruşta 11 boşluk → 11 saniye",
+   "question": "Saat kulesi 6'da 6 kez çalıyor ve bu 5 saniye sürüyor. 12'de 12 kez çalması kaç saniye sürer? Cevap 10 değil!",
+   "answer_copy": "✅ Cevap: 11 saniye\n6 vuruşta 5 boşluk var (5 saniye), 12 vuruşta 11 boşluk → 11 saniye"
   },
   {
    "n": 22,
@@ -906,7 +990,11 @@
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_22.mp4",
    "img": "thumbs/zeka-sorulari/zeka_sorusu_22_kucuk_resim.jpg",
-   "published": true
+   "published": true,
+   "answer": "8. gün",
+   "answer_note": "Her gün net 1 metre ilerliyor; 7. günün sonunda 7 metrede, 8. gün 3 metre tırmanıp çıkıyor",
+   "question": "Salyangoz 10 metrelik kuyuda gündüz 3 metre tırmanıyor, gece 2 metre kayıyor. Kuyudan kaçıncı gün çıkar?",
+   "answer_copy": "✅ Cevap: 8. gün\nHer gün net 1 metre ilerliyor; 7. günün sonunda 7 metrede, 8. gün 3 metre tırmanıp çıkıyor"
   },
   {
    "cat": "ters-kose",
@@ -944,7 +1032,11 @@
    "voice": "İlk aklına gelen cevap yanlış! Bir oyuncak ile pil toplam 110 lira. Oyuncak, pilden 100 lira pahalı. Pil kaç lira?\nCevabını yorumlara yaz. Doğru cevap 2. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 17.0,
    "video": "videos/ters-kose/ters_kose_1_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_1_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_1_v2.jpg",
+   "answer": "5 lira",
+   "answer_note": "Oyuncak 105, pil 5. Toplam 110, fark 100",
+   "question": "Oyuncak ile pil toplam 110 TL, oyuncak pilden 100 TL pahalı. Pil kaç TL?",
+   "answer_copy": "✅ Cevap: 5 lira\nOyuncak 105, pil 5. Toplam 110, fark 100"
   },
   {
    "cat": "ters-kose",
@@ -982,7 +1074,11 @@
    "voice": "10 lira mı dedin? Yanlış!\nDoğru cevap 5 lira. Oyuncak 105, pil 5. Toplam 110, fark 100.\nYeni soru! İlk aklına gelen cevap yanlış. 5 makine, 5 dakikada 5 ürün yapıyor. 100 makine, 100 ürünü kaç dakikada yapar?\nCevabını yorumlara yaz. Doğru cevap 3. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.0,
    "video": "videos/ters-kose/ters_kose_2_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_2_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_2_v2.jpg",
+   "answer": "5 dakika",
+   "answer_note": "100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar",
+   "question": "5 makine 5 dakikada 5 ürün yapıyor. 100 makine 100 ürünü kaç dakikada yapar?",
+   "answer_copy": "✅ Cevap: 5 dakika\n100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar"
   },
   {
    "cat": "ters-kose",
@@ -1020,7 +1116,11 @@
    "voice": "100 dakika mı dedin? Yanlış!\nDoğru cevap 5 dakika. 100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar.\nYeni soru! İlk aklına gelen cevap yanlış. Göldeki nilüferler her gün ikiye katlanıyor. Göl 30 günde tamamen doluyor. Gölün yarısı kaçıncı gün dolar?\nCevabını yorumlara yaz. Doğru cevap 4. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 27.6,
    "video": "videos/ters-kose/ters_kose_3_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_3_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_3_v2.jpg",
+   "answer": "29. gün",
+   "answer_note": "29. gün yarısı dolu, ertesi gün ikiye katlanınca göl tamamen doluyor",
+   "question": "Nilüferler her gün ikiye katlanıyor, göl 30 günde doluyor. Gölün yarısı kaçıncı gün dolar?",
+   "answer_copy": "✅ Cevap: 29. gün\n29. gün yarısı dolu, ertesi gün ikiye katlanınca göl tamamen doluyor"
   },
   {
    "cat": "ters-kose",
@@ -1058,7 +1158,11 @@
    "voice": "15. gün mü dedin? Yanlış!\nDoğru cevap 29. gün. 29. gün yarısı dolu, ertesi gün ikiye katlanınca göl tamamen doluyor.\nYeni soru! İlk aklına gelen cevap yanlış. Bir yarıştasın ve ikinci sıradaki koşucuyu geçtin. Şimdi kaçıncısın?\nCevabını yorumlara yaz. Doğru cevap 5. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.5,
    "video": "videos/ters-kose/ters_kose_4_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_4_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_4_v2.jpg",
+   "answer": "İkinci",
+   "answer_note": "İkinciyi geçen onun yerini alır",
+   "question": "Bir yarışta 2. sıradaki koşucuyu geçtin. Şimdi kaçıncısın?",
+   "answer_copy": "✅ Cevap: İkinci\nİkinciyi geçen onun yerini alır"
   },
   {
    "cat": "ters-kose",
@@ -1096,7 +1200,11 @@
    "voice": "Birinci mi dedin? Yanlış!\nDoğru cevap ikinci. İkinciyi geçen, onun yerini alır.\nYeni soru! İlk aklına gelen cevap yanlış. 30'u yarıma böl, sonra 10 ekle. Sonuç kaç?\nCevabını yorumlara yaz. Doğru cevap 6. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 21.0,
    "video": "videos/ters-kose/ters_kose_5_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_5_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_5_v2.jpg",
+   "answer": "70",
+   "answer_note": "Yarıma bölmek ikiyle çarpmak demek: 60 + 10 = 70",
+   "question": "30'u yarıma böl, sonra 10 ekle. Sonuç kaç?",
+   "answer_copy": "✅ Cevap: 70\nYarıma bölmek ikiyle çarpmak demek: 60 + 10 = 70"
   },
   {
    "cat": "ters-kose",
@@ -1134,7 +1242,11 @@
    "voice": "25 mi dedin? Yanlış!\nDoğru cevap 70. Yarıma bölmek, ikiyle çarpmak demek. 60 artı 10, 70.\nYeni soru! İlk aklına gelen cevap yanlış. Bir saat, saat 3'te 3 kez çalıyor ve bu 3 saniye sürüyor. Saat 6'da 6 kez çalması kaç saniye sürer?\nCevabını yorumlara yaz. Doğru cevap 7. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 29.7,
    "video": "videos/ters-kose/ters_kose_6_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_6_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_6_v2.jpg",
+   "answer": "7,5 saniye",
+   "answer_note": "Her ara 1,5 saniye; 6 vuruşta 5 ara var",
+   "question": "Saat 3'te 3 kez çalması 3 saniye sürüyor. 6'da 6 kez çalması kaç saniye sürer?",
+   "answer_copy": "✅ Cevap: 7,5 saniye\nHer ara 1,5 saniye; 6 vuruşta 5 ara var"
   },
   {
    "cat": "ters-kose",
@@ -1172,7 +1284,11 @@
    "voice": "6 saniye mi dedin? Yanlış!\nDoğru cevap 7 buçuk saniye. Her ara 1 buçuk saniye, 6 vuruşta 5 ara var.\nYeni soru! İlk aklına gelen cevap yanlış. Bir çiftçinin 15 koyunu var. 8'i hariç hepsi kaçtı. Kaç koyun kaldı?\nCevabını yorumlara yaz. Doğru cevap 8. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.8,
    "video": "videos/ters-kose/ters_kose_7_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_7_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_7_v2.jpg",
+   "answer": "8",
+   "answer_note": "8'i hariç hepsi kaçtı, yani 8 koyun kaldı",
+   "question": "Çiftçinin 15 koyunu var, 8'i hariç hepsi kaçtı. Kaç koyun kaldı?",
+   "answer_copy": "✅ Cevap: 8\n8'i hariç hepsi kaçtı, yani 8 koyun kaldı"
   },
   {
    "cat": "ters-kose",
@@ -1210,7 +1326,11 @@
    "voice": "7 mi dedin? Yanlış!\nDoğru cevap 8. 8'i hariç hepsi kaçtı, yani 8 koyun kaçmadı.\nYeni soru! İlk aklına gelen cevap yanlış. Elinde 3 hap var, yarım saatte bir 1 tane içeceksin. Haplar kaç dakikada biter?\nCevabını yorumlara yaz. Doğru cevap 9. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.3,
    "video": "videos/ters-kose/ters_kose_8_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_8_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_8_v2.jpg",
+   "answer": "60 dakika",
+   "answer_note": "1. hap 0. dakikada, 2. hap 30'da, 3. hap 60'ta",
+   "question": "3 hapın var, yarım saatte bir 1 tane içeceksin. Haplar kaç dakikada biter?",
+   "answer_copy": "✅ Cevap: 60 dakika\n1. hap 0. dakikada, 2. hap 30'da, 3. hap 60'ta"
   },
   {
    "cat": "ters-kose",
@@ -1248,7 +1368,11 @@
    "voice": "90 dakika mı dedin? Yanlış!\nDoğru cevap 60 dakika. Birinci hap sıfırda, ikincisi 30'da, üçüncüsü 60'ta.\nYeni soru! İlk aklına gelen cevap yanlış. Bir tuğla, 1 kilo ile yarım tuğla ağırlığında. Bir tuğla kaç kilo?\nCevabını yorumlara yaz. Doğru cevap 10. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.5,
    "video": "videos/ters-kose/ters_kose_9_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_9_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_9_v2.jpg",
+   "answer": "2 kilo",
+   "answer_note": "Yarım tuğla 1 kiloysa, tuğla 1 + 1 = 2 kilo",
+   "question": "Bir tuğla, 1 kilo ile yarım tuğla ağırlığında. Bir tuğla kaç kilo?",
+   "answer_copy": "✅ Cevap: 2 kilo\nYarım tuğla 1 kiloysa, tuğla 1 + 1 = 2 kilo"
   },
   {
    "cat": "ters-kose",
@@ -1286,7 +1410,11 @@
    "voice": "1 buçuk kilo mu dedin? Yanlış!\nDoğru cevap 2 kilo. Yarım tuğla 1 kiloysa, tuğla 1 artı 1, 2 kilo.\nYeni soru! İlk aklına gelen cevap yanlış. 10 metrelik bir kuyuda salyangoz gündüz 3 metre çıkıyor, gece 2 metre kayıyor. Kaçıncı gün kuyudan çıkar?\nCevabını yorumlara yaz. Doğru cevap 11. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 27.3,
    "video": "videos/ters-kose/ters_kose_10_v2.mp4",
-   "img": "thumbs/ters-kose/ters_kose_10_v2.jpg"
+   "img": "thumbs/ters-kose/ters_kose_10_v2.jpg",
+   "answer": "8. gün",
+   "answer_note": "Her gün net 1 metre; 7. günün sonunda 7 metrede, 8. gün 3 metre tırmanıp çıkıyor",
+   "question": "10 metrelik kuyuda salyangoz gündüz 3 m çıkıyor, gece 2 m kayıyor. Kaçıncı gün çıkar?",
+   "answer_copy": "✅ Cevap: 8. gün\nHer gün net 1 metre; 7. günün sonunda 7 metrede, 8. gün 3 metre tırmanıp çıkıyor"
   },
   {
    "cat": "gizemli-dunya",
@@ -1323,7 +1451,11 @@
    "voice": "Şifreyi çözen hırsızı bulur. Bu bir zeka sorusu!\nGece saat 10'da sağanak yağmur başladı. 22:30'da kasa açıldı, gümüş pusula çalındı.\nKasanın şifresi bir bulmacaydı: aynadaki saatin gerçek saati. Kasa ilk denemede açıldı, yani hırsız bu bulmacayı çözmüş!\nÜç şüphelinin cebinden birer şifre çıktı.\nBekçi: \"Bütün gece dışarıda nöbet tuttum.\"\nKurye: \"Paketi 22:45'te bıraktım, içeri girmedim.\"\nÇırak: \"Üst katta uyuyordum, hiçbir şey duymadım.\"\nPusulayı kim çaldı? Cevabını yoruma yaz, cevap bir sonraki videoda!",
    "dur": 37.6,
    "video": "videos/gizemli-dunya/gizemli_dunya_1_v2.mp4",
-   "img": "thumbs/gizemli-dunya/gizemli_dunya_1_v2.jpg"
+   "img": "thumbs/gizemli-dunya/gizemli_dunya_1_v2.jpg",
+   "answer": "Bekçi",
+   "answer_note": "Aynadaki 08:20 gerçekte 03:40; doğru şifre onun cebindeydi. Bütün gece yağmurda olduğunu söyledi ama kupkuruydu.",
+   "question": "Saatçinin kasasından gümüş pusulayı kim çaldı?",
+   "answer_copy": "✅ Cevap: Bekçi\nAynadaki 08:20 gerçekte 03:40; doğru şifre onun cebindeydi. Bütün gece yağmurda olduğunu söyledi ama kupkuruydu."
   },
   {
    "n": 23,
@@ -1362,7 +1494,11 @@
    "dur": 45.0,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_23.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_23_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_23_kucuk_resim.jpg",
+   "answer": "Perşembe",
+   "answer_note": "Dünden önceki gün Pazar ise dün Pazartesi, bugün Salı, yarın Çarşamba; yarından sonraki gün Perşembe",
+   "question": "Dünden önceki gün Pazar'dı. Yarından sonraki gün hangi gün?",
+   "answer_copy": "✅ Cevap: Perşembe\nDünden önceki gün Pazar ise dün Pazartesi, bugün Salı, yarın Çarşamba; yarından sonraki gün Perşembe"
   },
   {
    "n": 24,
@@ -1401,7 +1537,11 @@
    "dur": 45.1,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_24.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_24_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_24_kucuk_resim.jpg",
+   "answer": "5 çocuk",
+   "answer_note": "Erkeklerin tek kız kardeşi Elif'in kendisi: 4 erkek + Elif = 5",
+   "question": "Elif'in 4 erkek kardeşi var. Her erkek kardeşin de 1 kız kardeşi var. Ailede kaç çocuk var?",
+   "answer_copy": "✅ Cevap: 5 çocuk\nErkeklerin tek kız kardeşi Elif'in kendisi: 4 erkek + Elif = 5"
   },
   {
    "n": 25,
@@ -1440,7 +1580,11 @@
    "dur": 49.1,
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_25.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_25_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_25_kucuk_resim.jpg",
+   "answer": "20 tane",
+   "answer_note": "Birler basamağında 10 tane (9, 19 … 99), onlar basamağında 10 tane (90 … 99) → 20",
+   "question": "1'den 100'e kadar bütün sayıları tek tek yazıyorsun. Kaç tane 9 rakamı yazarsın?",
+   "answer_copy": "✅ Cevap: 20 tane\nBirler basamağında 10 tane (9, 19 … 99), onlar basamağında 10 tane (90 … 99) → 20"
   },
   {
    "cat": "gizemli-dunya",
@@ -1472,7 +1616,11 @@
    "voice": "Geçen dosyanın cevabı: Bekçi!\nAynadaki 08:20, gerçekte 03:40'tı. Doğru şifre onun cebindeydi.\nÜstelik bütün gece yağmurda nöbet tuttuğunu söyledi ama kupkuruydu.\nŞimdi yeni dosya...\nGece boyunca kar yağdı. Sabah, kasadaki altınlar yoktu.\nİpuçları: Kar sabah 06.00'da durdu. Karda tek bir iz var: evden çıkıp geri dönen. Kasa içeriden açılmış, hırsız evden biri.\nÜç şüpheli var.\nAşçı Zeynep: \"Sabah 06.30'da odun almaya çıktım, sonra hep mutfaktaydım.\"\nMisafir Kerem: \"Bütün gece uyudum. Hiçbir ses duymadım.\"\nBahçıvan Rıza: \"Geceyi köydeki evimde geçirdim. Sabah 07.00'de yürüyerek geldim.\"\nBiri yalan söylüyor. Sence kim? Cevabını yorumlara yaz, çözüm bir sonraki videoda!",
    "dur": 38.1,
    "video": "videos/gizemli-dunya/gizemli_dunya_2.mp4",
-   "img": "thumbs/gizemli-dunya/gizemli_dunya_2_v2.jpg"
+   "img": "thumbs/gizemli-dunya/gizemli_dunya_2_v2.jpg",
+   "answer": "Bahçıvan Rıza",
+   "answer_note": "Kar 06.00'da durdu. 07.00'de yürüyerek geldiyse karda izi olmalıydı ama tek iz aşçınınki.",
+   "question": "Karda tek iz var. Üç şüpheliden hangisi yalan söylüyor?",
+   "answer_copy": "✅ Cevap: Bahçıvan Rıza\nKar 06.00'da durdu. 07.00'de yürüyerek geldiyse karda izi olmalıydı ama tek iz aşçınınki."
   },
   {
    "cat": "formulsuz-fizik",
@@ -1504,7 +1652,11 @@
    "voice": "Bunu çoğu kişi yanlış biliyor.\nAynı yükseklikten A fırlatılıyor, B bırakılıyor. Hangisi yere önce düşer?\nA önce mi, B önce mi, yoksa aynı anda mı? 5, 4, 3, 2, 1...\nİzle... Aynı anda!\nYana doğru hız, düşüşü değiştirmez. Yerçekimi ikisini de aynı şekilde aşağı çeker.\nKesikli çizgilere bak: her an aynı yükseklikteler.",
    "dur": 25.5,
    "video": "videos/formulsuz-fizik/formulsuz_fizik_1.mp4",
-   "img": "thumbs/formulsuz-fizik/formulsuz_fizik_1_v2.jpg"
+   "img": "thumbs/formulsuz-fizik/formulsuz_fizik_1_v2.jpg",
+   "answer": "Aynı anda",
+   "answer_note": "Yana doğru hız düşüşü değiştirmez; yerçekimi ikisini de aynı şekilde aşağı çeker.",
+   "question": "Aynı yükseklikten bir top yana fırlatılıyor, diğeri sadece bırakılıyor. Hangisi yere önce düşer? 5 saniye düşün, sonra animasyonla cevabı gör: yana doğru hız düşüşü değiştirmez!",
+   "answer_copy": "✅ Cevap: Aynı anda\nYana doğru hız düşüşü değiştirmez; yerçekimi ikisini de aynı şekilde aşağı çeker."
   },
   {
    "cat": "bilimin-hikayesi",
@@ -1749,7 +1901,11 @@
    "voice": "Bir mesaj var.\n(Işık mors koduyla yanıp sönüyor)\nÇözebilen var mı? Cevabı yorumlara yaz. Tekrar izle, dikkatli bak.",
    "dur": 20.1,
    "video": "videos/gizemli-dunya/gizem_mors_bip.mp4",
-   "img": "thumbs/gizemli-dunya/gizem_mors.jpg"
+   "img": "thumbs/gizemli-dunya/gizem_mors.jpg",
+   "answer": "SIR",
+   "answer_note": "Mors kodu: S = · · ·, I = · ·, R = · – ·",
+   "question": "Işığın verdiği mors mesajı ne?",
+   "answer_copy": "✅ Cevap: SIR\nMors kodu: S = · · ·, I = · ·, R = · – ·"
   },
   {
    "cat": "teaser",
@@ -1785,7 +1941,11 @@
    "voice": "Bir deney yapalım.\nOrtadaki kırmızı noktaya on saniye gözünü ayırmadan bak.\n(On saniye sessiz)\nNe gördün? Yorumlara yaz.",
    "dur": 25.5,
    "video": "videos/formulsuz-fizik/gizem_goz_sesli.mp4",
-   "img": "thumbs/formulsuz-fizik/gizem_goz.jpg"
+   "img": "thumbs/formulsuz-fizik/gizem_goz.jpg",
+   "answer": "Turuncu bir \"?\"",
+   "answer_note": "Mavi \"?\" işaretine uzun süre bakınca göz yoruluyor; gri ekranda tamamlayıcı renkte (turuncu) bir \"?\" görülür. Buna ardıl görüntü denir.",
+   "question": "10 saniye bakınca gri ekranda ne görünüyor?",
+   "answer_copy": "✅ Cevap: Turuncu bir \"?\"\nMavi \"?\" işaretine uzun süre bakınca göz yoruluyor; gri ekranda tamamlayıcı renkte (turuncu) bir \"?\" görülür. Buna ardıl görüntü denir."
   },
   {
    "cat": "teaser",
