@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T11:55Z",
+ "updated": "2026-12-14T12:00Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -100,7 +100,8 @@
    "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_1.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_1_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_1_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 2,
@@ -137,7 +138,8 @@
    "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_2.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_2_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_2_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 3,
@@ -174,7 +176,8 @@
    "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_3.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_3_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_3_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 4,
@@ -211,7 +214,8 @@
    "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_4.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_4_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_4_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 5,
@@ -245,10 +249,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "30 Kasım Pzt · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_5.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_5_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_5_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 6,
@@ -282,10 +287,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "1 Aralık Sal · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_6.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_6_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_6_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 7,
@@ -319,10 +325,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "2 Aralık Çar · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_7.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_7_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_7_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 8,
@@ -356,10 +363,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "3 Aralık Per · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_8.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_8_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_8_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 9,
@@ -393,10 +401,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "4 Aralık Cum · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_9.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_9_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_9_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 10,
@@ -430,10 +439,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "5 Aralık Cmt · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_10.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_10_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_10_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 11,
@@ -467,10 +477,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "6 Aralık Paz · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_11.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_11_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_11_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 12,
@@ -504,10 +515,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "7 Aralık Pzt · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_12.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_12_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_12_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 13,
@@ -541,10 +553,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "8 Aralık Sal · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_13.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_13_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_13_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 14,
@@ -578,10 +591,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "9 Aralık Çar · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_14.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_14_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_14_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 15,
@@ -615,10 +629,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "10 Aralık Per · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_15.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_15_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_15_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 16,
@@ -652,10 +667,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "11 Aralık Cum · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_16.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_16_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_16_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 17,
@@ -689,10 +705,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "12 Aralık Cmt · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_17.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_17_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_17_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 18,
@@ -726,10 +743,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "13 Aralık Paz · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_18.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_18_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_18_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 19,
@@ -763,10 +781,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "14 Aralık Pzt · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_19.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_19_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_19_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 20,
@@ -800,10 +819,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "15 Aralık Sal · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_20.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_20_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_20_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 21,
@@ -837,10 +857,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "16 Aralık Çar · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_21.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_21_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_21_kucuk_resim.jpg",
+   "published": true
   },
   {
    "n": 22,
@@ -874,10 +895,11 @@
     "#fyp",
     "#beyinjimnastiği"
    ],
-   "plan": "17 Aralık Per · 19:30",
+   "plan": "Paylaşıldı",
    "cat": "zeka-sorulari",
    "video": "videos/zeka-sorulari/zeka_sorusu_22.mp4",
-   "img": "thumbs/zeka-sorulari/zeka_sorusu_22_kucuk_resim.jpg"
+   "img": "thumbs/zeka-sorulari/zeka_sorusu_22_kucuk_resim.jpg",
+   "published": true
   },
   {
    "cat": "ters-kose",
