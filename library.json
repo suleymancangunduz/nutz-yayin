@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T10:25Z",
+ "updated": "2026-12-14T10:40Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1285,7 +1285,7 @@
    ],
    "plan": "",
    "voice": "Şifreyi çözen hırsızı bulur. Bu bir zeka sorusu!\nGece saat 10'da sağanak yağmur başladı. 22:30'da kasa açıldı, gümüş pusula çalındı.\nKasanın şifresi bir bulmacaydı: aynadaki saatin gerçek saati. Kasa ilk denemede açıldı, yani hırsız bu bulmacayı çözmüş!\nÜç şüphelinin cebinden birer şifre çıktı.\nBekçi: \"Bütün gece dışarıda nöbet tuttum.\"\nKurye: \"Paketi 22:45'te bıraktım, içeri girmedim.\"\nÇırak: \"Üst katta uyuyordum, hiçbir şey duymadım.\"\nPusulayı kim çaldı? Cevabını yoruma yaz, cevap bir sonraki videoda!",
-   "dur": 37.7,
+   "dur": 37.6,
    "video": "videos/gizemli-dunya/gizemli_dunya_1.mp4",
    "img": "thumbs/gizemli-dunya/gizemli_dunya_1.jpg"
   },
