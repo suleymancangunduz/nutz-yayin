@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T12:40Z",
+ "updated": "2026-12-14T12:50Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1594,7 +1594,7 @@
     "#oyun"
    ],
    "plan": "",
-   "voice": "Merak edenlerin stüdyosu.\nBiz kimiz?\nOyunlarımızı kendimiz tasarlıyor, kendimiz geliştiriyoruz.\nBeynini çalıştıran, merak uyandıran içerikler üretiyoruz.\nTakipçilerimizin fikirleriyle büyüyoruz.\nAklında bir soru mu var? Bize yaz, belki bir sonraki videoda o olur!\nHoş geldin!",
+   "voice": "Merhaba, biz Nutz Dev and Games!\nBiz kimiz?\nOyunlarımızı kendimiz tasarlıyor, kendimiz geliştiriyoruz.\nBeynini çalıştıran, merak uyandıran içerikler üretiyoruz.\nTakipçilerimizin fikirleriyle büyüyoruz.\nAklında bir soru mu var? Bize yaz, belki bir sonraki videoda o olur!\nMerak edenlerin stüdyosuna hoş geldin!",
    "dur": 20.8,
    "video": "videos/nutz-tanitim/nutz_biz_kimiz_v6.mp4",
    "img": "thumbs/nutz-tanitim/nutz_biz_kimiz_v2.jpg"
