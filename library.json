@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T11:30Z",
+ "updated": "2026-12-14T11:45Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -55,6 +55,13 @@
    "name": "Bilimin Hikâyesi",
    "emoji": "🧪",
    "order": 8
+  },
+  {
+   "id": "nutz-tanitim",
+   "name": "nutz? Öne Çıkanlar",
+   "emoji": "🌰",
+   "order": 9,
+   "note": "Instagram hikâyesi olarak #1'den sırayla paylaş, sonra hepsini nutz? öne çıkanına ekle. #3'e bağlantı çıkartması (nutzdev.com) ekle."
   }
  ],
  "items": [
@@ -1533,6 +1540,114 @@
    "dur": 31.2,
    "video": "videos/hikayeler/son_sinyal_1.mp4",
    "img": "thumbs/hikayeler/son_sinyal_1_v2.jpg"
+  },
+  {
+   "cat": "nutz-tanitim",
+   "n": 1,
+   "title": "Biz kimiz? 🌰 Nutz Dev&Games #nutzdevgames #shorts",
+   "desc": "Kendi oyunlarını yapan bir stüdyoyuz. Zeka soruları, gizem dosyaları, bilim ve hikâyeler burada. Hoş geldin!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #gizem #bilim #oyun",
+   "tags": "nutz dev games, nutz, zeka soruları, gizemli dünya, ters köşe, bilim, oyun stüdyosu, mobil oyun, türk oyun stüdyosu",
+   "insta": "Kendi oyunlarını yapan bir stüdyoyuz. Zeka soruları, gizem dosyaları, bilim ve hikâyeler burada. Hoş geldin!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #keşfet #oyun #bilim",
+   "tiktok": "Kendi oyunlarını yapan bir stüdyoyuz. Zeka soruları, gizem dosyaları, bilim ve hikâyeler burada. Hoş geldin!\n\n#nutzdevgames #zekasorusu #keşfet #fyp #oyun",
+   "yt_h": [
+    "#nutzdevgames",
+    "#shorts",
+    "#zekasorusu",
+    "#gizem",
+    "#bilim",
+    "#oyun"
+   ],
+   "ig_h": [
+    "#nutzdevgames",
+    "#zekasorusu",
+    "#keşfet",
+    "#oyun",
+    "#bilim"
+   ],
+   "tk_h": [
+    "#nutzdevgames",
+    "#zekasorusu",
+    "#keşfet",
+    "#fyp",
+    "#oyun"
+   ],
+   "plan": "",
+   "voice": "Biz kimiz?\nNutz Dev&Games, kendi oyunlarını yapan bir stüdyo.\nBurada seni neler bekliyor? Zeka soruları, gizem dosyaları, bilim ve hikâyeler.\nVe kendi oyunlarımız.\nHoş geldin!",
+   "dur": 13.3,
+   "video": "videos/nutz-tanitim/nutz_biz_kimiz.mp4",
+   "img": "thumbs/nutz-tanitim/nutz_biz_kimiz.jpg"
+  },
+  {
+   "cat": "nutz-tanitim",
+   "n": 2,
+   "title": "Burada neler var? 🧠🕵️🧪 #nutzdevgames #shorts",
+   "desc": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Hepsi öne çıkanlarda!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #gizem #bilim #oyun",
+   "tags": "nutz dev games, nutz, zeka soruları, gizemli dünya, ters köşe, bilim, oyun stüdyosu, mobil oyun, türk oyun stüdyosu",
+   "insta": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Hepsi öne çıkanlarda!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #keşfet #oyun #bilim",
+   "tiktok": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Hepsi öne çıkanlarda!\n\n#nutzdevgames #zekasorusu #keşfet #fyp #oyun",
+   "yt_h": [
+    "#nutzdevgames",
+    "#shorts",
+    "#zekasorusu",
+    "#gizem",
+    "#bilim",
+    "#oyun"
+   ],
+   "ig_h": [
+    "#nutzdevgames",
+    "#zekasorusu",
+    "#keşfet",
+    "#oyun",
+    "#bilim"
+   ],
+   "tk_h": [
+    "#nutzdevgames",
+    "#zekasorusu",
+    "#keşfet",
+    "#fyp",
+    "#oyun"
+   ],
+   "plan": "",
+   "voice": "Burada neler var?\nZeka Sorusu: 10 saniyede çözebilir misin?\nTers Köşe: İlk cevabın hep yanlış.\nGizemli Dünya: Yalancıyı sen bul.\nFormülsüz Fizik: Evreni formülsüz anlat.\nBilimin Hikâyesi: Keşiflerin perde arkası.\nSon Sinyal: Sonunu sen seç.\nHepsi öne çıkanlarda.",
+   "dur": 13.3,
+   "video": "videos/nutz-tanitim/nutz_neler_var.mp4",
+   "img": "thumbs/nutz-tanitim/nutz_neler_var.jpg"
+  },
+  {
+   "cat": "nutz-tanitim",
+   "n": 3,
+   "title": "Bizi her yerde bul 📲 #nutzdevgames #shorts",
+   "desc": "YouTube, TikTok, Instagram ve nutzdev.com. Oyunlarımızı herkesten önce denemek için: destek@nutzdev.com\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #gizem #bilim #oyun",
+   "tags": "nutz dev games, nutz, zeka soruları, gizemli dünya, ters köşe, bilim, oyun stüdyosu, mobil oyun, türk oyun stüdyosu",
+   "insta": "YouTube, TikTok, Instagram ve nutzdev.com. Oyunlarımızı herkesten önce denemek için: destek@nutzdev.com\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #keşfet #oyun #bilim",
+   "tiktok": "YouTube, TikTok, Instagram ve nutzdev.com. Oyunlarımızı herkesten önce denemek için: destek@nutzdev.com\n\n#nutzdevgames #zekasorusu #keşfet #fyp #oyun",
+   "yt_h": [
+    "#nutzdevgames",
+    "#shorts",
+    "#zekasorusu",
+    "#gizem",
+    "#bilim",
+    "#oyun"
+   ],
+   "ig_h": [
+    "#nutzdevgames",
+    "#zekasorusu",
+    "#keşfet",
+    "#oyun",
+    "#bilim"
+   ],
+   "tk_h": [
+    "#nutzdevgames",
+    "#zekasorusu",
+    "#keşfet",
+    "#fyp",
+    "#oyun"
+   ],
+   "plan": "",
+   "voice": "Bizi her yerde bul.\nYouTube: NutzDevGames. TikTok: nutz.devgames. Web sitesi: nutzdev.com. Instagram: nutzdev, zaten buradasın.\nOyunlarımızı herkesten önce denemek için: destek@nutzdev.com",
+   "dur": 11.7,
+   "video": "videos/nutz-tanitim/nutz_her_yerde.mp4",
+   "img": "thumbs/nutz-tanitim/nutz_her_yerde.jpg"
   }
  ]
 }
