@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T12:50Z",
+ "updated": "2026-12-14T13:12Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1593,10 +1593,10 @@
     "#fyp",
     "#oyun"
    ],
-   "plan": "",
+   "plan": "Seslendirildi",
    "voice": "Merhaba, biz Nutz Dev and Games!\nBiz kimiz?\nOyunlarımızı kendimiz tasarlıyor, kendimiz geliştiriyoruz.\nBeynini çalıştıran, merak uyandıran içerikler üretiyoruz.\nTakipçilerimizin fikirleriyle büyüyoruz.\nAklında bir soru mu var? Bize yaz, belki bir sonraki videoda o olur!\nMerak edenlerin stüdyosuna hoş geldin!",
-   "dur": 20.8,
-   "video": "videos/nutz-tanitim/nutz_biz_kimiz_v6.mp4",
+   "dur": 23.3,
+   "video": "videos/nutz-tanitim/nutz_biz_kimiz_v7.mp4",
    "img": "thumbs/nutz-tanitim/nutz_biz_kimiz_v2.jpg"
   },
   {
@@ -1629,10 +1629,10 @@
     "#fyp",
     "#oyun"
    ],
-   "plan": "",
+   "plan": "Seslendirildi",
    "voice": "Burada neler var?\nZeka Sorusu: 10 saniyede çözebilir misin?\nVe yeni seriler... çok yakında!\nTakipte kal, ilk sen gör.",
-   "dur": 12.3,
-   "video": "videos/nutz-tanitim/nutz_neler_var_v3.mp4",
+   "dur": 12.5,
+   "video": "videos/nutz-tanitim/nutz_neler_var_v4.mp4",
    "img": "thumbs/nutz-tanitim/nutz_neler_var_v3.jpg"
   },
   {
@@ -1665,10 +1665,10 @@
     "#fyp",
     "#oyun"
    ],
-   "plan": "",
+   "plan": "Seslendirildi",
    "voice": "Bizi her yerde bul.\nYouTube: NutzDevGames. TikTok: nutz.devgames. Web sitesi: nutzdev.com. Instagram: nutzdev, zaten buradasın.\nOyunlarımızı herkesten önce denemek için: destek@nutzdev.com",
-   "dur": 11.7,
-   "video": "videos/nutz-tanitim/nutz_her_yerde.mp4",
+   "dur": 18.6,
+   "video": "videos/nutz-tanitim/nutz_her_yerde_v2.mp4",
    "img": "thumbs/nutz-tanitim/nutz_her_yerde.jpg"
   }
  ]
