@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T13:12Z",
+ "updated": "2026-12-14T14:10Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1670,6 +1670,43 @@
    "dur": 18.6,
    "video": "videos/nutz-tanitim/nutz_her_yerde_v2.mp4",
    "img": "thumbs/nutz-tanitim/nutz_her_yerde.jpg"
+  },
+  {
+   "cat": "nutz-tanitim",
+   "n": 4,
+   "title": "Bir şeyler değişiyor... 👀 #nutzdevgames #çokyakında",
+   "desc": "Bir şeyler değişiyor... 👀 Yeni seriler geliyor. Sence hangisi ilk gelecek? Tahminini yorumlara yaz!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#yeniseri #gizem #zekasorusu #bilim #shorts",
+   "tags": "nutz dev games, yeni seri, çok yakında, teaser, gizem, zeka soruları, bilim, hikaye, merak",
+   "insta": "Bir şeyler değişiyor... 👀 Yeni seriler geliyor. Sence hangisi ilk gelecek? Tahminini yorumlara yaz!\n\n🎮 nutzdev.com\n▶️ YouTube: @NutzDevGames\n\n#nutzdevgames #çokyakında #keşfet #yeniseri #gizem",
+   "tiktok": "Bir şeyler değişiyor... 👀 Yeni seriler geliyor. Hangisi ilk? Tahminini yaz!\n\n#nutzdevgames #çokyakında #keşfet #fyp #gizem",
+   "yt_h": [
+    "#nutzdevgames",
+    "#çokyakında",
+    "#yeniseri",
+    "#gizem",
+    "#zekasorusu",
+    "#bilim",
+    "#shorts"
+   ],
+   "ig_h": [
+    "#nutzdevgames",
+    "#çokyakında",
+    "#keşfet",
+    "#yeniseri",
+    "#gizem"
+   ],
+   "tk_h": [
+    "#nutzdevgames",
+    "#çokyakında",
+    "#keşfet",
+    "#fyp",
+    "#gizem"
+   ],
+   "plan": "",
+   "voice": "Bir şeyler değişiyor...\nİlk cevabın yanlış olacak.\nBiri yalan söylüyor.\nMesajı gönderen... kendisiydi.\nBir kaza her şeyi değiştirdi.\nBildiğini sandığın her şey...\nYeni seriler geliyor. Hangisi ilk gelecek?\nÇok yakında. Tahminini yorumlara yaz!",
+   "dur": 16.9,
+   "video": "videos/nutz-tanitim/nutz_teaser.mp4",
+   "img": "thumbs/nutz-tanitim/nutz_teaser.jpg"
   }
  ]
 }
