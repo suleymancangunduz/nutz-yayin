@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T15:50Z",
+ "updated": "2026-12-15T00:40Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -62,6 +62,13 @@
    "emoji": "🌰",
    "order": 9,
    "note": "Instagram hikâyesi olarak #1'den sırayla paylaş, sonra hepsini nutz? öne çıkanına ekle. #3'e bağlantı çıkartması (nutzdev.com) ekle."
+  },
+  {
+   "id": "teaser",
+   "name": "Teaser'lar",
+   "emoji": "🎬",
+   "order": 1.5,
+   "note": "Seri adı vermeyen merak videoları. Hangi seriye ait olduğunu sadece sen biliyorsun (kartlardaki nota bak)."
   }
  ],
  "items": [
@@ -933,7 +940,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "15 Aralık · 18.30",
    "voice": "İlk aklına gelen cevap yanlış! Bir oyuncak ile pil toplam 110 lira. Oyuncak, pilden 100 lira pahalı. Pil kaç lira?\nCevabını yorumlara yaz. Doğru cevap 2. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 17.0,
    "video": "videos/ters-kose/ters_kose_1_v2.mp4",
@@ -971,7 +978,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "16 Aralık · 18.30",
    "voice": "10 lira mı dedin? Yanlış!\nDoğru cevap 5 lira. Oyuncak 105, pil 5. Toplam 110, fark 100.\nYeni soru! İlk aklına gelen cevap yanlış. 5 makine, 5 dakikada 5 ürün yapıyor. 100 makine, 100 ürünü kaç dakikada yapar?\nCevabını yorumlara yaz. Doğru cevap 3. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.0,
    "video": "videos/ters-kose/ters_kose_2_v2.mp4",
@@ -1009,7 +1016,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "17 Aralık · 18.30",
    "voice": "100 dakika mı dedin? Yanlış!\nDoğru cevap 5 dakika. 100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar.\nYeni soru! İlk aklına gelen cevap yanlış. Göldeki nilüferler her gün ikiye katlanıyor. Göl 30 günde tamamen doluyor. Gölün yarısı kaçıncı gün dolar?\nCevabını yorumlara yaz. Doğru cevap 4. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 27.6,
    "video": "videos/ters-kose/ters_kose_3_v2.mp4",
@@ -1047,7 +1054,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "18 Aralık · 18.30",
    "voice": "15. gün mü dedin? Yanlış!\nDoğru cevap 29. gün. 29. gün yarısı dolu, ertesi gün ikiye katlanınca göl tamamen doluyor.\nYeni soru! İlk aklına gelen cevap yanlış. Bir yarıştasın ve ikinci sıradaki koşucuyu geçtin. Şimdi kaçıncısın?\nCevabını yorumlara yaz. Doğru cevap 5. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.5,
    "video": "videos/ters-kose/ters_kose_4_v2.mp4",
@@ -1085,7 +1092,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "19 Aralık · 18.30",
    "voice": "Birinci mi dedin? Yanlış!\nDoğru cevap ikinci. İkinciyi geçen, onun yerini alır.\nYeni soru! İlk aklına gelen cevap yanlış. 30'u yarıma böl, sonra 10 ekle. Sonuç kaç?\nCevabını yorumlara yaz. Doğru cevap 6. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 21.0,
    "video": "videos/ters-kose/ters_kose_5_v2.mp4",
@@ -1123,7 +1130,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "20 Aralık · 18.30",
    "voice": "25 mi dedin? Yanlış!\nDoğru cevap 70. Yarıma bölmek, ikiyle çarpmak demek. 60 artı 10, 70.\nYeni soru! İlk aklına gelen cevap yanlış. Bir saat, saat 3'te 3 kez çalıyor ve bu 3 saniye sürüyor. Saat 6'da 6 kez çalması kaç saniye sürer?\nCevabını yorumlara yaz. Doğru cevap 7. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 29.7,
    "video": "videos/ters-kose/ters_kose_6_v2.mp4",
@@ -1161,7 +1168,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "21 Aralık · 18.30",
    "voice": "6 saniye mi dedin? Yanlış!\nDoğru cevap 7 buçuk saniye. Her ara 1 buçuk saniye, 6 vuruşta 5 ara var.\nYeni soru! İlk aklına gelen cevap yanlış. Bir çiftçinin 15 koyunu var. 8'i hariç hepsi kaçtı. Kaç koyun kaldı?\nCevabını yorumlara yaz. Doğru cevap 8. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.8,
    "video": "videos/ters-kose/ters_kose_7_v2.mp4",
@@ -1199,7 +1206,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "22 Aralık · 18.30",
    "voice": "7 mi dedin? Yanlış!\nDoğru cevap 8. 8'i hariç hepsi kaçtı, yani 8 koyun kaçmadı.\nYeni soru! İlk aklına gelen cevap yanlış. Elinde 3 hap var, yarım saatte bir 1 tane içeceksin. Haplar kaç dakikada biter?\nCevabını yorumlara yaz. Doğru cevap 9. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.3,
    "video": "videos/ters-kose/ters_kose_8_v2.mp4",
@@ -1237,7 +1244,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "23 Aralık · 18.30",
    "voice": "90 dakika mı dedin? Yanlış!\nDoğru cevap 60 dakika. Birinci hap sıfırda, ikincisi 30'da, üçüncüsü 60'ta.\nYeni soru! İlk aklına gelen cevap yanlış. Bir tuğla, 1 kilo ile yarım tuğla ağırlığında. Bir tuğla kaç kilo?\nCevabını yorumlara yaz. Doğru cevap 10. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 25.5,
    "video": "videos/ters-kose/ters_kose_9_v2.mp4",
@@ -1275,7 +1282,7 @@
     "#fyp",
     "#tuzaksoru"
    ],
-   "plan": "",
+   "plan": "24 Aralık · 18.30",
    "voice": "1 buçuk kilo mu dedin? Yanlış!\nDoğru cevap 2 kilo. Yarım tuğla 1 kiloysa, tuğla 1 artı 1, 2 kilo.\nYeni soru! İlk aklına gelen cevap yanlış. 10 metrelik bir kuyuda salyangoz gündüz 3 metre çıkıyor, gece 2 metre kayıyor. Kaçıncı gün kuyudan çıkar?\nCevabını yorumlara yaz. Doğru cevap 11. bölümde!\nCevap ve yeni soru sıradaki bölümde. Kaçırmamak için takip et!",
    "dur": 27.3,
    "video": "videos/ters-kose/ters_kose_10_v2.mp4",
@@ -1312,7 +1319,7 @@
     "#fyp",
     "#gizem"
    ],
-   "plan": "",
+   "plan": "27 Aralık Paz · 19.00",
    "voice": "Şifreyi çözen hırsızı bulur. Bu bir zeka sorusu!\nGece saat 10'da sağanak yağmur başladı. 22:30'da kasa açıldı, gümüş pusula çalındı.\nKasanın şifresi bir bulmacaydı: aynadaki saatin gerçek saati. Kasa ilk denemede açıldı, yani hırsız bu bulmacayı çözmüş!\nÜç şüphelinin cebinden birer şifre çıktı.\nBekçi: \"Bütün gece dışarıda nöbet tuttum.\"\nKurye: \"Paketi 22:45'te bıraktım, içeri girmedim.\"\nÇırak: \"Üst katta uyuyordum, hiçbir şey duymadım.\"\nPusulayı kim çaldı? Cevabını yoruma yaz, cevap bir sonraki videoda!",
    "dur": 37.6,
    "video": "videos/gizemli-dunya/gizemli_dunya_1_v2.mp4",
@@ -1493,7 +1500,7 @@
     "#fyp",
     "#formülsüzfizik"
    ],
-   "plan": "",
+   "plan": "26 Aralık Cmt · 12.00",
    "voice": "Bunu çoğu kişi yanlış biliyor.\nAynı yükseklikten A fırlatılıyor, B bırakılıyor. Hangisi yere önce düşer?\nA önce mi, B önce mi, yoksa aynı anda mı? 5, 4, 3, 2, 1...\nİzle... Aynı anda!\nYana doğru hız, düşüşü değiştirmez. Yerçekimi ikisini de aynı şekilde aşağı çeker.\nKesikli çizgilere bak: her an aynı yükseklikteler.",
    "dur": 25.5,
    "video": "videos/formulsuz-fizik/formulsuz_fizik_1.mp4",
@@ -1525,7 +1532,7 @@
     "#fyp",
     "#penisilin"
    ],
-   "plan": "",
+   "plan": "27 Aralık Paz · 12.00",
    "voice": "1928, Londra. Bir bilim insanı laboratuvarını dağınık bırakıp tatile gitti.\nDöndüğünde kaplardan birinde küf üremişti.\nAma asıl tuhaf olan başka bir şeydi...\nKüfün çevresindeki bakteriler ölmüştü.\nBilim insanı Alexander Fleming, bu maddeye penisilin adını verdi.\nSonrası... 1928: Küfün bakteri öldürdüğü fark edildi. 1941: Penisilin ilk kez bir hastada denendi. 1945: Nobel Ödülü; Fleming, Florey ve Chain.\nBazen en büyük keşifler bir kazayla başlar.",
    "dur": 31.4,
    "video": "videos/bilimin-hikayesi/bilimin_hikayesi_1.mp4",
@@ -1672,8 +1679,8 @@
    "img": "thumbs/nutz-tanitim/nutz_her_yerde.jpg"
   },
   {
-   "cat": "nutz-tanitim",
-   "n": 4,
+   "cat": "teaser",
+   "n": 1,
    "title": "5 gizli harf var. Kelimeyi çözebilir misin? 👀 #nutzdevgames #bulmaca",
    "desc": "Bu videoda 5 gizli harf var 👀 Gözünü kırpma! Hepsini bul, gizli kelimeyi çöz. Cevabı yorumlara yaz.\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#gizlikelime #zekasorusu #çokyakında #shorts",
    "tags": "nutz dev games, gizli harf, gizli kelime, durdur ve bul, bulmaca, zeka sorusu, kelime bulmaca, çok yakında",
@@ -1701,15 +1708,15 @@
     "#fyp",
     "#bulmaca"
    ],
-   "plan": "Cevap: MERAK",
+   "plan": "Gizli harf · Cevap: MERAK · Genel",
    "voice": "Bu videoda beş gizli harf var.\nGözünü kırpma. Hepsini bul, kelimeyi çöz.\n(Sessiz bölüm: harfler bir anlık parlıyor.)\nGizli kelime ne? Cevabı yorumlara yaz. Geri sar, tekrar izle.\nYeni seriler çok yakında.",
    "dur": 19.8,
    "video": "videos/nutz-tanitim/nutz_gizli_harf.mp4",
    "img": "thumbs/nutz-tanitim/nutz_gizli_harf.jpg"
   },
   {
-   "cat": "ters-kose",
-   "n": 0,
+   "cat": "teaser",
+   "n": 6,
    "title": "Kolay görünecek. Değil. 👀 Ters Köşe geliyor #terskoşe #yeniseri",
    "desc": "Kolay görünecek. Değil. Cevabı bildiğini düşüneceksin. Bilmiyorsun. İlk aklına gelen cevap... hep yanlış. 👀 Yeni seri Ters Köşe çok yakında!\n\nHer bölümde yeni bir tuzak, cevap bir sonraki bölümde. Kaçırmamak için abone ol!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#tuzaksoru #zekasorusu #çokyakında #nutzdevgames #shorts",
    "tags": "ters köşe, tuzak soru, zeka sorusu, mantık sorusu, ilk cevabın yanlış, yeni seri, nutz dev games, bilmece",
@@ -1738,15 +1745,15 @@
     "#fyp",
     "#zekasorusu"
    ],
-   "plan": "Tanıtım: #1'den önce paylaş",
+   "plan": "Tanıtım · Ters Köşe",
    "voice": "Kolay görünecek.\nDeğil.\nCevabı bildiğini düşüneceksin.\nBilmiyorsun.\nİlk aklına gelen cevap...\nhep yanlış.\nTers Köşe. Her bölümde yeni bir tuzak. Çok yakında.",
    "dur": 16.0,
    "video": "videos/ters-kose/ters_kose_tanitim_v2.mp4",
    "img": "thumbs/ters-kose/ters_kose_tanitim_v2.jpg"
   },
   {
-   "cat": "gizemli-dunya",
-   "n": 0,
+   "cat": "teaser",
+   "n": 2,
    "title": "Bir mesaj var. Çözebilen var mı? 👀 #nutzdevgames #çokyakında",
    "desc": "Bu videoda gizli bir mesaj var. 👀 Işığa dikkatli bak, çözebilen var mı? Cevabı yorumlara yaz!\n\nTakip et, ilk sen öğren!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#gizlimesaj #morskodu #bulmaca #shorts",
    "tags": "nutz dev games, çok yakında, gizem, bulmaca, gizlimesaj, morskodu",
@@ -1774,15 +1781,15 @@
     "#fyp",
     "#bulmaca"
    ],
-   "plan": "Gizli tanıtım · Cevap: SIR (mors)",
+   "plan": "Cevap: SIR (mors) · Gizemli Dünya",
    "voice": "Bir mesaj var.\n(Işık mors koduyla yanıp sönüyor)\nÇözebilen var mı? Cevabı yorumlara yaz. Tekrar izle, dikkatli bak.",
    "dur": 17.5,
    "video": "videos/gizemli-dunya/gizem_mors.mp4",
    "img": "thumbs/gizemli-dunya/gizem_mors.jpg"
   },
   {
-   "cat": "formulsuz-fizik",
-   "n": 0,
+   "cat": "teaser",
+   "n": 3,
    "title": "10 saniye bak, sonra ne gördüğünü yaz 👁️ #nutzdevgames #çokyakında",
    "desc": "Ortadaki kırmızı noktaya 10 saniye gözünü ayırmadan bak... Sonra ne gördün? 👁️ Yorumlara yaz!\n\nTakip et, ilk sen öğren!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#gözyanılsaması #deney #ilüzyon #shorts",
    "tags": "nutz dev games, çok yakında, gizem, bulmaca, gözyanılsaması, deney",
@@ -1810,15 +1817,15 @@
     "#fyp",
     "#ilüzyon"
    ],
-   "plan": "Gizli tanıtım · Göz yanılsaması",
+   "plan": "Göz yanılsaması · Formülsüz Fizik",
    "voice": "Bir deney yapalım.\nOrtadaki kırmızı noktaya on saniye gözünü ayırmadan bak.\n(On saniye sessiz)\nNe gördün? Yorumlara yaz.",
    "dur": 23.6,
    "video": "videos/formulsuz-fizik/gizem_goz.mp4",
    "img": "thumbs/formulsuz-fizik/gizem_goz.jpg"
   },
   {
-   "cat": "bilimin-hikayesi",
-   "n": 0,
+   "cat": "teaser",
+   "n": 4,
    "title": "Hangi kapı? 🚪 #nutzdevgames #çokyakında",
    "desc": "Dört kapı var. Birinin arkasında yeni bir şey var. 🚪 Hangi kapı? Numarasını yorumlara yaz!\n\nTakip et, ilk sen öğren!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#hangikapı #seçim #gizem #shorts",
    "tags": "nutz dev games, çok yakında, gizem, bulmaca, hangikapı, seçim",
@@ -1846,15 +1853,15 @@
     "#fyp",
     "#gizem"
    ],
-   "plan": "Gizli tanıtım · 4 kapı",
+   "plan": "4 kapı · Bilimin Hikâyesi",
    "voice": "Birinin arkasında yeni bir şey var.\nHangi kapı? Numarasını yorumlara yaz.",
    "dur": 13.0,
    "video": "videos/bilimin-hikayesi/gizem_kapi.mp4",
    "img": "thumbs/bilimin-hikayesi/gizem_kapi.jpg"
   },
   {
-   "cat": "hikayeler",
-   "n": 0,
+   "cat": "teaser",
+   "n": 5,
    "title": "SİSTEM HATASI... bir şey sızdı ⚠️ #nutzdevgames #çokyakında",
    "desc": "Geri sayım bozuldu. ⚠️ Bir şey sızdı... Hazır mısın? Yorumlara \"hazırım\" yaz!\n\nTakip et, ilk sen öğren!\n\n🎮 nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#sistemhatası #gerisayım #gizem #shorts",
    "tags": "nutz dev games, çok yakında, gizem, bulmaca, sistemhatası, gerisayım",
@@ -1882,11 +1889,110 @@
     "#fyp",
     "#gizem"
    ],
-   "plan": "Gizli tanıtım · Bozuk geri sayım",
+   "plan": "Bozuk geri sayım · Son Sinyal",
    "voice": "On, dokuz, sekiz, yedi, altı, beş, dört, üç...\nSistem hatası.\nBir şey sızdı...\nHazır mısın? Yorumlara hazırım yaz.",
    "dur": 16.0,
    "video": "videos/hikayeler/gizem_geri_sayim.mp4",
    "img": "thumbs/hikayeler/gizem_geri_sayim.jpg"
   }
- ]
+ ],
+ "schedule": {
+  "lead_min": 10,
+  "once": [
+   {
+    "at": "2026-12-15T18:30",
+    "title": "🔄 Ters Köşe #1"
+   },
+   {
+    "at": "2026-12-16T18:30",
+    "title": "🔄 Ters Köşe #2"
+   },
+   {
+    "at": "2026-12-17T18:30",
+    "title": "🔄 Ters Köşe #3"
+   },
+   {
+    "at": "2026-12-18T18:30",
+    "title": "🔄 Ters Köşe #4"
+   },
+   {
+    "at": "2026-12-19T18:30",
+    "title": "🔄 Ters Köşe #5"
+   },
+   {
+    "at": "2026-12-20T18:30",
+    "title": "🔄 Ters Köşe #6"
+   },
+   {
+    "at": "2026-12-21T18:30",
+    "title": "🔄 Ters Köşe #7"
+   },
+   {
+    "at": "2026-12-22T18:30",
+    "title": "🔄 Ters Köşe #8"
+   },
+   {
+    "at": "2026-12-23T18:30",
+    "title": "🔄 Ters Köşe #9"
+   },
+   {
+    "at": "2026-12-24T18:30",
+    "title": "🔄 Ters Köşe #10"
+   },
+   {
+    "at": "2026-12-25T18:30",
+    "title": "🔄 Ters Köşe · Son sorunun cevabı ve final"
+   },
+   {
+    "at": "2026-12-26T12:00",
+    "title": "⚛️ Formülsüz Fizik #1"
+   },
+   {
+    "at": "2026-12-27T12:00",
+    "title": "🧪 Bilimin Hikâyesi #1"
+   },
+   {
+    "at": "2026-12-27T19:00",
+    "title": "🕵️ Gizemli Dünya #1"
+   }
+  ],
+  "weekly": {
+   "from": "2026-12-28",
+   "slots": [
+    {
+     "days": [
+      1,
+      2,
+      4,
+      5,
+      6
+     ],
+     "time": "18:30",
+     "title": "🔄 Ters Köşe"
+    },
+    {
+     "days": [
+      3,
+      7
+     ],
+     "time": "19:00",
+     "title": "🕵️ Gizemli Dünya"
+    },
+    {
+     "days": [
+      6
+     ],
+     "time": "12:00",
+     "title": "⚛️ Formülsüz Fizik"
+    },
+    {
+     "days": [
+      7
+     ],
+     "time": "12:00",
+     "title": "🧪 Bilimin Hikâyesi"
+    }
+   ]
+  }
+ }
 }
