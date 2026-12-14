@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-15T01:25Z",
+ "updated": "2026-12-15T01:40Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1745,10 +1745,10 @@
     "#fyp",
     "#bulmaca"
    ],
-   "plan": "Cevap: SIR (mors) · Gizemli Dünya",
+   "plan": "Cevap: SIR (mors) · Gizemli Dünya · Seslendirildi",
    "voice": "Bir mesaj var.\n(Işık mors koduyla yanıp sönüyor)\nÇözebilen var mı? Cevabı yorumlara yaz. Tekrar izle, dikkatli bak.",
-   "dur": 17.5,
-   "video": "videos/gizemli-dunya/gizem_mors.mp4",
+   "dur": 20.1,
+   "video": "videos/gizemli-dunya/gizem_mors_sesli.mp4",
    "img": "thumbs/gizemli-dunya/gizem_mors.jpg"
   },
   {
@@ -1781,10 +1781,10 @@
     "#fyp",
     "#ilüzyon"
    ],
-   "plan": "Göz yanılsaması · Formülsüz Fizik",
+   "plan": "Göz yanılsaması · Formülsüz Fizik · Seslendirildi",
    "voice": "Bir deney yapalım.\nOrtadaki kırmızı noktaya on saniye gözünü ayırmadan bak.\n(On saniye sessiz)\nNe gördün? Yorumlara yaz.",
-   "dur": 23.6,
-   "video": "videos/formulsuz-fizik/gizem_goz.mp4",
+   "dur": 25.5,
+   "video": "videos/formulsuz-fizik/gizem_goz_sesli.mp4",
    "img": "thumbs/formulsuz-fizik/gizem_goz.jpg"
   },
   {
@@ -1817,10 +1817,10 @@
     "#fyp",
     "#gizem"
    ],
-   "plan": "4 kapı · Bilimin Hikâyesi",
+   "plan": "4 kapı · Bilimin Hikâyesi · Seslendirildi",
    "voice": "Birinin arkasında yeni bir şey var.\nHangi kapı? Numarasını yorumlara yaz.",
-   "dur": 13.0,
-   "video": "videos/bilimin-hikayesi/gizem_kapi.mp4",
+   "dur": 11.2,
+   "video": "videos/bilimin-hikayesi/gizem_kapi_sesli.mp4",
    "img": "thumbs/bilimin-hikayesi/gizem_kapi.jpg"
   },
   {
@@ -1853,10 +1853,10 @@
     "#fyp",
     "#gizem"
    ],
-   "plan": "Bozuk geri sayım · Son Sinyal",
+   "plan": "Bozuk geri sayım · Son Sinyal · Seslendirildi",
    "voice": "On, dokuz, sekiz, yedi, altı, beş, dört, üç...\nSistem hatası.\nBir şey sızdı...\nHazır mısın? Yorumlara hazırım yaz.",
-   "dur": 16.0,
-   "video": "videos/hikayeler/gizem_geri_sayim.mp4",
+   "dur": 17.2,
+   "video": "videos/hikayeler/gizem_geri_sayim_sesli.mp4",
    "img": "thumbs/hikayeler/gizem_geri_sayim.jpg"
   }
  ],
