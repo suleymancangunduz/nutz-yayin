@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-14T12:00Z",
+ "updated": "2026-12-14T12:10Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1594,19 +1594,19 @@
     "#oyun"
    ],
    "plan": "",
-   "voice": "Biz kimiz?\nNutz Dev&Games, kendi oyunlarını yapan bir stüdyo.\nBurada seni neler bekliyor? Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal.\nVe kendi oyunlarımız.\nHoş geldin!",
+   "voice": "Biz kimiz?\nNutz Dev&Games, kendi oyunlarını yapan bir stüdyo.\nBurada seni neler bekliyor? Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Zeka Sorusu dışındakiler çok yakında!\nVe kendi oyunlarımız.\nHoş geldin!",
    "dur": 16.2,
-   "video": "videos/nutz-tanitim/nutz_biz_kimiz_v2.mp4",
+   "video": "videos/nutz-tanitim/nutz_biz_kimiz_v3.mp4",
    "img": "thumbs/nutz-tanitim/nutz_biz_kimiz.jpg"
   },
   {
    "cat": "nutz-tanitim",
    "n": 2,
    "title": "Burada neler var? 🧠🕵️🧪 #nutzdevgames #shorts",
-   "desc": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Hepsi öne çıkanlarda!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #gizem #bilim #oyun",
+   "desc": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Zeka Sorusu yayında, diğerleri çok yakında!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #gizem #bilim #oyun",
    "tags": "nutz dev games, nutz, zeka soruları, gizemli dünya, ters köşe, bilim, oyun stüdyosu, mobil oyun, türk oyun stüdyosu",
-   "insta": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Hepsi öne çıkanlarda!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #keşfet #oyun #bilim",
-   "tiktok": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Hepsi öne çıkanlarda!\n\n#nutzdevgames #zekasorusu #keşfet #fyp #oyun",
+   "insta": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Zeka Sorusu yayında, diğerleri çok yakında!\n\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n🎮 nutzdev.com\n\n#nutzdevgames #zekasorusu #keşfet #oyun #bilim",
+   "tiktok": "Zeka Sorusu, Ters Köşe, Gizemli Dünya, Formülsüz Fizik, Bilimin Hikâyesi ve Son Sinyal. Zeka Sorusu yayında, diğerleri çok yakında!\n\n#nutzdevgames #zekasorusu #keşfet #fyp #oyun",
    "yt_h": [
     "#nutzdevgames",
     "#shorts",
@@ -1630,10 +1630,10 @@
     "#oyun"
    ],
    "plan": "",
-   "voice": "Burada neler var?\nZeka Sorusu: 10 saniyede çözebilir misin?\nTers Köşe: İlk cevabın hep yanlış.\nGizemli Dünya: Yalancıyı sen bul.\nFormülsüz Fizik: Evreni formülsüz anlat.\nBilimin Hikâyesi: Keşiflerin perde arkası.\nSon Sinyal: Sonunu sen seç.\nHepsi öne çıkanlarda.",
+   "voice": "Burada neler var?\nZeka Sorusu: 10 saniyede çözebilir misin?\nTers Köşe: İlk cevabın hep yanlış.\nGizemli Dünya: Yalancıyı sen bul.\nFormülsüz Fizik: Evreni formülsüz anlat.\nBilimin Hikâyesi: Keşiflerin perde arkası.\nSon Sinyal: Sonunu sen seç.\nZeka Sorusu yayında, diğer seriler çok yakında!",
    "dur": 13.3,
-   "video": "videos/nutz-tanitim/nutz_neler_var.mp4",
-   "img": "thumbs/nutz-tanitim/nutz_neler_var.jpg"
+   "video": "videos/nutz-tanitim/nutz_neler_var_v2.mp4",
+   "img": "thumbs/nutz-tanitim/nutz_neler_var_v2.jpg"
   },
   {
    "cat": "nutz-tanitim",
