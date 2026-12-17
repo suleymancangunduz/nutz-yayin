@@ -13,6 +13,7 @@ Kaynaklar (dokunulmaz, sadece okunur):
 import sys, os, json, math, subprocess
 import numpy as np, cv2
 from PIL import Image, ImageDraw, ImageFont
+import cards as K
 
 # ════════════════════════ AYARLAR ════════════════════════
 SETTINGS = dict(
@@ -23,13 +24,18 @@ SETTINGS = dict(
     PAD_IN=0.05, PAD_OUT=0.14, # parça kenar payları (kelime kesilmesin)
     KEEP_HOOK_IN_FOLLOWUPS=False,  # devam bölümlerinde "İlk aklına gelen cevap yanlış" tekrarı
     XF=0.18,                   # sahne geçişi (çapraz geçiş) süresi
-    TICK_VOL=0.16,             # geri sayım tık sesi seviyesi
-    BED_VOL=1.0,               # orijinal arka plan sesinin seviyesi
+    BED_VOL=0.0,               # konuşmasız anlardan üretilen arka plan yatağı (0 = kapalı; ses parçaları kendi müziğini taşır)
+    # ElevenLabs ses efektleri: (dosya, tepe seviyesi dBFS)
+    # (dosya, tepe seviyesi dBFS, alçak geçiren filtre Hz) — yumuşak ve kısık; konuşmanın altında kalır
+    SFX=dict(tick=('sfx_tick.mp3', -30, 2500), dogru=('sfx_dogru.mp3', -27, 4000), gecis=('sfx_gecis.mp3', -32, 3000)),
     LOOP_XF=0.35,              # döngü için ses yumuşatma
 )
 SOURCE_DIR = '/home/claude/nutz-yayin/videos/ters-kose'
 DATA_FILE = '/home/claude/tk2/tk_data.json'
 OUT_DIR = '/home/claude/tk2/out'
+SFX_DIR = '/home/claude/tk2/sfx'
+STAMP = '/home/claude/tk2/yeni/stamp.png'   # orijinal YANLIŞ damgası (orijinal videodan çıkarıldı)
+OUT_NAME = 'ters_kose_{n}_v5.mp4'   # her yeniden üretimde sürümü artır (uygulama önbelleği için)
 # Şablon geometrisi (1080x1920, orijinal Ters Köşe yerleşimi)
 W, H, FPS, SR = 1080, 1920, 30, 44100
 HEADER_Y = (200, 470)          # "Düşün…" başlığı ile değişen bölge
@@ -176,20 +182,28 @@ def build(n, stills=None):
     cap = cv2.VideoCapture(src)
     orig = load_audio(src)
     # 1) seslendirme parçaları → yeni zaman çizelgesi
-    order = []
+    #    kaynak 'o' = orijinal videonun sesi, 'n' = bölümün yeni seslendirmesi (D['custom'])
+    C = D.get('custom'); newv = load_audio(C['voice']) if C else None
+    order = []; segs = C['segs'] if C else []; qseg_from = 0
     if not first:
-        order += [('wrong',) + tuple(D['wrong']), ('correct',) + tuple(D['correct']), ('new',) + tuple(D['new'])]
-        if S['KEEP_HOOK_IN_FOLLOWUPS']: order.append(('hook',) + tuple(D['hook']))
+        if C and C.get('open'):
+            order += [('wrong', 'n', *segs[0][:2]), ('wrong2', 'n', *segs[1][:2]), ('correct', 'n', *segs[2][:2]), ('new', 'n', *segs[3][:2])]
+            qseg_from = 4
+        else:
+            order += [('wrong', 'o', *D['wrong']), ('correct', 'o', *D['correct']), ('new', 'o', *D['new'])]
+            if S['KEEP_HOOK_IN_FOLLOWUPS']: order.append(('hook', 'o', *D['hook']))
     else:
-        order.append(('hook',) + tuple(D['hook']))
-    for k, (a, b) in enumerate(D['qsents']): order.append((f'q{k}', a, b))
+        order.append(('hook', 'o', *D['hook']))
+    qlist = [('n', s_[0], s_[1]) for s_ in segs[qseg_from:]] if C else [('o', a, b) for a, b in D['qsents']]
+    for k, (sr, a, b) in enumerate(qlist): order.append((f'q{k}', sr, a, b))
+    nq = len(qlist)
     t = 0.0; place = []
-    for i, (kind, a, b) in enumerate(order):
+    for i, (kind, sr, a, b) in enumerate(order):
         a0 = max(0, a - S['PAD_IN']); b0 = b + S['PAD_OUT']
-        if i + 1 < len(order):
-            b0 = min(b0, order[i + 1][1] - .02)
-            if kind == 'wrong': b0 = max(b0, order[i + 1][1] - .02)   # "YANLIŞ" damga efekti sonuna kadar duyulsun
-        place.append(dict(kind=kind, a=a0, b=b0, t0=t, t1=t + (b0 - a0)))
+        if i + 1 < len(order) and order[i + 1][1] == sr:
+            b0 = min(b0, order[i + 1][2] - .02)
+            if kind == 'wrong' and sr == 'o': b0 = max(b0, order[i + 1][2] - .02)   # orijinal "YANLIŞ" damga efekti sonuna kadar duyulsun
+        place.append(dict(kind=kind, src=sr, a=a0, b=b0, t0=t, t1=t + (b0 - a0)))
         t += (b0 - a0) + (S['GAP'] if i + 1 < len(order) else 0)
     q_end = place[-1]['t1']
     T_cd = q_end + S['COUNTDOWN_DELAY']; T_close = T_cd + S['COUNTDOWN_SECS']
@@ -200,11 +214,17 @@ def build(n, stills=None):
     # 2) görsel kaynaklar
     Q = grab(cap, sc['tcd'] - .15)                     # tam soru kartı (geri sayımdan hemen önce)
     CD = grab(cap, sc['tcd'] + .35)                    # "Düşün…" başlığı
-    rows, qb = find_rows(Q)
-    header_think = CD[HEADER_Y[0]:HEADER_Y[1]].copy()
     clean_bar = Q[BAR['label_y'] - 40:BAR['y1'] + 12].copy()   # çubuksuz arka plan
+    qb_custom = None
+    if C:                                              # yeni soru kartı: orijinal kartın içi boşaltılıp yeniden çizilir
+        Q = K.blank(Q)
+        for im, x, y, qbx in K.layout([(l[0], l[1], tuple(l[2]) if len(l) > 2 else K.WHITE, 'Bold') for l in C['q']], gap=30):
+            K.paste(Q, im, x, y); qb_custom = qbx or qb_custom
+    rows, qb = find_rows(Q)
+    if qb_custom: qb = (qb_custom[0] - 6, qb_custom[1] - 6, qb_custom[2] + 6, qb_custom[3] + 6); rows = [r for r in rows if not (r[1] <= qb[1] + 10 and r[3] >= qb[3] - 10)]
+    header_think = CD[HEADER_Y[0]:HEADER_Y[1]].copy()
     # satır vurguları: soru cümleleri sırayla kart satırlarına dağıtılır
-    qs = [P[f'q{k}'] for k in range(len(D['qsents']))]
+    qs = [P[f'q{k}'] for k in range(nq)]
     emph = []
     if rows:
         per = np.array_split(np.arange(len(rows)), len(qs)) if len(rows) >= len(qs) else [np.array([min(k, len(rows) - 1)]) for k in range(len(qs))]
@@ -223,9 +243,33 @@ def build(n, stills=None):
     d.rounded_rectangle([2, 2, card.width - 3, card.height - 3], 34, fill=(48, 18, 40, 235), outline=LABEL + (255,), width=4)
     msg_card = np.array(card)
     lab_font = F('Bold', 48); timer = emoji_img('⏱', 44)
+    if C and C.get('open') and not first:
+        o = C['open']; WB = K.blank(grab(cap, sc['tc'] - .35)); GB = K.blank(grab(cap, sc['tq'] - .25))
+        wl = K.layout([(f"#{n - 1}{K.gen_suffix(n - 1)} CEVABI", 34, K.YELLOW, 'Bold'), (o['recap'], 36, K.GRAY, 'Medium'),
+                       (o['big'], 80, K.WHITE, 'Bold')], y_top=K.CARD[1] + 46, gap=20)
+        for im, x, y, _ in wl: K.paste(WB, im, x, y)
+        why = K.layout([(o['why'], 40, K.GRAY, 'Medium')], y_top=K.CARD[3] - 120)[0]
+        stamp = np.array(Image.open(STAMP))
+        gl = K.layout([(o['answer'], 96, K.GREEN, 'Bold')] + [(l, 42, K.GREEN_SOFT if i else K.WHITE, 'Bold') for i, l in enumerate(o['lines'])], gap=26)
+        GB0 = GB.copy(); K.paste(GB0, *gl[0][:3])
+    def custom_open(tt):
+        if tt < P['correct']['t0'] - .02:
+            f = WB.copy(); ts = P['wrong2']['t0']
+            if tt >= ts:
+                k = (tt - ts) / .22; sc_ = 1.6 - .6 * min(1, k) ** .5
+                K.paste(f, stamp, (W - stamp.shape[1]) // 2, 860, min(1, k * 1.5), sc_)
+                K.paste(f, *why[:3], a=min(1, (tt - ts - .15) / .25))
+            return f
+        lt = tt - P['correct']['t0']; f = GB0.copy(); d = P['correct']['t1'] - P['correct']['t0']
+        for i, (im, x, y, _) in enumerate(gl[1:]):
+            a = min(1, (lt - (.35 + i * d * .35)) / .3)
+            if a > 0: K.paste(f, im, x, y + int(16 * (1 - a)), a)
+        green_check(f, lt); return f
     # 3) kare üretici
     def frame(tt):
         # önceki cevap bölümü
+        if not first and tt < q_start - S['XF'] / 2 and C and C.get('open'):
+            return custom_open(tt)
         if not first and tt < q_start - S['XF'] / 2:
             pw, pc = P['wrong'], P['correct']
             if tt < pc['t0']:
@@ -240,8 +284,9 @@ def build(n, stills=None):
         f = Q.copy()
         if tt < q_start + S['XF'] / 2 and not first:                    # hızlı geçiş
             a = ease((tt - (q_start - S['XF'] / 2)) / S['XF'])
-            pc = P['correct']; ot = sc['tq'] - .18
-            prev = grab(cap, ot).copy(); green_check(prev, 9)
+            pc = P['correct']
+            if C and C.get('open'): prev = custom_open(pc['t1'])
+            else: prev = grab(cap, sc['tq'] - .18).copy(); green_check(prev, 9)
             return cv2.addWeighted(prev, 1 - a, f, a, 0)
         # soru vurguları (sesle senkron)
         for a, b, box in emph:
@@ -308,7 +353,7 @@ def build(n, stills=None):
     # 4) ses kurgusu
     def audio():
         mix = np.zeros(int(TOTAL * SR) + SR, np.float32)
-        speech = [(p['a'], p['b']) for p in place]
+        speech = [(p['a'], p['b']) for p in place if p['src'] == 'o']
         allspeech = [tuple(x) for x in D.get('all_speech', speech)]
         bed = bed_from(orig, allspeech) * S['BED_VOL']
         reps = int(np.ceil(len(mix) / max(1, len(bed)))) + 1
@@ -318,19 +363,32 @@ def build(n, stills=None):
         bedl[e - k:e] = bedl[e - k:e] * (1 - r) + bedl[:k] * r
         mix += bedl
         for p in place:
-            x = orig[int(p['a'] * SR):int(p['b'] * SR)].copy(); m = int(.025 * SR)
+            srcw = newv if p['src'] == 'n' else orig
+            x = srcw[int(p['a'] * SR):int(p['b'] * SR)].copy(); m = int(.025 * SR)
             x[:m] *= np.linspace(0, 1, m); x[-m:] *= np.linspace(1, 0, m)
             s = int(p['t0'] * SR); mix[s:s + len(x)] += x
-        for i in range(S['COUNTDOWN_SECS']):
-            tk = tick(1500 if i == S['COUNTDOWN_SECS'] - 1 else 1100) * S['TICK_VOL']
-            s = int((T_cd + i) * SR); mix[s:s + len(tk)] += tk
+        def sfx(name, at):
+            if name not in S['SFX']: return
+            fn, peak, lp = S['SFX'][name]
+            x = np.frombuffer(subprocess.run(['ffmpeg', '-v', 'error', '-i', f'{SFX_DIR}/{fn}', '-af', f'lowpass=f={lp},afade=t=out:st=0.25:d=0.2',
+                                              '-f', 'f32le', '-ac', '1', '-ar', str(SR), '-'], capture_output=True).stdout, np.float32).copy()
+            x = x * (10 ** (peak / 20) / max(1e-6, np.abs(x).max()))
+            s = int(at * SR)
+            if s < 0: x = x[-s:]; s = 0
+            mix[s:s + len(x)] += x[:max(0, len(mix) - s)]
+        for i in range(S['COUNTDOWN_SECS']): sfx('tick', T_cd + i)          # her saniye tık
+        sfx('sure_bitti', T_close)                                          # süre bitti → kapanış
+        if not first:
+            if 'wrong2' in P: sfx('damga', P['wrong2']['t0'] - .03)        # yeni bölümlerde YANLIŞ damgası
+            sfx('dogru', P['correct']['t0'] - .05)                          # doğru cevap
+            sfx('gecis', q_start - S['XF'] / 2 - .05)                       # yeni soruya geçiş
         mix = mix[:e]
         return np.clip(mix, -1, 1)
 
     info = dict(total=TOTAL, q_start=q_start, q_end=q_end, countdown=(T_cd, T_close), closing=(T_close, TOTAL),
                 orig_dur=sc['dur'], rows=len(rows), qbox=qb)
     if stills is not None:
-        named = dict(Q=(q_start + q_end) / 2 + .2, D=T_cd + 1.5, C=T_close + 1.2, A=.9, B=(P['correct']['t0'] + 1.2) if not first else .5)
+        named = dict(Q=(q_start + q_end) / 2 + .2, D=T_cd + 1.5, C=T_close + 1.2, A=.9, B=(P['correct']['t0'] + 1.6) if not first else .5, W2=(P['wrong2']['t0'] + .6) if 'wrong2' in P else 1.5)
         for s in stills: cv2.imwrite(f'{OUT_DIR}/still_{n}_{s}.jpg', frame(named.get(s) or float(s)))
         return info
     os.makedirs(OUT_DIR, exist_ok=True)
@@ -339,7 +397,7 @@ def build(n, stills=None):
                           '-c:v', 'libx264', '-preset', 'veryfast', '-crf', '19', '-pix_fmt', 'yuv420p', tmp], stdin=subprocess.PIPE)
     for fi in range(int(round(TOTAL * FPS))): p.stdin.write(frame(fi / FPS).tobytes())
     p.stdin.close(); p.wait()
-    out = f'{OUT_DIR}/ters_kose_{n}_v3.mp4'
+    out = f'{OUT_DIR}/' + OUT_NAME.format(n=n)
     subprocess.run(['ffmpeg', '-v', 'error', '-y', '-f', 'f32le', '-ar', str(SR), '-ac', '1', '-i', '-', '-i', tmp, '-map', '1:v', '-map', '0:a',
                     '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-shortest', out + '.part.mp4'], input=audio().tobytes(), check=True)
     os.replace(out + '.part.mp4', out); os.remove(tmp)

@@ -281,7 +281,41 @@
    "Göldeki nilüferler her gün ikiye katlanıyor.",
    "Göl 30 günde tamamen doluyor.",
    "Gölün yarısı kaçıncı gün dolar?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses3.mp3",
+   "segs": [
+    [
+     0.16,
+     2.36,
+     "Bazı aylar otuz bir gün çeker."
+    ],
+    [
+     3.67,
+     6.4,
+     "Peki kaç ay yirmi sekiz gün çeker?"
+    ]
+   ],
+   "q": [
+    [
+     "📅 Bazı aylar 31 gün",
+     84
+    ],
+    [
+     "Peki kaç ay *28 gün* çeker?",
+     46,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "📅 = [?] ay",
+     86
+    ]
+   ]
+  }
  },
  "4": {
   "first": false,
@@ -387,7 +421,71 @@
   "qtext": [
    "Bir yarıştasın ve ikinci sıradaki koşucuyu geçtin.",
    "Şimdi kaçıncısın?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses4.mp3",
+   "segs": [
+    [
+     0.24,
+     1.08,
+     "Bir mi dedin?"
+    ],
+    [
+     2.32,
+     2.98,
+     "Yanlış!"
+    ],
+    [
+     4.08,
+     7.72,
+     "Doğru cevap on iki. Her ay en az yirmi sekiz gün çeker."
+    ],
+    [
+     8.88,
+     9.48,
+     "Yeni soru!"
+    ],
+    [
+     10.56,
+     13.22,
+     "Masada üç elma var. İki tanesini aldın."
+    ],
+    [
+     14.192,
+     15.12,
+     "Kaç elman var?"
+    ]
+   ],
+   "q": [
+    [
+     "🍎🍎🍎 → 2'sini aldın",
+     80
+    ],
+    [
+     "Masada 3 elma vardı, 2'sini *aldın*.",
+     44,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "Sende = [?] 🍎",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "📅 Kaç ay 28 gün çeker?",
+    "big": "1 mi dedin? 🤔",
+    "why": "Sadece Şubat değil!",
+    "answer": "12 ay ✅",
+    "lines": [
+     "Her ay en az 28 gün çeker",
+     "Ocak, Şubat, Mart… hepsi ✓"
+    ]
+   }
+  }
  },
  "5": {
   "first": false,
@@ -485,7 +583,70 @@
   "qtext": [
    "30'u yarıma böl, sonra 10 ekle.",
    "Sonuç kaç?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses5k.wav",
+   "segs": [
+    [
+     0.24,
+     1.0,
+     "Bir mi dedin?"
+    ],
+    [
+     2.16,
+     2.84,
+     "Yanlış!"
+    ],
+    [
+     3.68,
+     7.06,
+     "Doğru cevap iki. Aldığın iki elma artık senin."
+    ],
+    [
+     7.893,
+     8.5,
+     "Yeni soru!"
+    ],
+    [
+     14.92,
+     18.0,
+     "Bir avuç kumu, bir avuç kumla birleştiriyorsun."
+    ],
+    [
+     19.48,
+     20.759999999999998,
+     "Kaç avuç kum olur?"
+    ]
+   ],
+   "q": [
+    [
+     "🤲 + 🤲 = ?",
+     88
+    ],
+    [
+     "Bir avuç kumu bir avuç kumla *birleştir*.",
+     42,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "Avuç = [?]",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "🍎 3 elmadan 2'sini aldın",
+    "big": "1 mi dedin? 🤔",
+    "why": "Masada 1 kaldı ama sende 2 var!",
+    "answer": "2 elma ✅",
+    "lines": [
+     "Aldığın 2 elma artık senin 🍎🍎"
+    ]
+   }
+  }
  },
  "6": {
   "first": false,
@@ -595,7 +756,71 @@
   "qtext": [
    "Bir saat, saat 3'te 3 kez çalıyor ve bu 3 saniye sürüyor.",
    "Saat 6'da 6 kez çalması kaç saniye sürer?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses6k.wav",
+   "segs": [
+    [
+     0.08,
+     0.92,
+     "İki mi dedin?"
+    ],
+    [
+     2.064,
+     2.66,
+     "Yanlış!"
+    ],
+    [
+     4.187,
+     8.9,
+     "Doğru cevap bir. İki avuç kum birleşince tek, büyük bir avuç olur."
+    ],
+    [
+     9.76,
+     10.56,
+     "Yeni soru!"
+    ],
+    [
+     21.0,
+     23.759999999999998,
+     "Bir horoz, çatının tam tepesinde yumurtluyor."
+    ],
+    [
+     24.44,
+     26.200000000000003,
+     "Yumurta hangi tarafa düşer?"
+    ]
+   ],
+   "q": [
+    [
+     "🐓 + 🏠 çatı",
+     88
+    ],
+    [
+     "Horoz çatının *tepesinde* yumurtluyor.",
+     42,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "🥚 = [?] tarafa",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "🤲 Avuç + avuç = ?",
+    "big": "2 mi dedin? 🤔",
+    "why": "Kum birleşince tek yığın olur!",
+    "answer": "1 avuç ✅",
+    "lines": [
+     "İki avuç kum birleşince",
+     "tek, büyük bir avuç olur 🤲"
+    ]
+   }
+  }
  },
  "7": {
   "first": false,
@@ -706,7 +931,70 @@
    "Bir çiftçinin 15 koyunu var.",
    "8'i hariç hepsi kaçtı.",
    "Kaç koyun kaldı?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses7.mp3",
+   "segs": [
+    [
+     0.24,
+     1.08,
+     "Sağa mı dedin?"
+    ],
+    [
+     2.144,
+     2.76,
+     "Yanlış!"
+    ],
+    [
+     3.44,
+     6.76,
+     "Doğru cevap: hiçbir tarafa. Horozlar yumurtlamaz!"
+    ],
+    [
+     7.44,
+     8.02,
+     "Yeni soru!"
+    ],
+    [
+     8.747,
+     13.933,
+     "İki ördeğin önünde bir ördek, iki ördeğin arkasında bir ördek, ortada da bir ördek var."
+    ],
+    [
+     14.69,
+     16.0,
+     "Toplam kaç ördek var?"
+    ]
+   ],
+   "q": [
+    [
+     "🦆 Kaç ördek var?",
+     84
+    ],
+    [
+     "2'nin *önünde* 1, 2'nin *arkasında* 1, *ortada* 1",
+     40,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "🦆 = [?]",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "🐓 Yumurta hangi tarafa düşer?",
+    "big": "Sağa mı dedin? 🤔",
+    "why": "Ne sağa ne sola!",
+    "answer": "Hiçbir tarafa ✅",
+    "lines": [
+     "Horozlar yumurtlamaz 🐓"
+    ]
+   }
+  }
  },
  "8": {
   "first": false,
@@ -808,7 +1096,71 @@
   "qtext": [
    "Elinde 3 hap var, yarım saatte bir 1 tane içeceksin.",
    "Haplar kaç dakikada biter?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses8.mp3",
+   "segs": [
+    [
+     0.24,
+     1.08,
+     "Beş mi dedin?"
+    ],
+    [
+     2.24,
+     2.9,
+     "Yanlış!"
+    ],
+    [
+     3.92,
+     7.24,
+     "Doğru cevap üç. Üç ördek tek sırada yürüyor."
+    ],
+    [
+     8.16,
+     8.74,
+     "Yeni soru!"
+    ],
+    [
+     9.68,
+     13.08,
+     "İki metreye iki metreye iki metrelik bir çukur kazdın."
+    ],
+    [
+     14.0,
+     16.08,
+     "Çukurda kaç metreküp toprak var?"
+    ]
+   ],
+   "q": [
+    [
+     "🕳️ 2 × 2 × 2 m",
+     86
+    ],
+    [
+     "Bu *çukurda* kaç m³ toprak var?",
+     44,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "Toprak = [?] m³",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "🦆 Kaç ördek var?",
+    "big": "5 mi dedin? 🤔",
+    "why": "Aynı ördekleri tekrar saydın!",
+    "answer": "3 ördek ✅",
+    "lines": [
+     "🦆🦆🦆 tek sırada yürüyor",
+     "Her biri birden fazla sayılıyor"
+    ]
+   }
+  }
  },
  "9": {
   "first": false,
@@ -926,7 +1278,70 @@
   "qtext": [
    "Bir tuğla, 1 kilo ile yarım tuğla ağırlığında.",
    "Bir tuğla kaç kilo?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses9.mp3",
+   "segs": [
+    [
+     0.24,
+     1.16,
+     "Sekiz mi dedin?"
+    ],
+    [
+     2.384,
+     2.98,
+     "Yanlış!"
+    ],
+    [
+     3.747,
+     6.58,
+     "Doğru cevap sıfır. Çukurda toprak olmaz!"
+    ],
+    [
+     7.267,
+     7.853,
+     "Yeni soru!"
+    ],
+    [
+     8.64,
+     14.44,
+     "Karanlık bir odadasın ve tek bir kibritin var. Odada mum, gaz lambası ve soba var."
+    ],
+    [
+     15.413,
+     16.72,
+     "İlk neyi yakarsın?"
+    ]
+   ],
+   "q": [
+    [
+     "🌑 + 1 kibrit 🔥",
+     84
+    ],
+    [
+     "Mum, gaz lambası, soba… *ilk* neyi yakarsın?",
+     40,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "İlk = [?]",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "🕳️ 2×2×2 m çukurda kaç m³ toprak?",
+    "big": "8 mi dedin? 🤔",
+    "why": "8 m³ çukurun hacmi!",
+    "answer": "0 m³ ✅",
+    "lines": [
+     "Çukurda toprak olmaz 🕳️"
+    ]
+   }
+  }
  },
  "10": {
   "first": false,
@@ -1028,6 +1443,69 @@
   "qtext": [
    "10 metrelik bir kuyuda salyangoz gündüz 3 metre çıkıyor, gece 2 metre kayıyor.",
    "Kaçıncı gün kuyudan çıkar?"
-  ]
+  ],
+  "custom": {
+   "voice": "/home/claude/tk2/yeni/ses10.mp3",
+   "segs": [
+    [
+     0.24,
+     1.08,
+     "Mum mu dedin?"
+    ],
+    [
+     2.304,
+     2.907,
+     "Yanlış!"
+    ],
+    [
+     3.667,
+     6.84,
+     "Doğru cevap kibrit. Önce kibriti yakman gerekir!"
+    ],
+    [
+     7.52,
+     8.127,
+     "Yeni soru!"
+    ],
+    [
+     8.72,
+     10.34,
+     "Bir yarışta sonuncuyu geçtin."
+    ],
+    [
+     10.96,
+     12.16,
+     "Şimdi kaçıncısın?"
+    ]
+   ],
+   "q": [
+    [
+     "🏃 Sonuncuyu geçtin",
+     84
+    ],
+    [
+     "Yarışta *sonuncuyu* geçtin.",
+     44,
+     [
+      241,
+      206,
+      136
+     ]
+    ],
+    [
+     "Sıran = [?]",
+     86
+    ]
+   ],
+   "open": {
+    "recap": "🔥 Karanlık oda, 1 kibrit",
+    "big": "Mum mu dedin? 🤔",
+    "why": "Önce kibrit yanmalı!",
+    "answer": "Kibrit ✅",
+    "lines": [
+     "Önce kibriti yakarsın 🔥"
+    ]
+   }
+  }
  }
 }
