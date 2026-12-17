@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T00:10:19Z",
+ "updated": "2026-12-17T04:58:46Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1658,7 +1658,7 @@
    "plan": "26 Aralık Cmt · 12.00",
    "voice": "Bunu çoğu kişi yanlış biliyor.\nAynı yükseklikten A fırlatılıyor, B bırakılıyor. Hangisi yere önce düşer?\nA önce mi, B önce mi, yoksa aynı anda mı? 5, 4, 3, 2, 1...\nİzle... Aynı anda!\nYana doğru hız, düşüşü değiştirmez. Yerçekimi ikisini de aynı şekilde aşağı çeker.\nKesikli çizgilere bak: her an aynı yükseklikteler.",
    "dur": 25.5,
-   "video": "videos/formulsuz-fizik/formulsuz_fizik_1.mp4",
+   "video": "videos/formulsuz-fizik/formulsuz_fizik_1_sesli.mp4",
    "img": "thumbs/formulsuz-fizik/formulsuz_fizik_1_v2.jpg",
    "answer": "Aynı anda",
    "answer_note": "Yana doğru hız düşüşü değiştirmez; yerçekimi ikisini de aynı şekilde aşağı çeker.",
@@ -1694,7 +1694,7 @@
    "plan": "27 Aralık Paz · 12.00",
    "voice": "1928, Londra. Bir bilim insanı laboratuvarını dağınık bırakıp tatile gitti.\nDöndüğünde kaplardan birinde küf üremişti.\nAma asıl tuhaf olan başka bir şeydi...\nKüfün çevresindeki bakteriler ölmüştü.\nBilim insanı Alexander Fleming, bu maddeye penisilin adını verdi.\nSonrası... 1928: Küfün bakteri öldürdüğü fark edildi. 1941: Penisilin ilk kez bir hastada denendi. 1945: Nobel Ödülü; Fleming, Florey ve Chain.\nBazen en büyük keşifler bir kazayla başlar.",
    "dur": 31.4,
-   "video": "videos/bilimin-hikayesi/bilimin_hikayesi_1.mp4",
+   "video": "videos/bilimin-hikayesi/bilimin_hikayesi_1_sesli.mp4",
    "img": "thumbs/bilimin-hikayesi/bilimin_hikayesi_1_v2.jpg"
   },
   {
@@ -1726,7 +1726,7 @@
    "plan": "",
    "voice": "Yıl 2187. Keşif gemisi ARDA, Dünya'ya dönüş yolunda.\nMürettebat uykuda. Uyanık tek kişi: mühendis Defne.\nGelen sinyal. Kaynak: Dünya. Gönderen: Defne Aras... Bu benim adım.\nMesajı gönderen... kendisiydi.\nMesaj: \"Defne, Dünya'ya dönme. Ne olursa olsun, kapıyı açma.\"\nMesajın tarihi: 3 gün sonrası.\nSen olsan ne yapardın? A: Rotayı değiştir. B: Dünya'ya dönmeye devam. Bölüm 2'yi yorumlar belirleyecek.",
    "dur": 31.2,
-   "video": "videos/hikayeler/son_sinyal_1.mp4",
+   "video": "videos/hikayeler/son_sinyal_1_sesli.mp4",
    "img": "thumbs/hikayeler/son_sinyal_1_v2.jpg"
   },
   {
