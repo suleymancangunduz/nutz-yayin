@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T00:03:40Z",
+ "updated": "2026-12-17T00:10:19Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -2033,20 +2033,28 @@
    "n": 6,
    "title": "Bizim Ailenin Halleri · Tanıtım",
    "desc": "Yeni seri! Her ailenin bir huyu vardır… bizimkisi soru sormak.",
-   "tags": [
-    "aile",
-    "tanıtım",
-    "yeniseri",
-    "animasyon",
-    "komedi"
+   "tags": "aile, tanıtım, yeniseri, animasyon, komedi",
+   "yt_h": [
+    "#shorts",
+    "#yeniseri"
    ],
-   "yt_h": "Yeni seri: Bizim Ailenin Halleri 👨‍👩‍👧‍👦 #shorts #yeniseri",
    "insta": "Her ailenin bir huyu vardır… Bizimkisi soru sormak! Yeni seri yakında 👀",
-   "ig_h": "#keşfet #yeniseri #aile #animasyon #komedi",
+   "ig_h": [
+    "#keşfet",
+    "#yeniseri",
+    "#aile",
+    "#animasyon",
+    "#komedi"
+   ],
    "tiktok": "Tanışın, bu bizim aile 😄 Cevabı herkesten önce bulabilecek misin?",
-   "tk_h": "#fyp #yeniseri #aile #animasyon #komedi",
+   "tk_h": [
+    "#fyp",
+    "#yeniseri",
+    "#aile",
+    "#animasyon",
+    "#komedi"
+   ],
    "plan": "İlk paylaşılacak",
-   "dur": "46 sn",
    "video": "videos/bizim-ailenin-halleri/tanitim.mp4",
    "img": "videos/bizim-ailenin-halleri/kapak.jpg"
   },
@@ -2057,20 +2065,28 @@
    "n": 1,
    "title": "Bizim Ailenin Halleri · Bölüm 1: Duman",
    "desc": "Elektrikli bir tren kuzeye gidiyor, rüzgâr güneye esiyor. Trenin dumanı hangi yöne gider?",
-   "tags": [
-    "aile",
-    "komedi",
-    "zekasorusu",
-    "animasyon",
-    "bilmece"
+   "tags": "aile, komedi, zekasorusu, animasyon, bilmece",
+   "yt_h": [
+    "#shorts",
+    "#zekasorusu"
    ],
-   "yt_h": "Trenin dumanı hangi yöne gider? 🚆 #shorts #zekasorusu",
    "insta": "Hikmet Baba yine sordu! Elektrikli tren kuzeye, rüzgâr güneye… Duman hangi yöne gider? Cevabını yorumlara yaz 👇",
-   "ig_h": "#keşfet #zekasorusu #aile #animasyon #bilmece",
+   "ig_h": [
+    "#keşfet",
+    "#zekasorusu",
+    "#aile",
+    "#animasyon",
+    "#bilmece"
+   ],
    "tiktok": "Babamın sorusuna kimse cevap veremedi 😅 Sen bilebilir misin?",
-   "tk_h": "#fyp #zekasorusu #aile #animasyon #bilmece",
+   "tk_h": [
+    "#fyp",
+    "#zekasorusu",
+    "#aile",
+    "#animasyon",
+    "#bilmece"
+   ],
    "plan": "Tanıtımdan sonra",
-   "dur": "52 sn",
    "video": "videos/bizim-ailenin-halleri/bolum1.mp4",
    "img": "videos/bizim-ailenin-halleri/kapak.jpg",
    "question": "Elektrikli bir tren kuzeye gidiyor, rüzgâr güneye esiyor. Trenin dumanı hangi yöne gider?",
