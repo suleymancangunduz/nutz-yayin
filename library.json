@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-17T15:02:19Z",
+ "updated": "2026-12-18T22:01:37Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -76,6 +76,13 @@
    "emoji": "👨‍👩‍👧‍👦",
    "order": 2.5,
    "note": "Animasyonlu aile komedisi · her bölümde bir soru"
+  },
+  {
+   "id": "gelistirme-gunlugu",
+   "name": "Geliştirme Günlüğü",
+   "emoji": "🛠️",
+   "order": 5.5,
+   "note": "Logivia Nasıl Geliştirildi? Part 1 kanalda yayınlandı; Part 2 ve Part 3 sırayla. Yatay (normal) video, Shorts değil."
   }
  ],
  "items": [
@@ -2077,6 +2084,38 @@
    "answer": "Hiçbir yöne",
    "answer_note": "Tren elektrikli, duman çıkarmaz.",
    "answer_copy": "Cevap: Hiçbir yöne! Tren elektrikli, duman çıkarmaz 😄"
+  },
+  {
+   "cat": "gelistirme-gunlugu",
+   "n": 2,
+   "title": "Logivia Nasıl Geliştirildi? Part 2 – Menü, Mağaza ve 5 Dil #logivia #oyungeliştirme",
+   "desc": "Logivia'nın geliştirme günlüğünün ikinci bölümü! Bu videoda bulmacaların ötesindeki dünyaya bakıyoruz: açılış ekranı, tek ekrana sığan ana menü, coin ve mağaza dengesi, hiç bitmeyen görevler, 5 dil desteği ve nazik hatırlatma bildirimleri.\n\n00:00 Giriş\n00:05 Bu videoda\n00:27 Geçen bölümde\n00:53 İlk izlenim\n01:32 Ana menü\n02:22 Mağaza\n03:44 Görevler\n04:37 5 dil\n05:39 Ayarlar\n05:54 Bildirimler\n06:21 Sırada: Part 3\n\n🎮 Logivia ve diğer oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#oyungeliştirme #devlog #indiegame #bulmacaoyunu #mobiloyun #nutzdevgames",
+   "tags": "logivia, oyun geliştirme, devlog, geliştirme günlüğü, indie oyun, mobil oyun, bulmaca oyunu, zeka oyunu, android oyun, oyun tasarımı, nutz dev games, oyun nasıl yapılır",
+   "insta": "Logivia nasıl geliştirildi? Part 2 yayında! 🧩\nAna menü, mağaza, bitmeyen görevler ve 5 dil… Oyunun bulmacaların ötesindeki dünyasını anlattık.\n\nTamamı YouTube'da: @NutzDevGames ▶️\n🎮 nutzdev.com\n\n#logivia #oyungeliştirme #keşfet #indiegame #mobiloyun",
+   "tiktok": "Logivia nasıl geliştirildi? Part 2 🧩 Menü, mağaza, görevler ve 5 dil! Tamamı YouTube'da: @NutzDevGames\n\n#logivia #oyungeliştirme #keşfet #fyp #indiegame",
+   "yt_h": [
+    "#logivia",
+    "#oyungeliştirme"
+   ],
+   "ig_h": [
+    "#logivia",
+    "#oyungeliştirme",
+    "#keşfet",
+    "#indiegame",
+    "#mobiloyun"
+   ],
+   "tk_h": [
+    "#logivia",
+    "#oyungeliştirme",
+    "#keşfet",
+    "#fyp",
+    "#indiegame"
+   ],
+   "plan": "Hazır",
+   "dur": 421.9,
+   "voice": "Bu videoda, Logivia'nın bulmacaların ötesindeki dünyasına bakıyoruz. İlk açılış ekranı. Tek ekrana sığan ana menü. Coin ve mağaza dengesi. Hiç bitmeyen görevler. Beş dil. Ve oyunu sana nazikçe hatırlatan küçük bildirimler.\n\n[1 · GİRİŞ · ekranda: Part 1'den kısa kesitler]\nGeçen bölümde Logivia'nın kalbine indik: altı bulmaca oyunu, her birinin kendine has kuralları ve seviye seviye artan zorluk. Ama iyi bir oyun sadece bulmacalardan ibaret değil. Oyuncuyu kapıda karşılayan, ona yol gösteren, her açışında \"bugün ne var?\" dedirten bir dünya da gerekiyor. Geliştirme günlüğünün ikinci bölümünde, işte o dünyayı nasıl kurduğumuzu anlatıyoruz. Hazırsan başlayalım.\n\n[2 · İLK İZLENİM · ekranda: Nutz Games yükleme ekranı → Logivia logosu]\nHer şey ilk saniyelerde başlıyor. Oyunu açtığında seni önce stüdyomuzun maskotu karşılıyor: oyun kumandası tutan küçük cevizimiz. Altında dolan bir yükleme çubuğu ve kısa bir mesaj var. Bu ekranı bilerek sade tuttuk. Amacımız oyuncuyu bekletmek değil; \"bu oyunu küçük ama özenli bir ekip yaptı\" hissini daha ilk anda vermek.\nYükleme bitince sahne Logivia'ya geçiyor. Logodaki harfler, birer kelime oyunu taşı gibi tasarlandı; her birinin köşesinde küçük bir sayı var. Bu, oyunun içindeki Kelime Terazisi'ne de küçük bir selam.\n\n[3 · ANA MENÜ · ekranda: ana menü → Oyna → oyun listesi]\nAna menüyü tasarlarken kendimize tek bir kural koyduk: Her şey tek ekrana sığacak, kaydırmak yok. Çünkü bir bulmaca oyununu çoğu zaman otobüste, sırada beklerken ya da yatmadan önce birkaç dakikalığına açarsın. O kısa anda aradığını bulmak için ekranı aşağı yukarı kaydırmak istemezsin.\nBu yüzden menüyü dört parçaya indirdik. Ortada kocaman bir Oyna düğmesi; parmağının ilk gideceği yer. Altında üç küçük kapı: Görevler, Mağaza ve Ayarlar.\nOyna'ya dokunduğunda altı oyunun hepsi tek listede seni bekliyor. Her kartta oyunun simgesi, tek cümlelik bir açıklaması ve kaldığın seviye var. Hangi oyunda nerede kaldığını aklında tutmana gerek yok; oyun bunu senin yerine hatırlıyor.\n\n[4 · MAĞAZA · ekranda: mağaza rafları, tema değişimi]\nBulmaca çözdükçe coin kazanıyorsun. Ama burada bizi en çok düşündüren soru şuydu: Coin ne işe yarayacak? Birçok oyunda bir süre sonra coinler hesapta birikip duruyor ve anlamını yitiriyor. Biz Logivia'nın uzun soluklu bir oyun olmasını istiyoruz; bu yüzden coinin her zaman harcanacak bir yeri olsun istedik.\nMağazayı da bu düşünceyle çeşitlendirdik. İlk raf temalar. Gece yarısının koyu mavisinden ormanın yeşiline, gün batımından okyanusa, hatta altın bir saraya kadar oyunun bütün havasını değiştiren temalar var. Bir tema aldığında sadece arka plan değil; kartlar, düğmeler, bütün renkler birlikte değişiyor.\nSonra harf karoları geliyor: Logodaki o taşların görünümünü pastelden neona kadar farklı stillerle değiştirebiliyorsun. Bir de içinden ne çıkacağı belli olmayan gizemli bir kutu var; biraz şans, biraz heyecan. Son olarak geliştirmeler: Süreli modlarda sana nefes aldıran, hayatta kalma modunda seni bir kez daha ayağa kaldıran güçlendirmeler.\nFiyatları da bilinçli olarak kademeli tuttuk. Kolay ulaşılan şeylerin yanında, uğruna biraz emek vermen gereken hedefler de var. Böylece her oturumda \"sıradaki ne olacak?\" diye bir hedefin oluyor.\n\n[5 · GÖREVLER · ekranda: görevler ekranı]\nPeki her gün oyuna dönmek için bir sebep? İşte burada görevler devreye giriyor. Görevler ekranında aynı anda birkaç küçük hedef görüyorsun: belli bir oyunda birkaç seviye çözmek ya da saate karşı modunda tek turda birkaç bulmaca bitirmek gibi. Her görevin altında ilerlemeni gösteren bir çubuk ve tamamladığında alacağın ödül var.\nAma asıl önemli detay şu: Görevler hiç bitmiyor. Birini tamamladığın anda yerine hemen yenisi geliyor. Biz buna \"boş ekran yok\" kuralı diyoruz. Oyuncu hiçbir zaman \"yapacak bir şey kalmadı\" ekranıyla karşılaşmamalı.\nGörevler, oyuncuyu nazikçe farklı oyunlara da yönlendiriyor. Hep Işığın Rotası oynayan biri, bir görev sayesinde Rakam Kafesi'ni de deniyor ve belki de yeni favorisini buluyor.\n\n[6 · BEŞ DİL · ekranda: dil bayrakları, dil değişince menü ve oyun adları, Arapça ekran]\nLogivia'yı ilk günden sadece Türkiye için değil, dünya için düşündük. Oyun beş dilde oynanabiliyor: Türkçe, İngilizce, Almanca, İspanyolca ve Arapça. Her dilin yanında o dilin bayrağı duruyor ki aradığını bir bakışta bulasın.\nBurada sadece menüleri çevirmekle yetinmedik. Oyunların isimleri de her dil için ayrı ayrı düşünüldü; Gordion Düğümü ya da Işığın Rotası, her dilde aynı güçlü anlamı taşıyacak şekilde yeniden yazıldı.\nArapça ise bizim için ayrı bir sınav oldu. Arapça sağdan sola yazılıyor; bu yüzden o dil seçildiğinde ekranın düzeni de aynaya bakar gibi tersine dönüyor.\nVe belki de en zorlu kısım: Kelime Terazisi. Bu oyunda gerçek kelimeler kuruyorsun. Yani her dilde, o dilin kendi kelimeleri ve kendi harfleriyle çalışması gerekiyordu. Almanca oynayan Almanca, İspanyolca oynayan İspanyolca kelimeler kuruyor.\n\n[7 · AYARLAR · ekranda: ayarlar ekranı]\nAyarlar ekranını da menü gibi sade tuttuk. Temanı seçiyorsun, dilini değiştiriyorsun; sesi ve titreşimi tek dokunuşla açıp kapatabiliyorsun. Gece yatakta sessizce oynamak isteyen biri için bu küçük düğmeler büyük fark yaratıyor.\n\n[8 · HATIRLATMALAR · ekranda: telefon bildirimleri canlandırması]\nSon bir detay: bildirimler. Kimse bildirim yağmuruna tutulmak istemez. Bu yüzden Logivia seni boğmadan, belli aralıklarla ve nazikçe hatırlıyor. Her hatırlatmanın metni farklı: Bazen günün bulmacasının hazır olduğunu söylüyor, bazen mağazadaki yeni temaları fısıldıyor. Bildirim sesini de özel seçtik: tahta bir taşın masaya konuşunu andıran yumuşak, kısa bir \"tok\".\n\n[9 · KAPANIŞ · ekranda: Logivia logosu → Part 3 ipucu → nutz? takip kartı]\nBu bölümde Logivia'nın bulmacaların etrafındaki dünyasını anlattık: menüsünden mağazasına, görevlerinden beş diline kadar. Bir sonraki ve son bölümde ise oyunun sesini, hissini ve belki de en heyecanlı kısmı anlatacağız: Logivia'yı nasıl yayına çıkardığımızı. Ve sonunda sana küçük bir davetimiz olacak. Kaçırmamak için kanala abone olmayı unutma. Görüşmek üzere!",
+   "video": "videos/gelistirme-gunlugu/logivia_devlog_part2.mp4",
+   "img": "thumbs/gelistirme-gunlugu/logivia_devlog_part2.jpg"
   }
  ],
  "schedule": {
