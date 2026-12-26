@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T08:30:48Z",
+ "updated": "2026-12-26T15:21:31Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -83,6 +83,13 @@
    "emoji": "🛠️",
    "order": 5.5,
    "note": "Logivia Nasıl Geliştirildi? Part 1 kanalda yayınlandı; Part 2 ve Part 3 sırayla. Yatay (normal) video, Shorts değil."
+  },
+  {
+   "id": "son-nobet",
+   "name": "Son Nöbet",
+   "emoji": "🗼",
+   "order": 2.2,
+   "note": "Deniz feneri gizemi, 30 bölüm. #1'den sırayla yayınla."
   }
  ],
  "items": [
@@ -2388,6 +2395,70 @@
    "voice": "Bir oyun ne zaman gerçekten bitmiş sayılır? Son seviyeyi tasarladığında mı, yoksa ilk oyuncu onu telefonuna indirdiğinde mi? Cevabı, geliştirme günlüğünün bu final bölümünde.\n\nİlk bölümde altı bulmaca oyununu ve zorluğun nasıl arttığını anlattık. İkinci bölümde menüyü, mağazayı, görevleri ve beş dili konuştuk. Artık elimizde oynanabilir, dolu dolu bir oyun vardı. Peki sonra ne oldu?\n\nBir bulmaca oyununda en küçük detaylar bile hissedilir. Bir aynayı çevirdiğinde, bir bloğu kaydırdığında ya da bir harfe dokunduğunda, oyunun sana küçük bir sesle cevap vermesi gerekir. Bulmacayı çözdüğün an ise ayrı bir ödül: kısa, tatlı bir ses ve elinde hissettiğin hafif bir titreşim.\nBurada dengeyi tutturmak kolay değil. Sesler çok baskın olursa yorar, çok sönük olursa oyun cansız kalır. Biz her sesi, uzun süre oynasan bile kulağı rahatsız etmeyecek şekilde seçtik. Ve tabii ki, sessizlik isteyenler için her şey ayarlardan tek dokunuşla kapanıyor.\n\nLogivia'yı tasarlarken verdiğimiz en önemli kararlardan biri şuydu: Oyun internet olmadan da tamamen oynanabilecek. Metroda, uçakta, çekmeyen bir köy evinde… Bulmacalar her zaman cebinde.\nİlerlemen de telefonunda saklanıyor. Kaldığın seviye, kazandığın coinler, aldığın temalar; hepsi seni bekliyor.\n\nOyunun ilk hâli tek bir ekranda harika görünüyordu. Ama dünyada yüzlerce farklı telefon var: küçükler, büyükler, uzunlar, genişler. Küçük bir ekranda taşan bir yazı ya da büyük bir ekranda boş kalan bir köşe, oyuncunun gözünden kaçmaz.\nBu yüzden Logivia'yı farklı ekran boyutlarında tek tek denedik. Düğmeler, kartlar ve yazılar, hangi telefonda açarsan aç, yerini bilecek şekilde ayarlandı.\n\nSonra sıra geldi oyunu dünyaya açmaya. Önce bir yüz gerekiyordu: Logodaki kelime taşlarından doğan, üç küçük harf taşıyla Logivia'yı anlatan bir ikon.\nArdından mağaza sayfası: oyunu birkaç saniyede anlatan ekran görüntüleri ve açıklamalar.\nVe en heyecanlı kısım: test. Oyunu önce küçük bir grupla paylaştık. Gelen her geri bildirim, oyunu bir adım daha iyileştirdi. Bugün Logivia, bu sürecin ikinci büyük sürümüne hazırlanıyor.\n\nBir de şunu düşündük: İnsanlar bir oyunu indirmeden önce biraz tadına bakmak ister. Bu yüzden stüdyomuzun sitesi nutzdev.com'da, Logivia'yı doğrudan tarayıcında deneyebiliyorsun. Bir bölüm oyna, hoşuna giderse telefonuna indir ve maceraya oradan devam et.\n\nVe söz verdiğimiz davet: Logivia'nın yeni sürümlerini herkesten önce denemek ister misin? Beta'ya katılmak çok kolay. Önce nutzdev.com'a gir. Beta testine katıl bölümüne geç. Adını yaz. Sonra Google Play'de kullandığın e-posta adresini yaz; davet bu adrese gelecek. İstersen telefonunun modelini ve Android sürümünü de ekle. Denemek istediğin oyunu seç. Ve Beta'ya katıl düğmesine dokun. Bu mesajı gördüysen tamamdır. Seni aramızda görmek için sabırsızlanıyoruz!\n\nVe geldik geliştirme günlüğünün sonuna. Bir fikirle başlayan bu yolculuk; altı oyun, beş dil ve kocaman bir bulmaca dünyasıyla devam ediyor. Ama bu bir son değil. Logivia büyümeye, yeni oyunlar eklenmeye devam edecek. Bu yolculukta bizimle olduğun için teşekkürler. Takipte kal, görüşmek üzere!",
    "video": "videos/gelistirme-gunlugu/logivia_devlog_part3.mp4",
    "img": "thumbs/gelistirme-gunlugu/logivia_devlog_part3_kapak_v2.jpg"
+  },
+  {
+   "cat": "son-nobet",
+   "n": 1,
+   "title": "20 yıl önce batan tekneden çağrı geldi 📻 | Son Nöbet #1 #hikaye #animasyon",
+   "desc": "Rıza 31 yıldır bu fenerin bekçisi ve bu gece son nöbeti. Fırtınanın ortasında telsizden bir tekne yardım istiyor. Ama o tekne 20 yıl önce batmış…\n\nSence o gece feneri kim söndürdü? Tahminini yoruma yaz 👇\nSon Nöbet animasyon serisinin 1. bölümü. Devamını kaçırmamak için abone ol.\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#kısahikaye #gizem #animasyonserisi #denizfeneri #nutzdevgames",
+   "tags": "kısa hikaye, animasyon hikaye, gizemli hikaye, animasyon serisi, son nöbet, deniz feneri, türkçe animasyon, nutz dev games, son nöbet 1. bölüm, telsiz, sonu sürprizli hikaye",
+   "insta": "Son Nöbet · Bölüm 1 📻\nTelsizden bir tekne yardım istiyor. Ama o tekne 20 yıl önce batmış…\n\nO gece feneri kim söndürdü? Tahminini yorumlara yaz 👇\n▶️ YouTube: @NutzDevGames\n\n#hikaye #animasyon #keşfet #gizem #kısahikaye",
+   "tiktok": "20 yıl önce batan tekneden çağrı geldi 📻 Sonunu bekle 👀 Son Nöbet · Bölüm 1\n\n#hikaye #animasyon #keşfet #fyp #gizem",
+   "yt_h": [
+    "#hikaye",
+    "#animasyon"
+   ],
+   "ig_h": [
+    "#hikaye",
+    "#animasyon",
+    "#keşfet",
+    "#gizem",
+    "#kısahikaye"
+   ],
+   "tk_h": [
+    "#hikaye",
+    "#animasyon",
+    "#keşfet",
+    "#fyp",
+    "#gizem"
+   ],
+   "plan": "Sırayla yayınla",
+   "dur": 74.1,
+   "voice": "Kerem: Feneri göremiyoruz! Tekrar ediyorum, feneri göremiyoruz!\nAnlatıcı: Rıza, otuz bir yıldır bu fenerin bekçisi. Bu gece, son nöbeti.\nAnlatıcı: Elif, feneri otomatik sisteme geçirmek için geldi. Fırtına yüzünden geceyi burada geçirecek.\nElif: Rıza Bey, yarın sabah sistemi açıyorum. Hazır mısınız?\nRıza: Otuz bir yıl bu ışığı ben yaktım. Bir gece bile söndürmedim.\nKerem: Kuzey Feneri, burası Yakamoz! Su alıyoruz!\nRıza: Yakamoz, Kuzey Feneri dinliyor. Konumunuz nedir?\nElif: Nasıl göremezler? Fener yanıyor.\nElif: Bir dakika... Yakamoz kayıtlarda var. Yirmi yıl önce batmış.\nRıza: Kapat şu telsizi.\nElif: Siz bu tekneyi tanıyor musunuz?\nKerem: Baba... Baba, duyuyor musun?\nElif: Rıza Bey... O kim?\nRıza: Oğlum...\nAnlatıcı: Kerem. Rıza'nın oğlu. Yirmi yıl önce, Yakamoz teknesiyle battı.",
+   "video": "videos/son-nobet/son_nobet_1.mp4",
+   "img": "thumbs/son-nobet/son_nobet_1_kapak.jpg"
+  },
+  {
+   "cat": "son-nobet",
+   "n": 2,
+   "title": "20 yıllık kayıtta tanıdık bir ses vardı 📼 | Son Nöbet #2 #hikaye #animasyon",
+   "desc": "Telsizdeki ses, Rıza'nın 20 yıl önce ölen oğluna aitti. Kaydı birlikte dinlemeye karar verdiler. Ama bantta bir ses daha vardı ve o ses fenerin içinden geliyordu…\n\nO gece fenerde iki yabancı vardı. Sence ikincisi kimdi? Tahminini yoruma yaz 👇\nSon Nöbet animasyon serisinin 2. bölümü. Devamını kaçırmamak için abone ol.\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#kısahikaye #gizem #animasyonserisi #denizfeneri #nutzdevgames",
+   "tags": "kısa hikaye, animasyon hikaye, gizemli hikaye, animasyon serisi, son nöbet, deniz feneri, türkçe animasyon, nutz dev games, son nöbet 2. bölüm, gizli kayıt, sonu sürprizli hikaye",
+   "insta": "Son Nöbet · Bölüm 2 📼\n20 yıllık kayıtta bir ses daha vardı. Ve Elif o sesi tanıyordu…\n\nO gece fenerdeki ikinci yabancı kimdi? Tahminini yorumlara yaz 👇\n▶️ YouTube: @NutzDevGames\n\n#hikaye #animasyon #keşfet #gizem #kısahikaye",
+   "tiktok": "20 yıllık kayıtta tanıdık bir ses vardı 📼 Sonunu bekle 👀 Son Nöbet · Bölüm 2\n\n#hikaye #animasyon #keşfet #fyp #gizem",
+   "yt_h": [
+    "#hikaye",
+    "#animasyon"
+   ],
+   "ig_h": [
+    "#hikaye",
+    "#animasyon",
+    "#keşfet",
+    "#gizem",
+    "#kısahikaye"
+   ],
+   "tk_h": [
+    "#hikaye",
+    "#animasyon",
+    "#keşfet",
+    "#fyp",
+    "#gizem"
+   ],
+   "plan": "Sırayla yayınla",
+   "dur": 65.9,
+   "voice": "Kerem: Baba! Fener neden söndü?\nAnlatıcı: Telsizdeki ses, Rıza'nın yirmi yıl önce ölen oğluna aitti.\nElif: Oğlunuz yirmi yıl önce ölmüş. Bu ses nereden geliyor?\nElif: Bir dakika... Şu cihaz. Ben fişi takınca çalışmaya başladı.\nRıza: O bir kayıt. O gecenin kaydı.\nElif: Ama raporda çağrı alınmadı yazıyor. Yalan mı söylediniz?\nRıza: Uyuyakalmıştım. Uyandığımda fener sönüktü.\nRıza: Kaydı sakladım. Sonuna kadar dinlemeye hiç cesaret edemedim.\nElif: O zaman birlikte dinleyelim.\nTarık: Adam uyuyor. Feneri söndürüyorum.\nRıza: Bu ses fenerin içinden geliyor. O gece burada biri varmış.\nElif: Ben... Bu sesi tanıyorum.\nRıza: Kim o?\nElif: Babam.\nAnlatıcı: O gece fenerde iki yabancı vardı. Biri, Elif'in babasıydı.",
+   "video": "videos/son-nobet/son_nobet_2.mp4",
+   "img": "thumbs/son-nobet/son_nobet_2_kapak.jpg"
   }
  ],
  "schedule": {
