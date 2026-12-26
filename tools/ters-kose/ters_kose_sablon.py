@@ -34,8 +34,8 @@ SOURCE_DIR = '/home/claude/nutz-yayin/videos/ters-kose'
 DATA_FILE = '/home/claude/tk2/tk_data.json'
 OUT_DIR = '/home/claude/tk2/out'
 SFX_DIR = '/home/claude/tk2/sfx'
-STAMP = '/home/claude/tk2/yeni/stamp.png'   # orijinal YANLIŞ damgası (orijinal videodan çıkarıldı)
-OUT_NAME = 'ters_kose_{n}_v5.mp4'   # her yeniden üretimde sürümü artır (uygulama önbelleği için)
+STAMP = '/home/claude/tk2/yeni/stamp_tam.png'
+OUT_NAME = 'ters_kose_{n}_v1.mp4'   # her yeniden üretimde sürümü artır (uygulama önbelleği için)
 # Şablon geometrisi (1080x1920, orijinal Ters Köşe yerleşimi)
 W, H, FPS, SR = 1080, 1920, 30, 44100
 HEADER_Y = (200, 470)          # "Düşün…" başlığı ile değişen bölge
@@ -93,8 +93,17 @@ def tick(f0, dur=.07):
     return (np.sin(2 * np.pi * f0 * t) * np.exp(-t * 55) + .4 * np.sin(2 * np.pi * f0 * 2 * t) * np.exp(-t * 80)).astype(np.float32)
 
 # ───────────── görsel yardımcılar ─────────────
+EP = 0
+NUM_FONT = ImageFont.truetype('/usr/share/fonts/opentype/inter/Inter-Bold.otf', 42)
+def badge(f, n):
+    """#10 rozetindeki numarayı n ile değiştirir."""
+    for y in range(192, 248): f[y, 664:756] = f[y, 762]
+    im = Image.fromarray(f[:, :, ::-1].copy()); ImageDraw.Draw(im).text((666, 219), f'#{n}', font=NUM_FONT, fill=(250, 214, 104), anchor='lm')
+    return np.array(im)[:, :, ::-1].copy()
+
 def grab(cap, t):
-    cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000); ok, f = cap.read(); return f
+    cap.set(cv2.CAP_PROP_POS_MSEC, t * 1000); ok, f = cap.read()
+    return badge(f, EP) if ok and EP > 10 else f
 
 def paste(fr, rgba, x, y, a=1.0):
     h, w = rgba.shape[:2]; x0, y0, x1, y1 = max(x, 0), max(y, 0), min(x + w, W), min(y + h, H)
@@ -178,7 +187,8 @@ def back(x):
 def build(n, stills=None):
     S = SETTINGS; D = json.load(open(DATA_FILE))[str(n)]
     first = D.get('first', n == 1)
-    src = f'{SOURCE_DIR}/ters_kose_{n}_v2.mp4'
+    global EP; EP = n
+    src = f'{SOURCE_DIR}/ters_kose_{min(n, 10)}_v2.mp4'   # 11+ : #10'un zemini kullanılır, rozetteki numara yenilenir
     cap = cv2.VideoCapture(src)
     orig = load_audio(src)
     # 1) seslendirme parçaları → yeni zaman çizelgesi
@@ -257,7 +267,7 @@ def build(n, stills=None):
             f = WB.copy(); ts = P['wrong2']['t0']
             if tt >= ts:
                 k = (tt - ts) / .22; sc_ = 1.6 - .6 * min(1, k) ** .5
-                K.paste(f, stamp, (W - stamp.shape[1]) // 2, 860, min(1, k * 1.5), sc_)
+                K.paste(f, stamp, (W - stamp.shape[1]) // 2, 850, min(1, k * 1.5), sc_)
                 K.paste(f, *why[:3], a=min(1, (tt - ts - .15) / .25))
             return f
         lt = tt - P['correct']['t0']; f = GB0.copy(); d = P['correct']['t1'] - P['correct']['t0']
@@ -405,7 +415,7 @@ def build(n, stills=None):
 
 if __name__ == '__main__':
     arg = sys.argv[1]
-    eps = range(1, 11) if arg == 'all' else [int(arg)]
+    eps = range(1, 17) if arg == 'all' else [int(arg)]
     if '--still' in sys.argv:
         st = sys.argv[sys.argv.index('--still') + 1:]
         for n in eps: print(n, build(n, stills=st))
