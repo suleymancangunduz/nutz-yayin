@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-26T15:38:17Z",
+ "updated": "2026-12-28T12:41:40Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1859,8 +1859,8 @@
    ],
    "plan": "",
    "voice": "Geçen dosyanın cevabı: Bekçi!\nAynadaki 08:20, gerçekte 03:40'tı. Doğru şifre onun cebindeydi.\nÜstelik bütün gece yağmurda nöbet tuttuğunu söyledi ama kupkuruydu.\nŞimdi yeni dosya...\nGece boyunca kar yağdı. Sabah, kasadaki altınlar yoktu.\nİpuçları: Kar sabah 06.00'da durdu. Karda tek bir iz var: evden çıkıp geri dönen. Kasa içeriden açılmış, hırsız evden biri.\nÜç şüpheli var.\nAşçı Zeynep: \"Sabah 06.30'da odun almaya çıktım, sonra hep mutfaktaydım.\"\nMisafir Kerem: \"Bütün gece uyudum. Hiçbir ses duymadım.\"\nBahçıvan Rıza: \"Geceyi köydeki evimde geçirdim. Sabah 07.00'de yürüyerek geldim.\"\nBiri yalan söylüyor. Sence kim? Cevabını yorumlara yaz, çözüm bir sonraki videoda!",
-   "dur": 38.1,
-   "video": "videos/gizemli-dunya/gizemli_dunya_2.mp4",
+   "dur": 53.4,
+   "video": "videos/gizemli-dunya/gizemli_dunya_2_sesli.mp4",
    "img": "thumbs/gizemli-dunya/gizemli_dunya_2_v2.jpg",
    "answer": "Bahçıvan Rıza",
    "answer_note": "Kar 06.00'da durdu. 07.00'de yürüyerek geldiyse karda izi olmalıydı ama tek iz aşçınınki.",
