@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-28T12:41:40Z",
+ "updated": "2026-12-29T05:07:36Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -90,6 +90,13 @@
    "emoji": "🗼",
    "order": 2.2,
    "note": "Deniz feneri gizemi, 30 bölüm. #1'den sırayla yayınla."
+  },
+  {
+   "id": "emanet-hayat",
+   "name": "Emanet Hayat",
+   "emoji": "💌",
+   "order": 2.1,
+   "note": "3 sezon, 30 bölüm: 1. sezon #1–#10, 2. sezon #11–#20, 3. sezon #21–#30. #10, #20 ve #30 sezon finali. Her bölüm A/B oylamasıyla biter; sonucu Claude’a yaz, sonraki bölüm ona göre eklenir."
   }
  ],
  "items": [
@@ -2715,6 +2722,38 @@
    "voice": "Tarık: Rıza Bey, bu mektubu bulduğunuzda ben çok uzakta olacağım.\nAnlatıcı: Kutudan bir mektup çıktı. Elif, babasının el yazısını hemen tanıdı.\nTarık: Bana yalnızca beş dakika dediler. Feneri beş dakika söndür, borcun silinsin.\nElif: Borcu varmış. Bize hiç söylemedi.\nTarık: Denizde tekne olduğunu bilmiyordum. Yemin ederim bilmiyordum.\nRıza: Devam et kızım. Oku.\nTarık: Oğlunuzun sesini duyunca feneri yeniden yakmak istedim. Beni durdurdular.\nElif: Durdurmuşlar. Yakmak istemiş!\nRıza: Kim durdurmuş? Adını yazmış mı?\nTarık: O gece olanların kanıtı hâlâ...\nElif: Sayfanın devamı yok. Yırtılmış.\nRıza: Sus. Duydun mu?\nElif: Kapı.\nAnlatıcı: Haldun gelmişti.",
    "video": "videos/son-nobet/son_nobet_10.mp4",
    "img": "thumbs/son-nobet/son_nobet_10_kapak.jpg"
+  },
+  {
+   "cat": "emanet-hayat",
+   "n": 1,
+   "title": "Alacaklısı kapıya çiçekle geldi 💐 | Emanet Hayat #1 #animasyon #hikaye",
+   "desc": "Kemal’in 850.000 TL borcu var ve yarın evleniyor. Alacaklısı Rıfkı ise kapıda, elinde çiçekle: “Düğüne davetli miyim, icraya mı geleyim?”\n\nKararı sen veriyorsun 👇\nA) Düğüne davet et\nB) Evde yok numarası\n\nYoruma A ya da B yaz. En çok oy alan seçenek 2. bölümde yaşanacak!\nEmanet Hayat · 1. Sezon 1. Bölüm\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#emanethayat #interaktifhikaye #komedi #animasyonserisi #nutzdevgames",
+   "tags": "emanet hayat, animasyon dizi, interaktif hikaye, kararı sen ver, komik animasyon, türkçe animasyon, kısa hikaye, sen olsan ne yapardın, animasyon serisi, nutz dev games, emanet hayat 1. bölüm",
+   "insta": "Emanet Hayat · 1. Sezon 1. Bölüm 💐\nKemal’in 850.000 TL borcu var, yarın evleniyor ve alacaklısı kapıda!\n\nA) Düğüne davet et\nB) Evde yok numarası\n\nKararı sen ver: yoruma A ya da B yaz, kazanan 2. bölümde yaşanacak 👇\n▶️ YouTube: @NutzDevGames\n\n#animasyon #hikaye #keşfet #komedi #senolsan",
+   "tiktok": "Alacaklısı kapıya çiçekle geldi 💐 Sen olsan ne yapardın?\nA) Düğüne davet et  B) Evde yok numarası\nYoruma yaz, kazanan 2. bölümde yaşanacak 👇\n\n#animasyon #hikaye #keşfet #fyp #komedi",
+   "yt_h": [
+    "#animasyon",
+    "#hikaye"
+   ],
+   "ig_h": [
+    "#animasyon",
+    "#hikaye",
+    "#keşfet",
+    "#komedi",
+    "#senolsan"
+   ],
+   "tk_h": [
+    "#animasyon",
+    "#hikaye",
+    "#keşfet",
+    "#fyp",
+    "#komedi"
+   ],
+   "plan": "1. Sezon · Bölüm 1 · Yayınla, oyları bekle",
+   "dur": 25.4,
+   "voice": "Anlatıcı: Bu adamın hayatı artık sende! Kemal, otuz dört yaşında. Sekiz yüz elli bin lira borcu var. Ve yarın düğünü var!\nAnlatıcı: Önceki oyuncu sana bir not bırakmış: Buzdolabının arkasına bakma.\nRıfkı: Düğüne davetli miyim... icraya mı geleyim?\nAnlatıcı: Sen olsan ne derdin? Yorumlara yaz!",
+   "video": "videos/emanet-hayat/emanet_hayat_s1_b1.mp4",
+   "img": "thumbs/emanet-hayat/emanet_hayat_s1_b1_kapak.jpg"
   }
  ],
  "schedule": {
