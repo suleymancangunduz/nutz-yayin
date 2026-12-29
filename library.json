@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T05:28:00Z",
+ "updated": "2026-12-29T05:34:05Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -90,6 +90,13 @@
    "emoji": "💌",
    "order": 2.1,
    "note": "3 sezon, 30 bölüm: 1. sezon #1–#10, 2. sezon #11–#20, 3. sezon #21–#30. #10, #20 ve #30 sezon finali. Her bölüm A/B oylamasıyla biter; sonucu Claude’a yaz, sonraki bölüm ona göre eklenir."
+  },
+  {
+   "id": "top-ne-ciziyor",
+   "name": "Top Ne Çiziyor?",
+   "emoji": "🏀",
+   "order": 2.15,
+   "note": "Topun ne çizdiğini başlıkta, kapakta ve açıklamada söyleme. TikTok’ta #topneçiziyor etiketi kullanılmaz."
   }
  ],
  "items": [
