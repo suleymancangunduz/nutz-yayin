@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-29T05:40:50Z",
+ "updated": "2026-12-29T05:54:15Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1058,7 +1058,8 @@
    "answer": "5 lira",
    "answer_note": "Oyuncak 105, pil 5. Toplam 110, fark 100",
    "question": "Oyuncak ile pil toplam 110 TL, oyuncak pilden 100 TL pahalı. Pil kaç TL?",
-   "answer_copy": "✅ Cevap: 5 lira\nOyuncak 105, pil 5. Toplam 110, fark 100"
+   "answer_copy": "✅ Cevap: 5 lira\nOyuncak 105, pil 5. Toplam 110, fark 100",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1094,7 +1095,8 @@
    "answer": "5 dakika",
    "answer_note": "100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar",
    "question": "5 makine 5 dakikada 5 ürün yapıyor. 100 makine 100 ürünü kaç dakikada yapar?",
-   "answer_copy": "✅ Cevap: 5 dakika\n100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar"
+   "answer_copy": "✅ Cevap: 5 dakika\n100 makine aynı anda çalışır, 5 dakikada 100 ürün çıkar",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1129,7 +1131,8 @@
    "answer": "12",
    "answer_note": "Her ay en az 28 gün çeker.",
    "question": "Bazı aylar 31 gün çeker. Peki kaç ay 28 gün çeker?",
-   "answer_copy": "✅ Cevap: 12\nHer ay en az 28 gün çeker."
+   "answer_copy": "✅ Cevap: 12\nHer ay en az 28 gün çeker.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1164,7 +1167,8 @@
    "answer": "2",
    "answer_note": "Aldığın 2 elma artık senin.",
    "question": "Masada 3 elma var, 2 tanesini aldın. Kaç elman var?",
-   "answer_copy": "✅ Cevap: 2\nAldığın 2 elma artık senin."
+   "answer_copy": "✅ Cevap: 2\nAldığın 2 elma artık senin.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1199,7 +1203,8 @@
    "answer": "1",
    "answer_note": "İki avuç kum birleşince tek, büyük bir avuç olur.",
    "question": "Bir avuç kumu bir avuç kumla birleştiriyorsun. Kaç avuç kum olur?",
-   "answer_copy": "✅ Cevap: 1\nİki avuç kum birleşince tek, büyük bir avuç olur."
+   "answer_copy": "✅ Cevap: 1\nİki avuç kum birleşince tek, büyük bir avuç olur.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1234,7 +1239,8 @@
    "answer": "Hiçbir tarafa",
    "answer_note": "Horozlar yumurtlamaz!",
    "question": "Bir horoz çatının tam tepesinde yumurtluyor. Yumurta hangi tarafa düşer?",
-   "answer_copy": "✅ Cevap: Hiçbir tarafa\nHorozlar yumurtlamaz!"
+   "answer_copy": "✅ Cevap: Hiçbir tarafa\nHorozlar yumurtlamaz!",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1269,7 +1275,8 @@
    "answer": "3",
    "answer_note": "Üç ördek tek sırada yürüyor.",
    "question": "İki ördeğin önünde bir ördek, iki ördeğin arkasında bir ördek, ortada da bir ördek var. Toplam kaç ördek var?",
-   "answer_copy": "✅ Cevap: 3\nÜç ördek tek sırada yürüyor."
+   "answer_copy": "✅ Cevap: 3\nÜç ördek tek sırada yürüyor.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1304,7 +1311,8 @@
    "answer": "0",
    "answer_note": "Çukurda toprak olmaz!",
    "question": "2 m × 2 m × 2 m'lik bir çukur kazdın. Çukurda kaç metreküp toprak var?",
-   "answer_copy": "✅ Cevap: 0\nÇukurda toprak olmaz!"
+   "answer_copy": "✅ Cevap: 0\nÇukurda toprak olmaz!",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1339,7 +1347,8 @@
    "answer": "Kibrit",
    "answer_note": "Önce kibriti yakman gerekir!",
    "question": "Karanlık bir odadasın ve tek bir kibritin var. Odada mum, gaz lambası ve soba var. İlk neyi yakarsın?",
-   "answer_copy": "✅ Cevap: Kibrit\nÖnce kibriti yakman gerekir!"
+   "answer_copy": "✅ Cevap: Kibrit\nÖnce kibriti yakman gerekir!",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1374,7 +1383,8 @@
    "answer": "Sonuncuyu geçemezsin",
    "answer_note": "Sonuncunun arkasında kimse yok; onu geçmek mümkün değil!",
    "question": "Bir yarışta sonuncuyu geçtin. Şimdi kaçıncısın?",
-   "answer_copy": "✅ Cevap: Sonuncuyu geçemezsin\nSonuncunun arkasında kimse yok; onu geçmek mümkün değil!"
+   "answer_copy": "✅ Cevap: Sonuncuyu geçemezsin\nSonuncunun arkasında kimse yok; onu geçmek mümkün değil!",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1409,7 +1419,8 @@
    "answer": "1 büyük pizza",
    "answer_note": "Çapı 2 katı olan pizzanın alanı 4 katıdır: 1 büyük = 4 küçük pizza.",
    "question": "40 cm'lik 1 pizza mı daha çok, 20 cm'lik 3 pizza mı?",
-   "answer_copy": "✅ Cevap: 1 büyük pizza\nÇapı 2 katı olan pizzanın alanı 4 katıdır: 1 büyük = 4 küçük pizza."
+   "answer_copy": "✅ Cevap: 1 büyük pizza\nÇapı 2 katı olan pizzanın alanı 4 katıdır: 1 büyük = 4 küçük pizza.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1656,7 +1667,8 @@
    "answer": "Perşembe",
    "answer_note": "Dünden önceki gün Pazar ise dün Pazartesi, bugün Salı, yarın Çarşamba; yarından sonraki gün Perşembe",
    "question": "Dünden önceki gün Pazar'dı. Yarından sonraki gün hangi gün?",
-   "answer_copy": "✅ Cevap: Perşembe\nDünden önceki gün Pazar ise dün Pazartesi, bugün Salı, yarın Çarşamba; yarından sonraki gün Perşembe"
+   "answer_copy": "✅ Cevap: Perşembe\nDünden önceki gün Pazar ise dün Pazartesi, bugün Salı, yarın Çarşamba; yarından sonraki gün Perşembe",
+   "published": true
   },
   {
    "n": 24,
@@ -1692,7 +1704,8 @@
    "answer": "5 çocuk",
    "answer_note": "Erkeklerin tek kız kardeşi Elif'in kendisi: 4 erkek + Elif = 5",
    "question": "Elif'in 4 erkek kardeşi var. Her erkek kardeşin de 1 kız kardeşi var. Ailede kaç çocuk var?",
-   "answer_copy": "✅ Cevap: 5 çocuk\nErkeklerin tek kız kardeşi Elif'in kendisi: 4 erkek + Elif = 5"
+   "answer_copy": "✅ Cevap: 5 çocuk\nErkeklerin tek kız kardeşi Elif'in kendisi: 4 erkek + Elif = 5",
+   "published": true
   },
   {
    "n": 25,
@@ -1728,7 +1741,8 @@
    "answer": "20 tane",
    "answer_note": "Birler basamağında 10 tane (9, 19 … 99), onlar basamağında 10 tane (90 … 99) → 20",
    "question": "1'den 100'e kadar bütün sayıları tek tek yazıyorsun. Kaç tane 9 rakamı yazarsın?",
-   "answer_copy": "✅ Cevap: 20 tane\nBirler basamağında 10 tane (9, 19 … 99), onlar basamağında 10 tane (90 … 99) → 20"
+   "answer_copy": "✅ Cevap: 20 tane\nBirler basamağında 10 tane (9, 19 … 99), onlar basamağında 10 tane (90 … 99) → 20",
+   "published": true
   },
   {
    "cat": "gizemli-dunya",
@@ -1896,7 +1910,8 @@
    "voice": "Merhaba, biz Nutz Dev and Games!\nBiz kimiz?\nOyunlarımızı kendimiz tasarlıyor, kendimiz geliştiriyoruz.\nBeynini çalıştıran, merak uyandıran içerikler üretiyoruz.\nTakipçilerimizin fikirleriyle büyüyoruz.\nAklında bir soru mu var? Bize yaz, belki bir sonraki videoda o olur!\nMerak edenlerin stüdyosuna hoş geldin!",
    "dur": 23.3,
    "video": "videos/nutz-tanitim/nutz_biz_kimiz_v7.mp4",
-   "img": "thumbs/nutz-tanitim/nutz_biz_kimiz_v2.jpg"
+   "img": "thumbs/nutz-tanitim/nutz_biz_kimiz_v2.jpg",
+   "published": true
   },
   {
    "cat": "nutz-tanitim",
@@ -1928,7 +1943,8 @@
    "voice": "Burada neler var?\nZeka Sorusu: 10 saniyede çözebilir misin?\nVe yeni seriler... çok yakında!\nTakipte kal, ilk sen gör.",
    "dur": 12.5,
    "video": "videos/nutz-tanitim/nutz_neler_var_v4.mp4",
-   "img": "thumbs/nutz-tanitim/nutz_neler_var_v3.jpg"
+   "img": "thumbs/nutz-tanitim/nutz_neler_var_v3.jpg",
+   "published": true
   },
   {
    "cat": "nutz-tanitim",
@@ -1960,7 +1976,8 @@
    "voice": "Bizi her yerde bul.\nYouTube: NutzDevGames. TikTok: nutz.devgames. Web sitesi: nutzdev.com. Instagram: nutzdev, zaten buradasın.\nOyunlarımızı herkesten önce denemek için: destek@nutzdev.com",
    "dur": 18.6,
    "video": "videos/nutz-tanitim/nutz_her_yerde_v2.mp4",
-   "img": "thumbs/nutz-tanitim/nutz_her_yerde.jpg"
+   "img": "thumbs/nutz-tanitim/nutz_her_yerde.jpg",
+   "published": true
   },
   {
    "cat": "teaser",
@@ -2643,7 +2660,8 @@
    "plan": "Sırayla yayınla",
    "dur": 39.6,
    "video": "videos/top-ne-ciziyor/top_ne_ciziyor_1.mp4",
-   "img": "thumbs/top-ne-ciziyor/top_ne_ciziyor_1_kapak.jpg"
+   "img": "thumbs/top-ne-ciziyor/top_ne_ciziyor_1_kapak.jpg",
+   "published": true
   },
   {
    "cat": "top-ne-ciziyor",
