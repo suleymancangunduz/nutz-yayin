@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T19:27:53Z",
+ "updated": "2026-12-30T19:34:06Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -2801,6 +2801,38 @@
    "voice": "En pahalı ekran kartını taktı! FPS yerinden bile kıpırdamadı! Kart bozuk mu? Gel, kasanın içine bakalım!\nBurası bir mutfak. İşlemci aşçı, ekran kartı garson! Her tabak, ekrana giden bir kare.\nEski garson yürüyor... Yeni garson uçuyor! Ama ikisi de aynı aşçıyı bekliyor! Sonuç? Aynı sayıda tabak!\nŞimdi, çözünürlüğü 4K yap! Tabaklar devleşti! Eski garson zorlanıyor... yenisi hâlâ uçuyor! İşte fark, şimdi ortaya çıktı!\nFPS kilidin yoksa ve ekran kartı kullanımın düşükse, seni yavaşlatan büyük ihtimalle... işlemci!",
    "video": "videos/kasanin-icinde/kasanin_icinde_1.mp4",
    "img": "thumbs/kasanin-icinde/kasanin_icinde_1_kapak.jpg"
+  },
+  {
+   "cat": "kasanin-icinde",
+   "n": 2,
+   "title": "2014'ten kalma ekran kartı hâlâ çalışır mı? 👴 | Kasanın İçinde #2 #ekrankartı #gtx750ti",
+   "desc": "Emekli garson sandıktan çıktı, işe geri döndü. Aşçı ve yeni kart jüri oldu, önüne üç tabak koydu 🍽️\n\n1️⃣ GTA V · 1080p yüksek ayar · 72 FPS\n2️⃣ Cyberpunk 2077 · 1080p en düşük ayar · 34 FPS\n3️⃣ DOOM: The Dark Ages · ışın izleme donanımı şart, açılmıyor\n\nGTX 750 Ti (2014, 2 GB) eski ve hafif oyunlarda hâlâ iş görüyor, yeni nesilde pes ediyor. FPS değerleri 2025'te yapılan bir 1080p testinden, senin bilgisayarında farklı çıkabilir.\n\nKullandığın en eski ekran kartını yoruma yaz 👇\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#eskiekrankartı #fps #pcoyun #oyunbilgisayarı #nutzdevgames",
+   "tags": "kasanın içinde, gtx 750 ti, gtx 750 ti 2027, eski ekran kartı, ekran kartı, gta 5 fps, cyberpunk 2077 fps, cs2 fps, minecraft fps, doom the dark ages, ışın izleme, ray tracing, 2 gb ekran kartı, düşük sistem oyunları, bütçe pc, pc oyun, animasyon, nutz dev games",
+   "insta": "2014'ten kalma ekran kartı işe geri döndü 👴\n\nEmekli garson üç tabakla sınava girdi: GTA V'te 72 FPS, Cyberpunk'ta 34 FPS... üçüncü tabakta ise kapıdan döndü 🚧\n\nKullandığın en eski ekran kartını yoruma yaz 👇\nHâlâ eski kartıyla direnen arkadaşına gönder 😄\n\n▶️ YouTube: @NutzDevGames · 🎮 nutzdev.com\n\n#ekrankartı #gtx750ti #keşfet #pcoyun #fps",
+   "tiktok": "Emekli garson işe geri döndü 👴 2014'ten kalma kart üç tabağı taşıyabilecek mi?\nEn eski kartını yaz 👇\n\n#ekrankartı #gtx750ti #keşfet #fyp #pcoyun",
+   "yt_h": [
+    "#ekrankartı",
+    "#gtx750ti"
+   ],
+   "ig_h": [
+    "#ekrankartı",
+    "#gtx750ti",
+    "#keşfet",
+    "#pcoyun",
+    "#fps"
+   ],
+   "tk_h": [
+    "#ekrankartı",
+    "#gtx750ti",
+    "#keşfet",
+    "#fyp",
+    "#pcoyun"
+   ],
+   "plan": "Yayın günü sende",
+   "dur": 39.9,
+   "voice": "2014'ten kalma ekran kartı,\nişe geri döndü!\nEmekli garson,\nhâlâ tabak taşır mı?\nHadi, sınava alalım!\nBirinci tabak, eski oyun.\nTıkır tıkır taşıdı!\n72 FPS!\nİkinci tabak, ağır oyun.\nEn düşük ayarda bile\ndizleri titriyor...\nTepsisi de küçücük,\nsadece 2 GB!\n34 FPS.\nÜçüncü tabak, yeni nesil oyun.\nMutfak,\nışın izleme belgesi istiyor.\nBizimkinde yok!\nOyun, açılmıyor bile!\nYani, eski oyunlara evet,\nyeni nesle hayır!\nEmekli garson bitmedi...\nSadece menüsü küçüldü!",
+   "video": "videos/kasanin-icinde/kasanin_icinde_2.mp4",
+   "img": "thumbs/kasanin-icinde/kasanin_icinde_2_kapak.jpg"
   }
  ],
  "schedule": {
