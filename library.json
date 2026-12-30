@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-30T19:23:12Z",
+ "updated": "2026-12-29T05:57:37Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -97,13 +97,6 @@
    "emoji": "🏀",
    "order": 2.15,
    "note": "Topun ne çizdiğini başlıkta, kapakta ve açıklamada söyleme. TikTok’ta #topneçiziyor etiketi kullanılmaz."
-  },
-  {
-   "id": "kasanin-icinde",
-   "name": "Kasanın İçinde",
-   "emoji": "🖥️",
-   "order": 2.17,
-   "note": "Bilgisayar donanımını karakterlerle anlatan seri. Soru ve cevap aynı videoda: sıra fark etmez."
   }
  ],
  "items": [
@@ -2769,38 +2762,6 @@
    "dur": 40.6,
    "video": "videos/top-ne-ciziyor/top_ne_ciziyor_4.mp4",
    "img": "thumbs/top-ne-ciziyor/top_ne_ciziyor_4_kapak.jpg"
-  },
-  {
-   "cat": "kasanin-icinde",
-   "n": 1,
-   "title": "En pahalı ekran kartını taktı, FPS artmadı 🖥️ | Kasanın İçinde #1 #ekrankartı #fps",
-   "desc": "Yeni ekran kartı takıldı, FPS yerinden kıpırdamadı. Kart bozuk değil, sorun mutfakta 👨‍🍳\n\nİşlemci aşçı, ekran kartı garson. Aşçı yavaşsa en hızlı garson bile tabak bekler. Çözünürlük 4K olunca iş karta biner ve fark ortaya çıkar.\n\nKendi bilgisayarında bak: FPS kilidi yoksa ve ekran kartı kullanımın düşükse, seni yavaşlatan büyük ihtimalle işlemcidir.\n\nİşlemcini ve ekran kartını yoruma yaz 👇\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#işlemci #darboğaz #pcoyun #oyunbilgisayarı #nutzdevgames",
-   "tags": "kasanın içinde, ekran kartı, fps, fps artırma, fps neden artmıyor, işlemci darboğazı, darboğaz, bottleneck, işlemci mi ekran kartı mı, ekran kartı kullanımı düşük, 4k oyun, 1080p, oyun bilgisayarı, pc toplama, pc oyun, bilgisayar donanımı, animasyon, nutz dev games",
-   "insta": "En pahalı ekran kartını taktı, FPS yerinden kıpırdamadı 🖥️\n\nÇünkü işlemci aşçı, ekran kartı garson. Aşçı yavaşsa en hızlı garson bile tabak bekler 👨‍🍳\n\nİşlemcini ve ekran kartını yoruma yaz 👇\nYeni ekran kartı almayı düşünen arkadaşına gönder, önce bunu izlesin.\n\n▶️ YouTube: @NutzDevGames · 🎮 nutzdev.com\n\n#ekrankartı #fps #keşfet #pcoyun #işlemci",
-   "tiktok": "En pahalı ekran kartını taktı, FPS artmadı 🖥️ Suçlu kart değil, aşçı 👨‍🍳\nİşlemcini ve kartını yaz 👇\n\n#ekrankartı #fps #keşfet #fyp #pcoyun",
-   "yt_h": [
-    "#ekrankartı",
-    "#fps"
-   ],
-   "ig_h": [
-    "#ekrankartı",
-    "#fps",
-    "#keşfet",
-    "#pcoyun",
-    "#işlemci"
-   ],
-   "tk_h": [
-    "#ekrankartı",
-    "#fps",
-    "#keşfet",
-    "#fyp",
-    "#pcoyun"
-   ],
-   "plan": "Yayın günü sende",
-   "dur": 43.8,
-   "voice": "En pahalı ekran kartını taktı! FPS yerinden bile kıpırdamadı! Kart bozuk mu? Gel, kasanın içine bakalım!\nBurası bir mutfak. İşlemci aşçı, ekran kartı garson! Her tabak, ekrana giden bir kare.\nEski garson yürüyor... Yeni garson uçuyor! Ama ikisi de aynı aşçıyı bekliyor! Sonuç? Aynı sayıda tabak!\nŞimdi, çözünürlüğü 4K yap! Tabaklar devleşti! Eski garson zorlanıyor... yenisi hâlâ uçuyor! İşte fark, şimdi ortaya çıktı!\nFPS kilidin yoksa ve ekran kartı kullanımın düşükse, seni yavaşlatan büyük ihtimalle... işlemci!",
-   "video": "videos/kasanin-icinde/kasanin_icinde_1.mp4",
-   "img": "thumbs/kasanin-icinde/kasanin_icinde_1_kapak.jpg"
   }
  ],
  "schedule": {
