@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2026-12-31T12:07:44Z",
+ "updated": "2026-12-31T12:19:33Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -104,6 +104,13 @@
    "emoji": "🖥️",
    "order": 2.17,
    "note": "Bilgisayar donanımını karakterlerle anlatan seri. Soru ve cevap aynı videoda: sıra fark etmez."
+  },
+  {
+   "id": "ozel-gunler",
+   "name": "Özel Günler",
+   "emoji": "🎉",
+   "order": 1.2,
+   "note": "Yılbaşı, bayram gibi günlere özel videolar: gününde paylaş."
   }
  ],
  "items": [
@@ -2973,6 +2980,38 @@
    "voice": "2014'ten kalma ekran kartı,\nişe geri döndü!\nEmekli garson,\nhâlâ tabak taşır mı?\nHadi, sınava alalım!\nBirinci tabak, eski oyun.\nTıkır tıkır taşıdı!\n72 FPS!\nİkinci tabak, ağır oyun.\nEn düşük ayarda bile\ndizleri titriyor...\nTepsisi de küçücük,\nsadece 2 GB!\n34 FPS.\nÜçüncü tabak, yeni nesil oyun.\nMutfak,\nışın izleme belgesi istiyor.\nBizimkinde yok!\nOyun, açılmıyor bile!\nYani, eski oyunlara evet,\nyeni nesle hayır!\nEmekli garson bitmedi...\nSadece menüsü küçüldü!",
    "video": "videos/kasanin-icinde/kasanin_icinde_2.mp4",
    "img": "thumbs/kasanin-icinde/kasanin_icinde_2_kapak.jpg"
+  },
+  {
+   "cat": "ozel-gunler",
+   "n": 1,
+   "title": "2026'nın son gecesi ✨ Bu yıl birinin ışığı ol | Mutlu Yıllar 2027 #yeniyıl #2027",
+   "desc": "Güldüğün her gün için bir ışık yak. Yanında kalan herkes için bir tane daha.\n\nBu yıl birinin ışığı ol, seninki de hiç sönmesin.\n2027'de de yanında olsun istediğin kişiye gönder 💛\n\nHerkese mutlu yıllar!\n\n🎵 Melodi: Auld Lang Syne (geleneksel)\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#mutluyıllar #yılbaşı #yeniyılmesajı #animasyon #nutzdevgames",
+   "tags": "yeni yıl, 2027, mutlu yıllar, yılbaşı, yeni yıl mesajı, yılbaşı videosu, yeni yıl animasyonu, geri sayım, havai fişek, auld lang syne, anlamlı yeni yıl mesajı, nutz dev games",
+   "insta": "2026'nın son gecesi. Sen kimin ışığını yakıyorsun? ✨\n\nGüldüğün her gün için bir ışık.\nYanında kalan herkes için bir tane daha.\n\nBu yıl birinin ışığı ol, seninki de hiç sönmesin.\n2027'de de yanında olsun istediğin kişiye gönder 💛\n\nHerkese mutlu yıllar!\nNutz Dev&Games\n\n#yeniyıl #2027 #mutluyıllar #keşfet #yılbaşı",
+   "tiktok": "2026'nın son gecesi. Sen kimin ışığını yakıyorsun? ✨\n2027'de de yanında olsun istediğin kişiye gönder 💛\n\n#yeniyıl #2027 #mutluyıllar #keşfet #yılbaşı",
+   "yt_h": [
+    "#yeniyıl",
+    "#2027"
+   ],
+   "ig_h": [
+    "#yeniyıl",
+    "#2027",
+    "#mutluyıllar",
+    "#keşfet",
+    "#yılbaşı"
+   ],
+   "tk_h": [
+    "#yeniyıl",
+    "#2027",
+    "#mutluyıllar",
+    "#keşfet",
+    "#yılbaşı"
+   ],
+   "plan": "31 Aralık · 20.30",
+   "voice": "İki bin yirmi altının son gecesi. Güldüğün her gün için bir ışık yak. Yanında kalan herkes için, bir tane daha.\nÜç! İki! Bir!\nMutlu yıllar! Hoş geldin iki bin yirmi yedi!\nBunu yeni yılda da yanında olsun istediğin kişiye gönder.\nBu yıl, birinin ışığı ol. Seninki de hiç sönmesin. Herkese mutlu yıllar!",
+   "dur": 27.7,
+   "video": "videos/ozel-gunler/yeni_yil_2027.mp4",
+   "img": "thumbs/ozel-gunler/yeni_yil_2027.jpg"
   }
  ],
  "schedule": {
@@ -3033,6 +3072,10 @@
    {
     "at": "2026-12-27T19:00",
     "title": "🕵️ Gizemli Dünya #1"
+   },
+   {
+    "at": "2026-12-31T20:30",
+    "title": "🎉 Yeni Yıl videosu"
    }
   ],
   "weekly": {
