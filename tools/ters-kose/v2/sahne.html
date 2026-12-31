@@ -1,0 +1,78 @@
+<!doctype html><meta charset=utf-8><style>*{margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#1c0a18}svg{display:block}text{font-family:Poppins;font-weight:700}</style><div id=r></div>
+<script>
+const cl=(x,a=0,b=1)=>Math.min(b,Math.max(a,x)),es=x=>{x=cl(x);return x*x*(3-2*x)},P=(t,a,d=.3)=>es((t-a)/d),
+back=x=>{x=cl(x);const c=1.9;return 1+(c+1)*(x-1)**3+c*(x-1)**2},B=(t,a,d=.35)=>t<a?0:back((t-a)/d),S=Math.sin,PI=Math.PI;
+const fr=x=>x-Math.floor(x);const cx=document.createElement('canvas').getContext('2d');
+const mw=(s,z)=>{cx.font=`700 ${z}px Poppins`;return cx.measureText(s).width};
+const T=(s,x,y,z,f='#fff',o={})=>{const m=o.max||960,w=mw(s,z);if(w>m)z*=m/w;return `<text x="${x}" y="${y}" font-size="${z}" fill="${f}" text-anchor="${o.a||'middle'}" dominant-baseline="central" ${o.x||''}>${s}</text>`};
+const G=(x,y,s,r,c,o=1)=>s<=0.001||o<=0?'':`<g opacity="${o}" transform="translate(${x} ${y}) rotate(${r}) scale(${s})">${c}</g>`;
+const K='#1d0b17',L=`stroke="${K}" stroke-width="8" stroke-linejoin="round" stroke-linecap="round"`;
+const chip=(s,x,y,z,bg,fg=K,k=1,r=0)=>{const w=mw(s,z)+z*1.3,h=z*1.75;return G(x,y,k,r,`<rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="${h*.32}" fill="${bg}" ${L}/>`+T(s,0,z*.04,z,fg))};
+const E={
+13:{c:'#b9f26b',h:['%20 zam, sonra %20 indirim','Fiyat kaç oldu?'],s(t,w){
+ const z=w('zam'),i=w('indirim'),q=w('Şimdi'),b=1+.12*(P(t,z,.15)-P(t,z+.15,.3))-.1*(P(t,i,.15)-P(t,i+.15,.3)),txt=t>q?'? TL':'100 TL';
+ return G(540,850,1.12*b,-6+2*S(t*2.2),`<path d="M-330 0L-215 -150H300a34 34 0 0 1 34 34V116a34 34 0 0 1-34 34H-215Z" fill="#ffd75e" ${L}/><circle cx="-215" cy="0" r="30" fill="#451428" ${L}/>`+T(txt,60,6,t>q?150+10*S(t*6):130,K))
+ +chip('▲ %20 ZAM',300,1100,54,'#ff5b6b','#fff',B(t,z),-4)+chip('▼ %20 İNDİRİM',745,1100,54,'#4fdc86',K,B(t,i),4)}},
+14:{c:'#ff9ecf',h:['3 kez ikiye katla, ortasını del','Açınca kaç delik olur?'],s(t,w){
+ const a=w('üç')-.1,D=.45,ps=[a,a+D,a+2*D],h=w('del.'),o=w('Açınca');let g='';const F='#fbf7ef',BK='#e2d8cc';
+ if(t>o){const k=B(t,o,.5);g=G(540,890,k,0,`<rect x="-250" y="-250" width="500" height="500" rx="10" fill="${F}" ${L}/>`+T('?',0,12,330+16*S(t*5),'#b0265c'))}
+ else{const f=ps.map(p=>P(t,p,D-.06));let W=560,H=560,x=-280,y=-280;const n=f.filter(v=>v>=1).length;const zoom=1+.55*P(t,a,3*D);
+  if(n>=1)W/=2;if(n>=2)H/=2;if(n>=3)W/=2;let st='';for(let i=n;i>0;i--)st+=`<rect x="${-W/2+i*9}" y="${-H/2-i*9}" width="${W}" height="${H}" rx="8" fill="${BK}" ${L}/>`;
+  let b=`<rect x="${-W/2}" y="${-H/2}" width="${W}" height="${H}" rx="8" fill="${F}" ${L}/>`;
+  if(n<3&&f[n]>0){const c=Math.cos(f[n]*PI),v=n==1;b=v?`<rect x="${-W/2}" y="0" width="${W}" height="${H/2}" rx="8" fill="${F}" ${L}/><rect x="${-W/2}" y="${c>0?-H/2*c:0}" width="${W}" height="${H/2*Math.abs(c)}" rx="8" fill="${c>0?F:BK}" ${L}/>`:`<rect x="${-W/2}" y="${-H/2}" width="${W/2}" height="${H}" rx="8" fill="${F}" ${L}/><rect x="${c>0?0:W/2*c}" y="${-H/2}" width="${W/2*Math.abs(c)}" height="${H}" rx="8" fill="${c>0?F:BK}" ${L}/>`}
+  if(t>=h)b+=`<circle r="${24*B(t,h,.25)}" fill="#6b1f3c" ${L}/>`;
+  g=G(540,890,zoom,t>=h?3*S((t-h)*30)*Math.exp(-(t-h)*8):0,st+b);const m=ps.filter(p=>t>=p+.12).length;if(m)g+=chip(m+'. katlama',855,650,46,'#ff9ecf',K,B(t,ps[m-1]+.12,.25),6)}
+ return g}},
+15:{c:'#7fe9f2',h:['Bardak ağzına kadar dolu','Buz eriyince su taşar mı?'],s(t,w){
+ const q=w('taşar'),wv=4*S(t*3),by=-250+8*S(t*2.4),r=7+4*S(t*1.9);let d='';for(let i=0;i<3;i++){const k=fr(t*.7+i/3);d+=`<circle cx="${-60+i*60}" cy="${-150+k*330}" r="${9-5*k}" fill="#dff8ff" opacity="${.8-.7*k}"/>`}
+ return G(540,900,1.05,0,`<path d="M-212 -240Q0 ${-252+wv} 212 -240L158 270H-158Z" fill="#3aa0ef"/><path d="M-212 -240Q0 ${-252+wv} 212 -240Q0 ${-226-wv} -212 -240Z" fill="#a6e2ff"/>${d}`+G(0,by+62,1,r,`<rect x="-88" y="-88" width="176" height="176" rx="26" fill="#e9fbff" opacity=".93" ${L}/><path d="M-52 -20V-52H-18" fill="none" stroke="#fff" stroke-width="14" stroke-linecap="round"/>`)+`<path d="M-222 -262L-164 285H164L222 -262" fill="none" stroke="#fff" stroke-width="18" stroke-linecap="round" stroke-linejoin="round"/>`)
+ +G(870,760,B(t,q),8+4*S(t*4),T('?',0,0,230,'#7fe9f2'))+G(210,760,B(t,q+.12),-8-4*S(t*4),T('?',0,0,230,'#7fe9f2'))}},
+16:{c:'#ffd24a',h:['Para 5 kez üst üste YAZI geldi','6. atışta tura yüzde kaç?'],s(t,w){
+ const a=w('beş')-.1,b=w('yazı')+.15,q=w('Altıncıda'),n=[0,1,2,3,4].map(i=>a+(b-a)*i/4);
+ const coin=(s,x,y,r,sx,k=1)=>G(x,y,k,0,`<g transform="scale(${Math.max(.06,Math.abs(sx))} 1)"><circle r="${r}" fill="#ffc23b" stroke="${K}" stroke-width="${Math.max(6,r*.05)}"/><circle r="${r*.8}" fill="none" stroke="#d99412" stroke-width="${r*.05}"/>${T(s,0,r*.04,s=='?'?r*1.25:r*.5,'#7a4300')}</g>`);
+ const late=t>q,sx=late?Math.cos((t-q)*5)*.35+.65:Math.cos(t*13),jy=late?0:-Math.abs(S(t*6.5))*50;let g=coin(late?'?':'YAZI',540,820+jy,late?205:180,sx);
+ for(let i=0;i<5;i++)g+=coin('YAZI',165+i*150,1115,64,1,B(t,n[i],.25));
+ g+=`<circle cx="915" cy="1115" r="60" fill="none" stroke="#ffd24a" stroke-width="7" stroke-dasharray="16 14"/>`+T('6.',915,1118,52,'#ffd24a');
+ return g+chip('Hilesiz para',540,1238,38,'#5b2138','#fff')}},
+17:{c:'#b3c0ff',h:['Akşam 8’de yattın, alarm sabah 9','Kaç saat sonra çalar?'],s(t,w){
+ const y=w('sekizde'),k=w('dokuza'),q=w('kaç');let m='';for(let i=0;i<12;i++){const A=i*PI/6;m+=T(''+(i||12),168*S(A),-168*Math.cos(A),42,K)}
+ const j=t>q?2.5*S(t*38)*Math.exp(-((t-q)%1.2)*4):0;
+ const clock=`<path d="M-130 200L-175 265M130 200L175 265" ${L} style="stroke-width:26"/><path d="M-235 -150A95 95 0 0 1 -95 -245Z M235 -150A95 95 0 0 0 95 -245Z" fill="#ff6b81" ${L}/><rect x="-14" y="-285" width="28" height="50" fill="#ff6b81" ${L}/><circle r="228" fill="#ff6b81" ${L}/><circle r="200" fill="#fff8ec" ${L}/>${m}<path d="M0 0V-128" stroke="${K}" stroke-width="13" stroke-linecap="round"/><path d="M0 0L${-88*S(PI/3)} ${88*.5}" stroke="${K}" stroke-width="20" stroke-linecap="round"/><circle r="17" fill="#ff6b81" ${L}/>`;
+ let z='';for(let i=0;i<3;i++){const p=fr(t*.45+i/3);z+=G(800+p*110,760-p*170,.6+p*.7,8,T('Z',0,0,80,'#b3c0ff'),S(p*PI))}
+ return G(540,850,1.02,j,clock)+z+chip('Yattın: akşam 8',290,1180,46,'#3b3f86','#fff',B(t,y),-3)+chip('Alarm: sabah 9',780,1180,46,'#ffd24a',K,B(t,k),3)}},
+18:{c:'#ffa05c',h:['Tavaya 2 tost sığıyor','3 tost en az kaç dakika?'],s(t,w){
+ const a=w('yüzü'),q=w('Üç');const toast=(x,y,r,k)=>G(x,y,k,r,`<path d="M-88 -30C-120 -100 -50 -112 0 -108C50 -112 120 -100 88 -30V92a16 16 0 0 1-16 16H-72a16 16 0 0 1-16-16Z" fill="#e9a94f" ${L}/><path d="M-62 -28C-84 -76 -38 -84 0 -82C38 -84 84 -76 62 -28V74H-62Z" fill="#ffd98f"/><path d="M-46 40L30 -46M-10 52L50 -14" stroke="#c27a2c" stroke-width="12" stroke-linecap="round"/>`);
+ let st='';for(let i=0;i<3;i++){const p=fr(t*.5+i/3);st+=`<path d="M${300+i*85} ${700-p*70}q22 -28 0 -56t0 -56" fill="none" stroke="#fff" stroke-width="11" stroke-linecap="round" opacity="${.55*S(p*PI)}"/>`}
+ return `<path d="M640 960L770 1090" stroke="${K}" stroke-width="74" stroke-linecap="round"/><path d="M640 960L770 1090" stroke="#6d5568" stroke-width="56" stroke-linecap="round"/><circle cx="395" cy="880" r="285" fill="#5a4657" ${L}/><circle cx="395" cy="880" r="245" fill="#34232f"/>`+toast(280,890,-6+1.2*S(t*9),1)+toast(508,890,5+1.2*S(t*9+1),1)+st
+ +G(860,790,1+.14*P(t,q,.2)*(1+.35*S(t*7)),8+5*S(t*4),toast(0,0,0,1)+(t>q?T('?',0,-190,150,'#ffa05c'):''))+chip('Her yüzü 1 dakika',400,1225,46,'#ffa05c',K,B(t,a),-2)}},
+19:{c:'#8ff0c0',h:['Karanlıkta aynı renk bir çift lazım','En az kaç çorap çekersin?'],s(t,w){
+ const d=w('Işık'),q=w('kaç'),k=P(t,d,.35);
+ const sock=(x,y,r,f,z=1)=>G(x,y,z,r,`<path d="M-42 -95H36V8Q38 30 62 42L98 60Q126 78 112 104Q102 122 74 120L-6 108Q-44 100 -44 56Z" fill="${f}" ${L}/><path d="M-42 -62H36" stroke="${f=='#fff8ec'?'#d3c4b4':'#6c6478'}" stroke-width="12"/>`);
+ let g='';const pos=[[250,800,-18],[400,770,10],[560,805,-8],[715,770,16],[850,815,-12],[320,900,12],[480,900,-14],[640,905,8],[790,910,-6]];
+ pos.forEach((p,i)=>g+=sock(p[0]-28,p[1]+5*S(t*3+i),p[2],i%2?'#fff8ec':'#3d3648',.92));
+ return `<rect x="110" y="650" width="860" height="440" rx="30" fill="#6b3f22" ${L}/><rect x="140" y="675" width="800" height="340" rx="20" fill="#3a1f12"/>`+g+`<rect x="85" y="985" width="910" height="215" rx="30" fill="#a8683a" ${L}/><circle cx="540" cy="1092" r="34" fill="#ffd24a" ${L}/>`
+ +`<rect x="140" y="675" width="800" height="306" rx="20" fill="#0b0610" opacity="${.8*k}"/>`+G(540,830,B(t,q),0,T('?',0,8,270+16*S(t*5),'#8ff0c0'))+chip('10 siyah',270,1092,46,'#3d3648','#fff',1,-3)+chip('10 beyaz',810,1092,46,'#fff8ec',K,1,3)}},
+20:{c:'#ff8f8f',h:['Hırsız 100 TL çaldı, 70 TL harcadı','Dükkânın zararı kaç TL?'],s(t,w){
+ const a=w('yüz'),b=w('yetmiş'),c2=w('otuz'),q=w('zararı');
+ const bill=(s,x,y,r,z,f)=>G(x,y,z,r,`<rect x="-150" y="-76" width="300" height="152" rx="16" fill="${f}" ${L}/><circle r="54" fill="#fff" opacity=".35"/>`+T(s,0,5,74,K));
+ const aw=[0,1,2,3,4,5,6].map(i=>`<path d="M${-280+i*80} -230h80v62a40 40 0 0 1 -80 0z" fill="${i%2?'#fff':'#ff6b6b'}" ${L}/>`).join('');
+ const shop=G(540,860,1,0,`<rect x="-250" y="-190" width="500" height="410" rx="14" fill="#ffe2b0" ${L}/><rect x="-205" y="-90" width="190" height="170" rx="12" fill="#8fd6ff" ${L}/><rect x="45" y="-90" width="150" height="310" rx="12" fill="#8a4f2d" ${L}/><circle cx="72" cy="75" r="11" fill="#ffd24a"/><rect x="-280" y="-262" width="560" height="50" rx="12" fill="#8a2440" ${L}/>`+aw+(t>q?T('?',-110,2,170+10*S(t*6),K):''));
+ const e1=P(t,a,.5),bx=.5+.5*S(t*2);
+ return shop+bill('100 TL',540-350*e1,900-190*e1,-12*e1,B(t,a,.4),'#7ee08a')+chip('▲ çaldı',195,835,38,'#ff5b6b','#fff',B(t,a+.35),-4)
+ +G(885,730+8*bx,B(t,b),6,`<path d="M-70 -50H70L84 90H-84Z" fill="#ffd24a" ${L}/><path d="M-34 -50q0 -56 34 -56t34 56" fill="none" ${L} style="stroke-width:12"/>`+T('70 TL',0,24,46,K))+bill('30 TL',890,985,8,.72*B(t,c2),'#7ee08a')+chip('para üstü',890,1085,38,'#5b2138','#fff',B(t,c2+.15),4)}}};
+let M;function setup(m){M=m}
+function draw(n,t,mode){const e=E[n],m=M,c=e.c,w=s=>{const f=m.words.find(x=>x[0].startsWith(s));if(!f)throw s;return f[1]};
+ const tq=m.q_end,cd=tq+.2,ce=cd+3,cov=mode=='kapak';
+ let o=`<defs><radialGradient id=bg cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#7a2446"/><stop offset=".6" stop-color="#3d1228"/><stop offset="1" stop-color="#1a0916"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#bg)"/>`;
+ o+=`<text x="60" y="112" font-size="54" fill="#fff" dominant-baseline="central">nutz<tspan fill="#ffd24a">?</tspan></text>`+chip('TERS KÖŞE #'+n+(n==20?' · FİNAL':''),n==20?780:830,112,34,c);
+ const hq=t>=m.q2?1+.05*S(cl((t-m.q2)/.4)*PI):1;
+ o+=T(e.h[0],540,300,66,'#fff',{max:970})+G(540,425,hq,0,T(e.h[1],0,0,96,c,{max:970}));
+ o+=G(540,900,1,0,`<g transform="translate(-540 -900)">${e.s(t,w)}</g>`);
+ if(!cov&&t<.12){const u=t+m.off;o+=G(540,1440,.94+.06*back(cl((u+.25)/.3)),0,`<rect x="-440" y="-118" width="880" height="236" rx="44" fill="#123b26" stroke="#5ff09a" stroke-width="8"/><circle cx="-440" cy="-108" r="0"/>`+T(m.prev[0],0,-72,36,'#a9e9c3')+T('✓ '+m.prev[1],0,-6,82,'#7dffae',{max:800})+T(m.prev[2],0,72,38,'#fff',{max:800}),1-P(t,-.08,.2))}
+ if(cov)o+=chip('İlk cevabın ne?',540,1440,66,c,K,1,-2);
+ else if(t>=cd&&t<ce){const k=(t-cd)/3,num=3-Math.floor(t-cd),sb=(t-cd)%1,z=1+.35*Math.max(0,1-sb/.25);
+  o+=G(540,1375,z,0,T(''+num,0,0,130,'#fff'))+`<rect x="150" y="1470" width="780" height="34" rx="17" fill="#51203a"/><rect x="150" y="1470" width="${Math.max(34,780*(1-k))}" height="34" rx="17" fill="${c}"/>`}
+ else if(t>=ce){const k=B(t,ce,.35),bw=P(t,ce,.2);
+  o+=G(540,1440,.9+.1*k,0,`<rect x="-460" y="-132" width="920" height="264" rx="44" fill="${c}" ${L}/><g transform="translate(${-355+10*S((t-ce)*6)} ${-28-6*S((t-ce)*6)}) scale(1.15)"><path d="M-58 -6L58 -56L18 58L-8 14Z" fill="${K}"/><path d="M-8 14L58 -56" stroke="${c}" stroke-width="7"/></g>`+T(m.cta[0],70,-72,50,K,{max:690})+T(m.cta[1],70,-10,58,K,{max:690})+`<rect x="-430" y="42" width="860" height="68" rx="26" fill="${K}"/>`+T(m.next,0,78,38,'#fff',{max:820}),bw)}
+ document.getElementById('r').innerHTML=`<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="1920" viewBox="0 0 1080 1920">${o}</svg>`}
+</script>
