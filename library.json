@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T17:34:41Z",
+ "updated": "2027-01-01T18:37:33Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -2980,6 +2980,38 @@
    "voice": "2014'ten kalma ekran kartı,\nişe geri döndü!\nEmekli garson,\nhâlâ tabak taşır mı?\nHadi, sınava alalım!\nBirinci tabak, eski oyun.\nTıkır tıkır taşıdı!\n72 FPS!\nİkinci tabak, ağır oyun.\nEn düşük ayarda bile\ndizleri titriyor...\nTepsisi de küçücük,\nsadece 2 GB!\n34 FPS.\nÜçüncü tabak, yeni nesil oyun.\nMutfak,\nışın izleme belgesi istiyor.\nBizimkinde yok!\nOyun, açılmıyor bile!\nYani, eski oyunlara evet,\nyeni nesle hayır!\nEmekli garson bitmedi...\nSadece menüsü küçüldü!",
    "video": "videos/kasanin-icinde/kasanin_icinde_2.mp4",
    "img": "thumbs/kasanin-icinde/kasanin_icinde_2_kapak.jpg"
+  },
+  {
+   "cat": "kasanin-icinde",
+   "n": 3,
+   "title": "Tek RAM mi, çift RAM mi? FPS neden değişiyor? 🐏 | Kasanın İçinde #3 #ram #fps",
+   "desc": "Tek RAM mi, çift RAM mi daha iyi? Çift kanal (dual channel) RAM, FPS'i nasıl değiştiriyor?\nRAM hangi yuvaya takılır? Yine mutfak örneğiyle anlatıyoruz 👨‍🍳\n\nİşlemci aşçı, RAM çırak. Tek çırak tek kapıdan taşıyınca aşçı eli boş bekler. İkinci çırak ikinci kapıdan gelince malzeme iki koldan akar. Buna çift kanal denir.\n\n1️⃣ Dahili grafikte fark büyük: testte tek RAM 34 FPS, çift RAM 58 FPS\n2️⃣ Ayrı ekran kartın varsa fark küçülür, bazı oyunlarda hiç görünmez\n3️⃣ Dört yuvalı çoğu anakartta doğru yer, işlemciden sayınca 2. ve 4. yuva. Emin olmak için anakartının kılavuzuna bak\n\nFPS değerleri Tom's Hardware'in testinden: Civilization VI, Ryzen 5 2400G dahili grafik, DDR4-3200. Senin bilgisayarında farklı çıkabilir, toplam RAM miktarı da sonucu etkiler.\n\nKasanda kaç RAM takılı? Yoruma yaz 👇\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#çiftkanal #dualchannel #pcoyun #oyunbilgisayarı #nutzdevgames",
+   "tags": "kasanın içinde, ram, tek ram çift ram, çift kanal ram, dual channel, ram fps farkı, ram fps artırır mı, ram hangi yuvaya takılır, ram yuvası, ram takma, 2x8 mi 1x16 mı, dahili grafik, fps artırma, oyun bilgisayarı, pc toplama, pc oyun, bilgisayar donanımı, animasyon, nutz dev games",
+   "insta": "Kasanda tek RAM mi var, çift mi? 🐏 FPS'in buna bağlı olabilir.\n\nİşlemci aşçı, RAM çırak. Tek çırak yetişemeyince aşçı eli boş bekler. İkinci çırak gelince mutfak uçar 👨‍🍳\nDahili grafikte fark büyük, ayrı ekran kartın varsa küçülür.\n\nKasanda kaç RAM takılı? Yoruma yaz 👇\nBilgisayar toplayan arkadaşına gönder, RAM'i yanlış yuvaya takmasın.\n\n▶️ YouTube: @NutzDevGames · 🎮 nutzdev.com\n\n#ram #fps #keşfet #pcoyun #ekrankartı",
+   "tiktok": "Tek RAM 34 FPS, çift RAM 58 FPS 🐏 Sır, RAM yuvasında 👨‍🍳 (dahili grafik testi)\nKasanda kaç RAM var, yaz 👇\n\n#ram #fps #keşfet #fyp #pcoyun",
+   "yt_h": [
+    "#ram",
+    "#fps"
+   ],
+   "ig_h": [
+    "#ram",
+    "#fps",
+    "#keşfet",
+    "#pcoyun",
+    "#ekrankartı"
+   ],
+   "tk_h": [
+    "#ram",
+    "#fps",
+    "#keşfet",
+    "#fyp",
+    "#pcoyun"
+   ],
+   "plan": "Yayın günü sende",
+   "dur": 47.0,
+   "voice": "Bir RAM yuvası doluyken, 34 FPS! İkisi doluyken, 58! Sır, RAM yuvasında! Gel, mutfağa bakalım!\nİşlemci aşçı, RAM çırak! Malzemeyi, aşçıya o taşır. Tek çırak, tek kapı... Aşçı, eli boş bekliyor!\nİki çırak, iki kapı! Malzeme, iki koldan birden geliyor! Buna, çift kanal denir!\nAma dikkat! Bu büyük fark, dahili grafikte! Çünkü o, kendi belleği yerine RAM'i kullanır. Ayrı ekran kartın varsa, fark küçülür... bazen hiç görünmez!\nBir de, doğru yuva var! Çoğu anakartta, işlemciden sayınca, ikinci ve dördüncü yuva!\nYanlış kapıda... iki çırak bile, tek çırak gibi çalışır!",
+   "video": "videos/kasanin-icinde/kasanin_icinde_3.mp4",
+   "img": "thumbs/kasanin-icinde/kasanin_icinde_3_kapak.jpg"
   },
   {
    "cat": "ozel-gunler",
