@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T20:35:54Z",
+ "updated": "2027-01-01T20:42:38Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1469,7 +1469,8 @@
    "answer": "9",
    "answer_note": "Ayna sağ ile solu yer değiştirir.",
    "question": "Duvardaki akrepli saate aynadan bakıyorsun. Aynada saat tam 3'ü gösteriyor. Gerçekte saat kaç?",
-   "answer_copy": "✅ Cevap: 9\nAyna sağ ile solu yer değiştirir."
+   "answer_copy": "✅ Cevap: 9\nAyna sağ ile solu yer değiştirir.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1504,7 +1505,8 @@
    "answer": "96 TL",
    "answer_note": "İndirim 100 TL'den değil, 120 TL'den yapılır.",
    "question": "100 TL'lik ürüne önce %20 zam, sonra %20 indirim geldi. Şimdi kaç TL?",
-   "answer_copy": "✅ Cevap: 96 TL\nİndirim 100 TL'den değil, 120 TL'den yapılır."
+   "answer_copy": "✅ Cevap: 96 TL\nİndirim 100 TL'den değil, 120 TL'den yapılır.",
+   "published": true
   },
   {
    "cat": "ters-kose",
@@ -1539,7 +1541,8 @@
    "answer": "8",
    "answer_note": "Her katlamada kat sayısı ikiye katlanır: 2, 4, 8.",
    "question": "Bir kâğıdı 3 kez ikiye katlayıp ortasından tek delik açtın. Kâğıdı açınca kaç delik olur?",
-   "answer_copy": "✅ Cevap: 8\nHer katlamada kat sayısı ikiye katlanır: 2, 4, 8."
+   "answer_copy": "✅ Cevap: 8\nHer katlamada kat sayısı ikiye katlanır: 2, 4, 8.",
+   "published": true
   },
   {
    "cat": "ters-kose",
