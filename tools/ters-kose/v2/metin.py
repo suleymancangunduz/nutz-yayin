@@ -26,7 +26,7 @@ def item(n):
     assert len(title)<=100,(n,len(title));assert len(h)<=125
     return dict(cat='ters-kose',n=n,title=title,desc=f"{q}\n\n{b}\n\nİlk cevabını yoruma yaz 👇\n{c}\n\n{nx}\n\n{'Yeni serileri kaçırmamak için abone ol.' if son else 'Her bölümde yeni bir tuzak var. Yakalanmamak için abone ol.'}\n\n{F}\n\n#terskose #bulmaca #bilmece #beyinjimnastiği #nutzdevgames",
      tags=f"ters köşe, tuzak soru, tuzaklı sorular, zeka sorusu, mantık sorusu, bilmece, kafa karıştıran sorular, ilk cevabın yanlış, beyin jimnastiği, zeka testi, {tg}, nutz dev games, ters köşe {n}",
-     insta=insta,tiktok=tt,yt_h=["#tuzaksoru","#zekasorusu"],ig_h=ig,tk_h=tk,plan=plan,voice=V[str(n)],video=f"videos/ters-kose/ters_kose_{n}_v2.mp4",img=f"thumbs/ters-kose/ters_kose_{n}_kapak_v2.jpg",answer=a,answer_note=nt,question=q,answer_copy=f"✅ Cevap: {a}\n{nt}")
+     insta=insta,tiktok=tt,yt_h=["#tuzaksoru","#zekasorusu"],ig_h=ig,tk_h=tk,plan=plan,voice=V[str(n)],video=f"videos/ters-kose/ters_kose_{n}_v{3 if 15<=n<=19 else 2}.mp4",img=f"thumbs/ters-kose/ters_kose_{n}_kapak_v2.jpg",answer=a,answer_note=nt,question=q,answer_copy=f"✅ Cevap: {a}\n{nt}")
 if __name__=='__main__':
     I=[item(n) for n in E]
     if 'ekle' in sys.argv:

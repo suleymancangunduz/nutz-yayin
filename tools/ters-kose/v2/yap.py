@@ -15,7 +15,11 @@ E={13:dict(words=W('Yüz@0 zam@1.68 indirim@3.92 Şimdi@5.16'),qe=6.32,q2=5.16,n
 20:dict(words=W('yüz@1.04 yetmiş@3.92 otuz@5.68 zararı@7.76'),qe=8.92,q2=7.32,next="Cevabını yorumlara yaz!")}
 # kapanış çağrısı: çiftler 'Bilemez', tekler 'Yanlış bilecek'; #20 kendi kaydını kullanır
 for n in E: E[n]['cta']=['“Bilemez” dediğin' if n%2==0 else '“Yanlış bilecek” dediğin','arkadaşına gönder!']
-CAGRI=lambda n:('cagri20',0,3.68) if n==20 else ('cagri',0,2.18) if n%2==0 else ('cagri',2.22,4.64)
+# #15-#19: abone çağrısı; gün yazılmaz, Shorts haftalarca izleniyor. Dosya adı v3
+ABONE={n:('Cevap bir sonraki bölümde',0,3.85) for n in range(15,19)}|{19:('Cevap final bölümünde',4.0,7.66)}
+for n,a in ABONE.items(): E[n].update(cta=[a[0],'Abone ol, kaçırma!'],abone=1)
+V=lambda n:'v3' if n in ABONE else 'v2'
+CAGRI=lambda n:('abone',*ABONE[n][1:]) if n in ABONE else ('cagri20',0,3.68) if n==20 else ('cagri',0,2.18) if n%2==0 else ('cagri',2.22,4.64)
 CEVAP=lambda n:'s19' if n>18 else 'cevap'
 KAPAK={13:4.8,14:2.95,15:5.2,16:4.58,17:5.0,18:5.0,19:8.0,20:8.6}
 C={13: ("#12'nin cevabı", 'Saat 9', 'Ayna sağ ile solu çevirir', 0, 2.72), 14: ("#13'ün cevabı", '96 TL', "İndirim 120 TL'den yapıldı", 2.96, 6.08), 15: ("#14'ün cevabı", '8 delik', 'Her katlamada delik ikiye katlanır', 6.3, 9.0), 16: ("#15'in cevabı", 'Taşmaz', 'Buz zaten yerini kaplıyordu', 9.18, 11.72), 17: ("#16'nın cevabı", '%50', 'Para önceki atışları hatırlamaz', 11.9, 14.56), 18: ("#17'nin cevabı", '1 saat sonra', "Akrepli saat akşam 9'da çalar", 14.78, 17.52), 19: ("#18'in cevabı", '3 dakika', 'Tava hiç boş kalmaz, tostları sırayla çevir', 8.7, 11.5), 20: ("#19'un cevabı", '3 çorap', 'İki renk var, üçüncü mutlaka eşleşir', 11.66, 14.16)}
@@ -45,6 +49,6 @@ def main():
             for i in range(3): f.append(f"[2]atrim=0:0.4,volume=-14dB,adelay={ms(cd+i)}:all=1[k{i}]");lab+=f'[k{i}]'
             f.append(f"[3]volume=-14dB,adelay={ms(ce-.05)}:all=1[g]");lab+='[g]'
             f.append(f"{lab}amix=5:duration=longest:normalize=0,alimiter=limit=0.9,apad,atrim=0:{N/30}[o]")
-            subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',f'{SES}/s{n}.mp3','-i',SFX+'/sfx_tick.mp3','-i',SFX+'/sfx_gecis.mp3','-i',f'{SES}/{CEVAP(n)}.mp3','-i',f'{SES}/{cf}.mp3','-filter_complex',';'.join(f),'-map','0:v','-map','[o]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','44100','-movflags','+faststart',f'{OUT}/ters_kose_{n}_v2.part.mp4'],check=True)
-            os.replace(f'{OUT}/ters_kose_{n}_v2.part.mp4',f'{OUT}/ters_kose_{n}_v2.mp4');os.remove(tmp);print(n,round(N/30,2),flush=True)
+            subprocess.run(['ffmpeg','-v','error','-y','-i',tmp,'-i',f'{SES}/s{n}.mp3','-i',SFX+'/sfx_tick.mp3','-i',SFX+'/sfx_gecis.mp3','-i',f'{SES}/{CEVAP(n)}.mp3','-i',f'{SES}/{cf}.mp3','-filter_complex',';'.join(f),'-map','0:v','-map','[o]','-c:v','copy','-c:a','aac','-b:a','192k','-ar','44100','-movflags','+faststart',f'{OUT}/ters_kose_{n}_{V(n)}.part.mp4'],check=True)
+            os.replace(f'{OUT}/ters_kose_{n}_{V(n)}.part.mp4',f'{OUT}/ters_kose_{n}_{V(n)}.mp4');os.remove(tmp);print(n,round(N/30,2),flush=True)
 main()

@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-01T17:24:13Z",
+ "updated": "2027-01-01T17:34:41Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1568,8 +1568,8 @@
     "#fizik"
    ],
    "plan": "2 Ocak · 18.30",
-   "voice": "Geçen sorunun cevabı: Sekiz delik!\nBardak ağzına kadar dolu, üstünde buz yüzüyor. Buz eriyince su taşar mı?\nYanlış bilecek dediğin arkadaşına gönder!",
-   "video": "videos/ters-kose/ters_kose_15_v2.mp4",
+   "voice": "Geçen sorunun cevabı: Sekiz delik!\nBardak ağzına kadar dolu, üstünde buz yüzüyor. Buz eriyince su taşar mı?\nCevap bir sonraki bölümde. Kaçırmamak için abone ol!",
+   "video": "videos/ters-kose/ters_kose_15_v3.mp4",
    "img": "thumbs/ters-kose/ters_kose_15_kapak_v2.jpg",
    "answer": "Taşmaz",
    "answer_note": "Buz eriyince, zaten kapladığı yer kadar su olur.",
@@ -1603,8 +1603,8 @@
     "#yazıtura"
    ],
    "plan": "4 Ocak · 18.30",
-   "voice": "Geçen sorunun cevabı: Taşmaz!\nHilesiz para beş kez üst üste yazı geldi. Altıncıda tura gelme ihtimali yüzde kaç?\nBilemez dediğin arkadaşına gönder!",
-   "video": "videos/ters-kose/ters_kose_16_v2.mp4",
+   "voice": "Geçen sorunun cevabı: Taşmaz!\nHilesiz para beş kez üst üste yazı geldi. Altıncıda tura gelme ihtimali yüzde kaç?\nCevap bir sonraki bölümde. Kaçırmamak için abone ol!",
+   "video": "videos/ters-kose/ters_kose_16_v3.mp4",
    "img": "thumbs/ters-kose/ters_kose_16_kapak_v2.jpg",
    "answer": "%50",
    "answer_note": "Para, önceki atışları hatırlamaz.",
@@ -1638,8 +1638,8 @@
     "#alarm"
    ],
    "plan": "5 Ocak · 18.30",
-   "voice": "Geçen sorunun cevabı: Yüzde elli!\nAkşam sekizde yattın. Akrepli çalar saati sabah dokuza kurdun. Saat kaç saat sonra çalar?\nYanlış bilecek dediğin arkadaşına gönder!",
-   "video": "videos/ters-kose/ters_kose_17_v2.mp4",
+   "voice": "Geçen sorunun cevabı: Yüzde elli!\nAkşam sekizde yattın. Akrepli çalar saati sabah dokuza kurdun. Saat kaç saat sonra çalar?\nCevap bir sonraki bölümde. Kaçırmamak için abone ol!",
+   "video": "videos/ters-kose/ters_kose_17_v3.mp4",
    "img": "thumbs/ters-kose/ters_kose_17_kapak_v2.jpg",
    "answer": "1 saat sonra",
    "answer_note": "Akrepli saat sabahı akşamdan ayıramaz, akşam 9'da çalar.",
@@ -1673,8 +1673,8 @@
     "#tost"
    ],
    "plan": "7 Ocak · 18.30",
-   "voice": "Geçen sorunun cevabı: Bir saat sonra!\nTavaya iki tost sığıyor. Her yüzü bir dakikada pişiyor. Üç tost en az kaç dakikada pişer?\nBilemez dediğin arkadaşına gönder!",
-   "video": "videos/ters-kose/ters_kose_18_v2.mp4",
+   "voice": "Geçen sorunun cevabı: Bir saat sonra!\nTavaya iki tost sığıyor. Her yüzü bir dakikada pişiyor. Üç tost en az kaç dakikada pişer?\nCevap bir sonraki bölümde. Kaçırmamak için abone ol!",
+   "video": "videos/ters-kose/ters_kose_18_v3.mp4",
    "img": "thumbs/ters-kose/ters_kose_18_kapak_v2.jpg",
    "answer": "3 dakika",
    "answer_note": "1 ve 2'nin ilk yüzü; 1'in arkası ile 3'ün önü; 2'nin arkası ile 3'ün arkası.",
@@ -1708,8 +1708,8 @@
     "#olasılık"
    ],
    "plan": "8 Ocak · 18.30",
-   "voice": "Geçen sorunun cevabı: Üç dakika!\nÇekmecede on siyah, on beyaz çorap var. Işık kapalı. Aynı renk bir çift garanti olsun diye en az kaç çorap çekersin?\nYanlış bilecek dediğin arkadaşına gönder!",
-   "video": "videos/ters-kose/ters_kose_19_v2.mp4",
+   "voice": "Geçen sorunun cevabı: Üç dakika!\nÇekmecede on siyah, on beyaz çorap var. Işık kapalı. Aynı renk bir çift garanti olsun diye en az kaç çorap çekersin?\nCevap final bölümünde. Kaçırmamak için abone ol!",
+   "video": "videos/ters-kose/ters_kose_19_v3.mp4",
    "img": "thumbs/ters-kose/ters_kose_19_kapak_v2.jpg",
    "answer": "3",
    "answer_note": "İki renk var: ilk ikisi farklı çıksa bile üçüncü mutlaka biriyle eşleşir.",
