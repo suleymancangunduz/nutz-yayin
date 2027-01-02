@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T09:45:55Z",
+ "updated": "2027-01-02T09:53:16Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -1974,6 +1974,42 @@
    "question": "Aynı yükseklikten bir top yana fırlatılıyor, diğeri sadece bırakılıyor. Hangisi yere önce düşer? 5 saniye düşün, sonra animasyonla cevabı gör: yana doğru hız düşüşü değiştirmez!",
    "answer_copy": "✅ Cevap: Aynı anda\nYana doğru hız düşüşü değiştirmez; yerçekimi ikisini de aynı şekilde aşağı çeker.",
    "published": true
+  },
+  {
+   "cat": "formulsuz-fizik",
+   "n": 2,
+   "title": "Araba fren yaptı, balon nereye gitti? 🎈 | Formülsüz Fizik #2 #bilim #fizik",
+   "desc": "Araba aniden fren yapınca herkes öne savrulur. Peki helyum dolu uçan balon ne tarafa gider?\nEylemsizlik ve kaldırma kuvveti, formülsüz: yalnızca animasyonla.\n\nCevabını geri sayım bitmeden seç, sonra izle.\n\nCamlar kapalıyken arabanın içi havayla doludur ve hava helyumdan ağırdır. Gerisi videoda.\n\nİlk tahminin neydi? Dürüstçe yoruma yaz 👇\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#formülsüzfizik #ilginçbilgiler #bunubiliyormuydunuz #eylemsizlik #nutzdevgames",
+   "tags": "bilim, fizik, formülsüz fizik, ilginç bilgiler, bunu biliyor muydunuz, fizik sorusu, eylemsizlik, helyum balon, uçan balon, arabada balon deneyi, kaldırma kuvveti, eğlenceli bilim, fizik deneyi, tyt fizik, nutz dev games",
+   "insta": "İlk tahminin neydi: yerinde mi, arkaya mı? Dürüstçe yoruma yaz 🎈\n\nAraba fren yapınca sen öne savruluyorsun ama helyum dolu balon başka bir şey yapıyor. Eylemsizlik konusunu okulda formülüyle görmüştük, burada formül yok. Bu fizik sorusunda geri sayım bitmeden kararını ver.\n\nFormülsüz Fizik, 2. bölüm\n\n#bilim #fizik #keşfet #keşfetteyiz #viral",
+   "tiktok": "Yerinde mi kaldı, arkaya mı kaçtı? Geri sayım bitmeden yaz, sonradan değiştirmek yok 🎈\nHerkes öne savruldu, balon bildiğini okudu.\n\n#bilim #fizik #keşfet #fyp #keşfetteyizzz",
+   "yt_h": [
+    "#bilim",
+    "#fizik"
+   ],
+   "ig_h": [
+    "#bilim",
+    "#fizik",
+    "#keşfet",
+    "#keşfetteyiz",
+    "#viral"
+   ],
+   "tk_h": [
+    "#bilim",
+    "#fizik",
+    "#keşfet",
+    "#fyp",
+    "#keşfetteyizzz"
+   ],
+   "plan": "9 Ocak Cmt · 12.00",
+   "voice": "Araba frene bastı! Herkes öne savruldu... balon hariç!\nPeki, helyum dolu balon ne yaptı? Yerinde mi kaldı, arkaya mı kaçtı? Üç! İki! Bir!\nArkaya kaçtı!\nÇünkü arabanın içi, hava dolu! Fren yapınca, hava da öne yığılır! Hava, helyumdan ağır! Öne yığılan hava, hafif balonu arkaya iter!\nGaza basınca, tam tersi! Sen koltuğa yapışırsın... balon öne gider!\nFormül yok... sadece hava!",
+   "dur": 32.6,
+   "video": "videos/formulsuz-fizik/formulsuz_fizik_2.mp4",
+   "img": "thumbs/formulsuz-fizik/formulsuz_fizik_2_kapak.jpg",
+   "answer": "Arkaya kaçtı",
+   "answer_note": "Fren yapınca arabanın içindeki hava öne yığılır. Hava helyumdan ağır olduğu için hafif balonu arkaya iter.",
+   "question": "Araba aniden fren yapıyor, herkes öne savruluyor. Helyum dolu balon ne yapar: yerinde mi kalır, arkaya mı kaçar?",
+   "answer_copy": "✅ Cevap: Arkaya kaçtı\nFren yapınca arabanın içindeki hava öne yığılır. Hava helyumdan ağır olduğu için hafif balonu arkaya iter."
   },
   {
    "cat": "bilimin-hikayesi",
