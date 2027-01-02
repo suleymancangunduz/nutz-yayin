@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T10:12:14Z",
+ "updated": "2027-01-02T10:15:36Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -3216,6 +3216,38 @@
    "video": "videos/ozel-gunler/yeni_yil_2027.mp4",
    "img": "thumbs/ozel-gunler/yeni_yil_2027.jpg",
    "published": true
+  },
+  {
+   "cat": "oyun-tanitim",
+   "n": 1,
+   "title": "6 harf, 5 saniye: eksik kelimeyi bulabilir misin? 🌉 #kelimeoyunu #bulmaca",
+   "desc": "Türkçe kelime oyunu Kelime Köprüsü: harfleri birleştir, kelimeyi bul, köprüyü kur.\n📲 Google Play'de ara: Kelime Köprüsü (ücretsiz)\nhttps://play.google.com/store/apps/details?id=com.kelimekoprusu.app\n\nVideodaki harfler oyunun 7. bölümünden. Eksik kelimeyi orada tamamla, adam karşıya geçsin.\n\n• İnternetsiz oynanır\n• Sınırsız bölüm, her 10 bölümde bir süreli boss\n• Günlük Meydan Okuma, Zaman Yarışı ve Hayatta Kalma modları\n\nOyun ücretsizdir, reklam içerir. Android içindir.\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#kelimebulmaca #mobiloyun #zekaoyunu #yerlioyun #nutzdevgames",
+   "tags": "kelime oyunu, bulmaca, kelime köprüsü, kelime bulmaca, türkçe kelime oyunu, kelime bulma oyunu, harf birleştirme oyunu, internetsiz oyun, ücretsiz oyun, mobil oyun, android oyun, zeka oyunu, yerli oyun, nutz dev games",
+   "insta": "Eksik kelime oyunun 7. bölümünde. Google Play'e Kelime Köprüsü yaz, ücretsiz indir 📲\n\nHarfleri birleştiriyorsun, her doğru kelime köprüye bir tahta koyuyor. Yanlış kelimede canın gidiyor.\n\nTürkçe kelime oyunu sevenler için internetsiz oynanan, sınırsız bölümlü bir bulmaca. Bağlantı profilde.\n\n#kelimeoyunu #bulmaca #keşfet #mobiloyun #zekaoyunu",
+   "tiktok": "Eksik kelime oyunun 7. bölümünde 🌉 Google Play'de Kelime Köprüsü'nü ara, ücretsiz indir.\nİnternetsiz oynanan Türkçe kelime oyunu.\n\n#kelimeoyunu #bulmaca #keşfet #fyp #mobiloyun",
+   "yt_h": [
+    "#kelimeoyunu",
+    "#bulmaca"
+   ],
+   "ig_h": [
+    "#kelimeoyunu",
+    "#bulmaca",
+    "#keşfet",
+    "#mobiloyun",
+    "#zekaoyunu"
+   ],
+   "tk_h": [
+    "#kelimeoyunu",
+    "#bulmaca",
+    "#keşfet",
+    "#fyp",
+    "#mobiloyun"
+   ],
+   "plan": "Yayın günü sende",
+   "voice": "Bu adam karşıya geçemiyor! Çünkü tek bir kelime eksik.\nHarfleri birleştiriyorsun, her doğru kelime köprüye bir tahta koyuyor.\nYanlış kelimede ise canın gidiyor!\nŞimdi sıra sende. Altı harfin hepsini kullan. Beş saniyen var!\nCevap, oyunun yedinci bölümünde! Kelime Köprüsü'nü Google Play'den hemen indir. Ücretsiz, internetsiz de oynanıyor!",
+   "video": "videos/oyun-tanitim/kelime_koprusu_1.mp4",
+   "img": "thumbs/oyun-tanitim/kelime_koprusu_1_kapak.jpg",
+   "dur": 28.8
   }
  ],
  "schedule": {
