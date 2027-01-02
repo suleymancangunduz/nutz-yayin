@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T09:31:34Z",
+ "updated": "2027-01-02T09:34:09Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -3047,7 +3047,8 @@
    "voice": "İki bin yirmi altının son gecesi. Güldüğün her gün için bir ışık yak. Yanında kalan herkes için, bir tane daha.\nÜç! İki! Bir!\nMutlu yıllar! Hoş geldin iki bin yirmi yedi!\nBunu yeni yılda da yanında olsun istediğin kişiye gönder.\nBu yıl, birinin ışığı ol. Seninki de hiç sönmesin. Herkese mutlu yıllar!",
    "dur": 27.7,
    "video": "videos/ozel-gunler/yeni_yil_2027.mp4",
-   "img": "thumbs/ozel-gunler/yeni_yil_2027.jpg"
+   "img": "thumbs/ozel-gunler/yeni_yil_2027.jpg",
+   "published": true
   }
  ],
  "schedule": {
