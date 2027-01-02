@@ -1,6 +1,6 @@
 {
  "version": 1,
- "updated": "2027-01-02T09:34:09Z",
+ "updated": "2027-01-02T09:45:55Z",
  "categories": [
   {
    "id": "zeka-sorulari",
@@ -3016,6 +3016,38 @@
    "voice": "Bir RAM yuvası doluyken, 34 FPS! İkisi doluyken, 58! Sır, RAM yuvasında! Gel, mutfağa bakalım!\nİşlemci aşçı, RAM çırak! Malzemeyi, aşçıya o taşır. Tek çırak, tek kapı... Aşçı, eli boş bekliyor!\nİki çırak, iki kapı! Malzeme, iki koldan birden geliyor! Buna, çift kanal denir!\nAma dikkat! Bu büyük fark, dahili grafikte! Çünkü o, kendi belleği yerine RAM'i kullanır. Ayrı ekran kartın varsa, fark küçülür... bazen hiç görünmez!\nBir de, doğru yuva var! Çoğu anakartta, işlemciden sayınca, ikinci ve dördüncü yuva!\nYanlış kapıda... iki çırak bile, tek çırak gibi çalışır!",
    "video": "videos/kasanin-icinde/kasanin_icinde_3.mp4",
    "img": "thumbs/kasanin-icinde/kasanin_icinde_3_kapak.jpg"
+  },
+  {
+   "cat": "kasanin-icinde",
+   "n": 4,
+   "title": "Oyun 10 dakika sonra neden kasıyor? 🔥 | Kasanın İçinde #4 #bilgisayar #fps",
+   "desc": "Oyun bir süre sonra neden kasıyor, FPS neden düşüyor? Sebep işlemci ısınması (thermal throttling) olabilir.\nİşlemci çok ısınınca kendini korumak için bilerek yavaşlar. Yine mutfak örneğiyle anlatıyoruz 👨‍🍳\n\nMutfağı ısıtan üç şey:\n1️⃣ Tozla tıkanmış fan ve havalandırma\n2️⃣ Kurumuş termal macun\n3️⃣ Duvara yapışık kasa, sıcak hava çıkamaz\n\nOyun oynarken işlemci sıcaklığına bak. Sınır modele göre değişir, çoğu işlemcide 95-100 °C arasındadır. Videodaki FPS ve sıcaklık değerleri örnektir. FPS düşüşünün tek sebebi ısınma değildir, ekran kartı da ısınınca yavaşlayabilir.\n\nOyunda işlemcin kaç derece? Yoruma yaz 👇\n\n🎮 Oyunlarımız: nutzdev.com\n▶️ YouTube: youtube.com/@NutzDevGames\n📸 Instagram: instagram.com/nutzdev\n🎵 TikTok: tiktok.com/@nutz.devgames\n\n#teknoloji #işlemci #pctoplama #termalmacun #nutzdevgames",
+   "tags": "bilgisayar, fps, teknoloji, pc toplama, kasanın içinde, oyun neden kasıyor, fps düşmesi, fps drop, işlemci ısınması, işlemci sıcaklığı, thermal throttling, termal macun, kasa temizliği, oyun kasma sorunu, nutz dev games",
+   "insta": "Oyunda işlemcin kaç derece? Sayıyı yoruma yaz 🔥\n\nOyun bir süre sonra kasıyorsa sebep işlemci ısınması olabilir. İşlemci çok ısınınca kendini korumak için yavaşlar, FPS de düşer. Tozlu fan, kurumuş termal macun ve duvara yapışık kasa bakman gereken ilk üç yer.\n\nKasanın İçinde, 4. bölüm\n\n#bilgisayar #fps #keşfet #keşfetteyiz #viral",
+   "tiktok": "Kasanı en son ne zaman temizledin? Dürüst ol 🔥\nOyun 10 dakika sonra kasıyorsa işlemcin sıcaktan yavaşlıyor olabilir.\n\n#bilgisayar #fps #keşfet #fyp #keşfetteyizzz",
+   "yt_h": [
+    "#bilgisayar",
+    "#fps"
+   ],
+   "ig_h": [
+    "#bilgisayar",
+    "#fps",
+    "#keşfet",
+    "#keşfetteyiz",
+    "#viral"
+   ],
+   "tk_h": [
+    "#bilgisayar",
+    "#fps",
+    "#keşfet",
+    "#fyp",
+    "#keşfetteyizzz"
+   ],
+   "plan": "Yayın günü sende",
+   "dur": 45.7,
+   "voice": "Oyun on dakika yağ gibi aktı! Sonra, FPS çakıldı! Ama kimse, hiçbir şeye dokunmadı! Gel, mutfağa bakalım!\nİşlemci aşçı, ocağın başında! Oyun uzadıkça, mutfak ısınıyor! Altmış derece... seksen... doksan beş!\nAşçı, bayılmamak için bilerek yavaşlıyor! Tabaklar azalıyor, FPS düşüyor! Yani bozulmadı... kendini koruyor!\nPeki mutfak, neden bu kadar sıcak? Bir! Havalandırma, tozla tıkanmış! İki! Termal macun kurumuş! Üç! Kasa duvara yapışık, sıcak hava çıkamıyor!\nOyun oynarken, işlemci sıcaklığına bak! Doksanları gösteriyorsa... aşçıya önce, temiz hava lazım!",
+   "video": "videos/kasanin-icinde/kasanin_icinde_4.mp4",
+   "img": "thumbs/kasanin-icinde/kasanin_icinde_4_kapak.jpg"
   },
   {
    "cat": "ozel-gunler",

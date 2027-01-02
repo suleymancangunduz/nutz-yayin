@@ -1,0 +1,162 @@
+<!doctype html><meta charset=utf-8><style>
+@font-face{font-family:B;font-weight:800;src:url(node_modules/@fontsource/baloo-2/files/baloo-2-latin-ext-800-normal.woff2);unicode-range:U+100-130,U+132-2AF,U+2B0-2FF}
+@font-face{font-family:B;font-weight:800;src:url(node_modules/@fontsource/baloo-2/files/baloo-2-latin-800-normal.woff2);unicode-range:U+0-FF,U+131,U+2000-206F,U+2122}
+*{margin:0}body{width:1080px;height:1920px;overflow:hidden;background:#155a52}svg{display:block}</style><div id=r></div><script>
+const INK='#13262b',CR='#fdf0dc',C2='#f0e0c0',YE='#fdd065',GO='#dba73a',RE='#ee4a3f',MI='#90dcb7',TE='#20786e',BL='#8fabbe',BR='#7a4a28',PU='#c3b1ec';
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),P=(t,a,d=.3)=>cl((t-a)/d),eo=x=>1-(1-x)**3,io=x=>x<.5?4*x**3:1-(-2*x+2)**3/2,
+bk=x=>x<=0?0:x>=1?1:1+2.4*(x-1)**3+1.4*(x-1)**2,L=(a,b,x)=>a+(b-a)*x,sin=Math.sin,cos=Math.cos,PI=Math.PI;
+const hx=h=>[1,3,5].map(i=>parseInt(h.slice(i,i+2),16)),mix=(a,b,x)=>{a=hx(a);b=hx(b);return'#'+a.map((v,i)=>Math.round(L(v,b[i],cl(x))).toString(16).padStart(2,'0')).join('')};
+const rnd=i=>{let x=sin(i*127.1+3.7)*43758.5;return x-Math.floor(x)};
+const R=(x,y,w,h,r,f,sw=10,s=INK)=>`<rect x="${x}" y="${y}" width="${w}" height="${h}" rx="${r}" fill="${f}" ${sw?`stroke="${s}" stroke-width="${sw}"`:''}/>`;
+const O=(x,y,r,f,sw=10,s=INK)=>`<circle cx="${x}" cy="${y}" r="${r}" fill="${f}" ${sw?`stroke="${s}" stroke-width="${sw}"`:''}/>`;
+const D=(d,f='none',sw=10,s=INK,x='')=>`<path d="${d}" fill="${f}" stroke="${s}" stroke-width="${sw}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+const G=(c,x=0,y=0,s=1,r=0,o=1)=>o<=0?'':`<g transform="translate(${x} ${y}) rotate(${r}) scale(${s})" opacity="${o}">${c}</g>`;
+const T=(x,y,t,z,f=INK,a='middle',ol=0)=>`<text x="${x}" y="${y}" font-family="B" font-weight="800" font-size="${z}" text-anchor="${a}" fill="${f}" ${ol?`stroke="${INK}" stroke-width="${ol}" stroke-linejoin="round" paint-order="stroke"`:''}>${t}</text>`;
+const tag=(t,w,f,z=58,c=INK)=>R(-w/2+5,-z*.72+9,w,z*1.5,14,INK,10)+R(-w/2,-z*.72,w,z*1.5,14,f,10)+T(0,z*.38,t,z,c);
+const pop=(t,a,x,y,c,r=0,s=1)=>{let k=bk(P(t,a,.28));return k>0?G(c,x,y,k*s,r):''};
+// zeminler
+function sun(a,b,t,cx=540,cy=800){let s=`<rect width="1080" height="1920" fill="${a}"/>`;for(let i=0;i<14;i++){let q=i*PI/7+t*.05,w=PI/14;s+=`<path d="M${cx} ${cy}L${cx+2300*cos(q)} ${cy+2300*sin(q)}L${cx+2300*cos(q+w)} ${cy+2300*sin(q+w)}Z" fill="${b}"/>`}return s}
+function wall(h){let a=mix('#154d4b','#7a2a22',h),b=mix('#1d5f5b','#97392c',h),s=`<rect x="-200" y="-100" width="1500" height="1400" fill="${a}"/>`;
+ for(let r=0;r<12;r++){s+=`<path d="M-200 ${r*112}H1300" stroke="${b}" stroke-width="7"/>`;for(let c=-1;c<7;c++){let x=c*230+(r%2?115:0);s+=`<path d="M${x} ${r*112}V${r*112+112}" stroke="${b}" stroke-width="7"/>`}}
+ s+=`<rect x="-200" y="1190" width="1500" height="900" fill="${mix('#0c3232','#3d1817',h)}"/><path d="M-200 1190H1300" stroke="${INK}" stroke-width="12"/>`;
+ let g=mix('#6d6a35','#a8622c',h);for(let i=0;i<6;i++){let y=1262+i*72,x=560+((i*210)%520)-100;s+=`<path d="M-200 ${y+28}H${x}L${x+40} ${y}H1300" fill="none" stroke="${g}" stroke-width="7"/>`+O(x,y+28,13,GO,0)}return s}
+const lamp=()=>`<path d="M210 290L-60 1190H520Z" fill="#fdd065" opacity=".2"/><path d="M235 -50V265" stroke="${INK}" stroke-width="14"/><path d="M185 262H285L312 300H158Z" fill="${RE}"/>`;
+// yüz
+function eyes(x1,x2,y,r,lx,ly,bl,half=0){if(bl)return D(`M${x1-r} ${y}q${r} ${r*.7} ${2*r} 0M${x2-r} ${y}q${r} ${r*.7} ${2*r} 0`);
+ let e=x=>O(x,y,r,'#fff',9)+O(x+lx*r*.38,y+ly*r*.38,r*.46,INK,0)+O(x+lx*r*.38-r*.14,y+ly*r*.38-r*.18,r*.15,'#fff',0)+(half?`<path d="M${x-r-2} ${y}A${r} ${r} 0 0 1 ${x+r+2} ${y}Z" fill="${half}" stroke="${INK}" stroke-width="9"/>`:'');return e(x1)+e(x2)}
+const drop=(x,y,s,o=1)=>G(`<path d="M0 -16C12 2 12 16 0 16S-12 2 0 -16Z" fill="#9fd8ee" stroke="${INK}" stroke-width="5"/>`,x,y,s,0,o);
+// aşçı: gövde 360, alt orta (0,0)
+function chef(t,o={}){let h=o.heat||0,m=o.mood||'ok',bl=(t%2.9)<.1,f=mix('#fef5e3','#f58a68',h*.85),f2=mix(C2,'#e0654a',h*.85),s='';
+ for(let i=0;i<5;i++)s+=R(-212,-300+i*64,36,34,8,GO,8)+R(176,-300+i*64,36,34,8,GO,8);
+ s+=R(-180,-352,360,352,40,f2,12)+R(-150,-330,300,330,28,f,0);
+ s+=`<path d="M-174 -84H-52L0 -26L52 -84H174V-34Q174 -6 146 -6H-146Q-174 -6 -174 -34Z" fill="${YE}"/>`+D('M-174 -84H-52L0 -26L52 -84H174')+R(-180,-352,360,352,40,'none',12);
+ let sag=m=='yorgun'?1:0,br=m=='kaygı'||m=='yorgun';
+ s+=br?D('M-118 -282L-34 -306M118 -282L34 -306','none',13):D('M-118 -300H-32M118 -300H32','none',13);
+ s+=eyes(-68,68,-212,44,o.lx||0,o.ly||0,m=='mutlu'||bl,sag?f:0)+O(0,-170,18,'#f4b393',8);
+ s+=D('M0 -150C-30 -180 -80 -170 -128 -176C-122 -120 -60 -108 0 -140C60 -108 122 -120 128 -176C80 -170 30 -180 0 -150Z',BR,9);
+ if(m=='mutlu')s+=D('M-34 -116Q0 -70 34 -116Z','#6b1620',8);else if(m=='kaygı')s+=`<ellipse cx="0" cy="-102" rx="17" ry="${20+4*sin(t*14)}" fill="#6b1620" stroke="${INK}" stroke-width="8"/>`;else if(sag)s+=D('M-24 -98Q-12 -112 0 -98T24 -98','none',8);
+ let hr=(sag?-9:0)+sin(t*2)*1.2;
+ s+=G(`<path d="M-118 -8C-200 -10 -214 -112 -124 -124C-104 -210 104 -210 124 -124C214 -112 200 -10 118 -8Z" fill="${mix('#ffffff','#ffd9c8',h)}"/><path d="M-58 -96L-50 -36M58 -96L50 -36" stroke="#d9d2c4" stroke-width="10" stroke-linecap="round"/>`+R(-140,-30,280,94,14,mix('#ffffff','#ffe3d6',h),12),0,-404,1,hr);
+ let w=o.sweat||0;for(let i=0;i<6;i++){let q=(t*.9+rnd(i))%1,x=(i%2?1:-1)*(122+rnd(i+9)*60);if(i/6<w)s+=drop(x,-330+q*230,1.25,sin(q*PI))}
+ if(h>.55&&!o.nobuh)for(let i=0;i<3;i++){let q=(t*.7+i/3)%1;s+=D(`M${-70+i*70} ${-600-q*90}q22 -20 0 -42t0 -42`,'none',11,'#fff',`opacity="${sin(q*PI)*.65*h}"`)}
+ return s}
+function fanw(r,a,f='#6c8790',d='#34464e'){let s=O(0,0,r,d,10);for(let i=0;i<7;i++)s+=`<path transform="rotate(${a+i*360/7})" d="M0 0C${r*.1} ${-r*.35} ${r*.42} ${-r*.55} ${r*.2} ${-r*.82}C${-r*.1} ${-r*.9} ${-r*.22} ${-r*.45} 0 0Z" fill="${f}" stroke="${INK}" stroke-width="${r*.04}"/>`;return s+O(0,0,r*.2,CR,r*.07)}
+function gpu(t,o={}){let s='',st=o.step||0;
+ s+=`<ellipse cx="0" cy="4" rx="150" ry="16" fill="#000" opacity=".2"/>`+R(-82,-60,32,44,4,RE,9)+R(50,-60,32,44,4,RE,9)+R(-112,-34,86,36,16,YE,9)+R(26,-34,86,36,16,YE,9);
+ s+=D('M-150 -290L-205 -200L-165 -130','none',42)+D('M-150 -290L-205 -200L-165 -130','none',24,RE);
+ s+=D('M150 -290L215 -240L225 -300','none',42)+D('M150 -290L215 -240L225 -300','none',24,RE);
+ for(let i=0;i<3;i++)s+=R(-182,-400+i*52,30,34,6,GO,8);
+ s+=R(-155,-450,310,400,42,RE,12)+R(-128,-430,256,70,24,'#f86e60',0)+G(fanw(84,t*(o.spin||120)),0,-150);
+ if(o.eyes)s+=eyes(-58,58,-330,40,o.lx||0,o.ly||0,(t%2.3)<.1)+(o.sad?D('M-26 -256Q0 -276 26 -256','none',9):D('M-28 -266Q0 -246 28 -266','none',9));
+ else s+=`<path d="M-118 -366H118L108 -318Q100 -290 66 -290Q30 -290 20 -340H-20Q-30 -290 -66 -290Q-100 -290 -108 -318Z" fill="${INK}"/>`+D('M-84 -344L-70 -318M52 -344L66 -318','none',8,'#fff','opacity=".6"')+D('M-28 -262Q0 -240 28 -262','none',9);
+ return s}
+const plate=()=>`<ellipse cx="0" cy="20" rx="66" ry="17" fill="#fff" stroke="${INK}" stroke-width="8"/>`+G(R(-38,-54,76,64,8,'#fff',7)+`<rect x="-29" y="-45" width="58" height="46" fill="#9fd8ee"/><path d="M-29 1L-8 -26L6 -10L16 -20L29 1Z" fill="${TE}"/>`+O(14,-34,7,YE,0),0,0,1,-5);
+// gösterge: taban orta (0,0), r
+function gauge(v,r,t,num=1){let k=v/160,a=L(-172,-8,cl(k))+sin(t*31)*1.1,arc=(a0,a1,c)=>{let p=q=>[cos(q*PI/180)*r*.76,sin(q*PI/180)*r*.76-r*.1];let[x,y]=p(a0),[u,w]=p(a1);return`<path d="M${x} ${y}A${r*.76} ${r*.76} 0 0 1 ${u} ${w}" fill="none" stroke="${c}" stroke-width="${r*.17}"/>`};
+ return`<path d="M${-r} 0V${-r*.1}A${r} ${r} 0 0 1 ${r} ${-r*.1}V0Q${r} ${r*.1} ${r*.9} ${r*.1}H${-r*.9}Q${-r} ${r*.1} ${-r} 0Z" fill="${CR}" stroke="${INK}" stroke-width="12"/>`+arc(-176,-122,RE)+arc(-117,-63,YE)+arc(-58,-4,MI)+
+ G(`<path d="M0 ${-r*.05}L${r*.62} 0L0 ${r*.05}Z" fill="${INK}"/>`,0,-r*.1,1,a)+O(0,-r*.1,r*.07,INK,0)+(num?T(0,-r*.2,Math.round(v),r*.36,v<70?'#d8362c':'#16875a','middle',0).replace('fill=',`stroke="${CR}" stroke-width="${r*.06}" paint-order="stroke" fill=`)+T(0,r*.055,'FPS',r*.15):'')}
+// oyun ekranı: kendi çizimimiz, yarış pisti
+let uid=0;
+function game(w,h,d,hot=0){let id='g'+(uid++),s=`<clipPath id="${id}"><rect width="${w}" height="${h}" rx="18"/></clipPath><g clip-path="url(#${id})"><rect width="${w}" height="${h}" fill="${mix('#9fd8ee','#f5a083',hot)}"/>`+O(w*.8,h*.2,h*.1,YE,0);
+ for(let i=-1;i<7;i++){let x=i*230-(d*40)%230;s+=`<path d="M${x} ${h*.66}L${x+130} ${h*.3}L${x+260} ${h*.66}Z" fill="#6fb39c"/>`}
+ for(let i=-1;i<7;i++){let x=i*190-(d*110)%190;s+=R(x+40,h*.55,14,50,3,BR,0)+O(x+47,h*.53,34,TE,0)}
+ s+=`<rect y="${h*.66}" width="${w}" height="${h}" fill="#3d525c"/><rect y="${h*.64}" width="${w}" height="12" fill="${CR}"/>`;
+ for(let i=-1;i<9;i++)s+=`<rect x="${i*150-(d*420)%150}" y="${h*.83}" width="84" height="12" rx="4" fill="${YE}"/>`;
+ let b=sin(d*17)*3;s+=G(R(-96,-58,192,46,18,RE,8)+`<path d="M-50 -58L-24 -98H36L66 -58Z" fill="${CR}" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/>`+G(O(0,0,24,INK,0)+O(0,0,10,CR,0)+`<path d="M-8 0H8" stroke="${INK}" stroke-width="5"/>`,-54,-10,1,d*700)+G(O(0,0,24,INK,0)+O(0,0,10,CR,0)+`<path d="M-8 0H8" stroke="${INK}" stroke-width="5"/>`,56,-10,1,d*700),w*.4,h*.82+b,h/430);
+ return s+'</g>'}
+function monitor(w,h,inner){return R(w/2-36,h,72,86,4,'#34464e',10)+R(w/2-130,h+76,260,32,14,'#34464e',10)+R(-26,-26,w+52,h+52,34,'#34464e',12)+inner+R(0,0,w,h,18,'none',8)}
+function thermo(v,t,h=620){let k=cl((v-30)/70),c=v>=90?RE:v>=75?'#f08a3a':MI,y0=-90,yt=y0-h;let s=R(-52,yt-50,104,h+90,52,CR,12)+O(0,0,98,CR,12)+O(0,0,98,CR,0)+`<rect x="-46" y="-120" width="92" height="70" fill="${CR}"/>`+O(0,0,70,c,0)+R(-24,y0-h*k,48,h*k+60,20,c,0);
+ for(let q=40;q<=100;q+=20)s+=`<path d="M62 ${y0-h*(q-30)/70}H92" stroke="${CR}" stroke-width="10" stroke-linecap="round"/>`+T(106,y0-h*(q-30)/70+17,q+'°',48,CR,'start',14);return s}
+const flame=(t,s,i)=>G(`<path d="M0 0C-44 -4 -46 -48 -20 -84C-16 -60 -4 -60 2 -112C34 -78 52 -6 0 0Z" fill="#f08a3a" stroke="${INK}" stroke-width="8" stroke-linejoin="round"/><path d="M0 -6C-20 -10 -18 -32 -4 -52C12 -34 20 -10 0 -6Z" fill="${YE}"/>`,0,0,s*(1+.14*sin(t*15+i*2.1)),5*sin(t*11+i));
+function kitchen(t,h,o={}){let s=wall(h)+lamp();let sh=h>.8?sin(t*40)*2.5*(h-.8)*5:0;
+ s+=G(chef(t,{heat:h*.9,...o.chef}),222+sh,1066+(o.sink||0)+sin(t*3)*3);
+ s+=R(-60,1290,620,0,0,TE,0)+R(-60,1130,650,270,10,TE,12)+R(-10,1182,250,180,14,'#1b675f',9)+R(270,1182,280,180,14,'#1b675f',9)+R(-60,1066,680,72,8,YE,12);
+ let fx=505;s+=R(fx-92,1040,184,28,8,'#34464e',9);let fs=.45+h*.75;for(let i=0;i<3;i++)s+=G(flame(t,fs,i),fx-52+i*52,1042);
+ s+=G(R(-98,-34,196,50,16,'#34464e',10)+D('M-96 -18L-176 -44','none',26)+D('M-96 -18L-176 -44','none',10,BR),fx,972+Math.abs(sin(t*6))*-8*(1-(o.slow||0)),1,sin(t*6)*2*(1-(o.slow||0)));
+ // kol
+ s+=D(`M330 1010L372 980`,'none',44)+D(`M318 1016L372 980`,'none',24,mix(C2,'#e0654a',h*.8));return s}
+const heat=(t,a)=>{let s='';for(let i=0;i<7;i++){let q=(t*.35+rnd(i))%1,x=60+i*165;s+=D(`M${x} ${1240-q*1000}q36 -40 0 -80t0 -80`,'none',14,'#ffb27a',`opacity="${sin(q*PI)*.35*a}"`)}return s};
+const dust=(x,y,r,t,i,face)=>{let s='';for(let k=0;k<7;k++){let q=k*PI*2/7;s+=O(x+cos(q)*r*.62,y+sin(q)*r*.5,r*.5,'#a8a396',7)}s+=O(x,y,r*.82,'#bdb8aa',0);if(face)s+=eyes(x-r*.3,x+r*.3,y-r*.05,r*.24,sin(t*2+i),.2,(t+i)%2<.1)+D(`M${x-r*.16} ${y+r*.34}q${r*.16} ${r*.16} ${r*.32} 0`,'none',7);return s};
+const arrow=(d,c,o=1,w=26)=>`<g opacity="${o}">`+D(d,'none',w+16,INK,`marker-end="url(#m0)"`)+D(d,'none',w,c)+'</g>';
+// sahneler
+function s1(t){let crash=3.62,d=t<crash?t:crash+Math.floor((t-crash)*3.2)/3.2*.5,fps=t<crash?144+sin(t*5)*3:L(144,41,eo(P(t,crash,.35)))+(t>4.1?sin(t*9)*3:0),bad=P(t,crash,.25);
+ let sh=(t>crash&&t<4.5)?(1-P(t,crash,.9))*22:0,m=Math.min(600,t/2.4*600);
+ let s=sun(mix('#124a46','#5d1f1e',bad),mix('#166058','#7d2a25',bad),t);
+ let c=G(gauge(fps,255,t),540,560,1+.12*sin(PI*P(t,crash,.4)));
+ let w=800,h=430;c+=G(monitor(w,h,game(w,h,d,bad*.55)+(bad&&(t*6%2<1)&&t<5?`<rect width="${w}" height="${h}" rx="18" fill="${RE}" opacity=".22"/>`:'')),140,665);
+ let mm=String(Math.floor(m/60)).padStart(2,'0')+':'+String(Math.floor(m%60)).padStart(2,'0');c+=G(tag(mm,210,t<2.4?CR:YE,58),290,735,1+.12*sin(PI*P(t,2.3,.3)));
+ // klavye, fare
+ let nb=t>4.6?1:0;let kb=R(200,1235,500,92,18,'#34464e',10);for(let i=0;i<9;i++)for(let j=0;j<2;j++)kb+=R(220+i*52,1250+j*33,40,24,6,'#6c8790',0);c+=kb+R(770,1228,84,108,40,CR,10)+D('M812 1232V1266','none',8);
+ c+=pop(t,6.1,540,1040,tag('DOKUNAN: 0',470,RE,76,CR),-4)+pop(t,4.75,130,640,T(0,0,'?',190,YE,'middle',26),-14+sin(t*5)*5)+pop(t,5.1,960,640,T(0,0,'?',190,YE,'middle',26),14+sin(t*5+1)*5);
+ let z=1+.05*t/8+2.6*io(P(t,7.95,.6))**2;
+ s+=`<g transform="translate(${540+sin(t*90)*sh} ${880+cos(t*77)*sh}) scale(${z}) translate(-540 -880)">${c}</g>`;
+ return s+note(t,'Değerler örnektir, her bilgisayarda farklı olur')}
+const note=(t,x)=>T(540,1640,x,33,'#cfe3dc');
+function s2(t){let v=t<13.36?L(45,56,P(t,8.6,4.7)):t<14.72?L(56,60,eo(P(t,13.36,.4))):t<15.64?L(60,80,eo(P(t,14.72,.5))):L(80,95,eo(P(t,15.64,.5))),h=cl((v-50)/45);
+ let hit=[13.36,14.72,15.9].reduce((a,q)=>a+(t>q?Math.exp(-(t-q)*7):0),0),z=1+.035*P(t,8.5,8)+.035*hit;
+ let c=kitchen(t,h,{chef:{mood:v>=75?'kaygı':'ok',lx:t>11&&t<12?1:.5,ly:v>70?0:.5,sweat:h*1.1}})+G(thermo(v,t,540),850,1130)+heat(t,h);
+ c+=pop(t,9.16,690,330,tag('İŞLEMCİ = AŞÇI',530,MI,62),3);
+ let n=t>15.9?'95°':t>14.72?'80°':t>13.36?'60°':'',q=t>15.9?15.9:t>14.72?14.72:13.36;
+ if(n)c+=pop(t,q,590,640,T(0,0,n,t>15.9?215:190,t>15.9?RE:t>14.72?'#f6a04d':MI,'middle',34),-5);
+ return `<g transform="translate(540 850) scale(${z}) translate(-540 -850)">${c}</g>`+(t>13.3?note(t,'Sınır modele göre değişir, çoğunda 95-100 °C'):'')}
+function s3(t){let sl=io(P(t,18.3,1)),f=L(144,41,io(P(t,20.3,1.7)))+sin(t*7)*2,prot=P(t,23.5,.5),h=.95-.25*prot;
+ let c=kitchen(t,h,{slow:sl*.9,sink:sl*14,chef:{mood:t<18.5?'kaygı':'yorgun',sweat:1,lx:sl,ly:.4}});
+ c+=G(gauge(f,190,t),820,520);
+ let bars='';for(let i=0;i<5;i++)bars+=R(-116+i*48,-30,38,64,8,i<Math.round(L(5,2,sl))?(sl>.5?RE:MI):'#34464e',7);
+ c+=G(R(-150,-92,300,148,18,CR,11)+T(0,-46,'AŞÇI HIZI',42)+bars,615,765,1,-2);
+ c+=G(gpu(t,{eyes:1,lx:-1,ly:t>19.5?0:.3,sad:t>19.6,spin:L(300,40,sl)}),830,1330,1.0);
+ for(const q of [16.7,17.05,17.45,17.95,18.7,20.1,21.9]){let du=L(.45,1,cl((q-17)/3)),k=(t-q)/du;if(k>0&&k<1)c+=G(plate(),L(520,1040,k),L(940,990,k)-190*sin(k*PI),1,k*12);}
+ c+=heat(t,h);
+ if(t>22.35)c+=pop(t,22.45,540,640,tag('BOZUK',380,'#b9c4c6',100)+D(`M-215 30L${L(-215,215,eo(P(t,22.95,.25)))} ${L(30,-20,eo(P(t,22.95,.25)))}`,'none',24,t>22.95?RE:'none'),-6).replace(/^<g/,`<g opacity="${1-P(t,23.4,.15)}"`);
+ c+=pop(t,23.52,540,640,`<path d="M0 -190C60 -150 110 -140 160 -140C160 20 110 120 0 180C-110 120 -160 20 -160 -140C-110 -140 -60 -150 0 -190Z" fill="${MI}" stroke="${INK}" stroke-width="14" stroke-linejoin="round"/>`+D('M-70 -10L-15 50L85 -65','none',42)+D('M-70 -10L-15 50L85 -65','none',24,'#fff')+G(tag('KORUMA MODU',560,YE,70),0,215));
+ return `<g transform="translate(540 850) scale(${1.02+.03*P(t,16.8,8)}) translate(-540 -850)">${c}</g>`}
+const badge=(n,t,a)=>pop(t,a,190,400,O(6,8,104,INK,0)+O(0,0,98,YE,12)+T(0,56,n,165),-8);
+function s4(t){ // 24.6-36
+ if(t<27.24){let h=.9;return sun('#6a231f','#8b3028',t)+G(chef(t,{heat:.8,mood:'kaygı',sweat:1,lx:sin(t*2.4),ly:-.3}),540+sin(t*38)*2,1300,1.5)+pop(t,24.95,170,560,T(0,0,'?',230,YE,'middle',30),-16+sin(t*5)*5)+pop(t,25.6,910,560,T(0,0,'?',230,YE,'middle',30),14+sin(t*5+2)*5)+heat(t,1)}
+ if(t<30.02){let s=sun('#124a46','#166058',t,540,850),f=io(P(t,28.6,.9));
+  s+=G(R(-330,-330,660,660,60,'#34464e',14)+G(fanw(285,-(t-27.2)*420*(1-f*.9)+0,'#8fabbe','#22343b')),540,860);for(const[a,b]of[[-1,-1],[1,-1],[-1,1],[1,1]])s+=O(540+a*285,860+b*285,18,'#6c8790',8);
+  const p=[[330,1060,110],[470,1115,95],[640,1100,120],[770,1000,100],[760,690,92],[330,720,100],[540,870,135],[420,900,80],[680,850,85],[560,650,90]];
+  p.forEach(([x,y,r],i)=>{let a=28.0+i*.14,k=bk(P(t,a,.35));if(k>0)s+=G(dust(0,0,r,t,i,[2,5,6].includes(i)),L(x+(x>540?400:-400),x,eo(P(t,a,.35))),y+sin(t*3+i)*4,k)});
+  return s+badge(1,t,27.28)+pop(t,28.85,600,420,tag('TOZ TIKAMIŞ',460,CR,70),3)}
+ if(t<32.6){let s=sun('#153d47','#1c525e',t,540,900),lift=eo(P(t,31.5,.3)),c='';
+  c+=G(R(-330,-60,660,70,14,'#b9c4c6',12)+Array.from({length:9},(_,i)=>R(-310+i*71,-340,46,290,8,'#8fabbe',10)).join('')+R(-120,-400,240,72,16,RE,12),540,800-lift*26+(t>31.5?sin(t*50)*2*(1-P(t,31.6,.6)):0));
+  let pc=mix('#d9dde0','#b59c78',P(t,31.1,.5));for(let i=0;i<8;i++){let x=270+i*68,f=P(t,31.6+rnd(i)*.5,.8),fall=i%2&&t>31.6?f*f:0;c+=G(`<path d="M0 0L${lift?60:68} ${lift*5}L${lift?55:68} 44L${lift*8} 48Z" fill="${pc}" stroke="${INK}" stroke-width="${lift?8:0}" stroke-linejoin="round"/>`,x+lift*4+fall*((i-4)*40),818+fall*560,1,fall*((i-4)*40))}
+  c+=G(R(-280,0,560,290,34,C2,14)+eyes(-90,90,110,52,0,-.9,0)+D('M-46 218Q0 178 46 218','none',12)+R(-340,250,680,70,14,GO,14)+drop(-210,80+((t*120)%90),1.8)+drop(215,70+((t*120+40)%90),1.8),540,880).replace(C2,mix(C2,'#f0694c',P(t,31.3,.8)));
+  for(let i=0;i<4;i++){let q=(t*.9+i/4)%1;c+=D(`M${330+i*140} ${880-q*46}v-22`,'none',16,RE,`opacity="${sin(q*PI)*lift}"`)}
+  return s+c+badge(2,t,30.12)+pop(t,31.55,620,1290,tag('MACUN KURUMUŞ',640,CR,68),-3)}
+ let s=sun('#124a46','#166058',t,420,850),k=eo(P(t,33.4,.35)),x=L(-60,118,k),hit=t>33.75?Math.exp(-(t-33.75)*9):0;
+ s+=`<rect x="800" y="0" width="400" height="1920" fill="#8c4a38"/>`;for(let r=0;r<18;r++){s+=`<path d="M800 ${r*110}H1080" stroke="#a8604b" stroke-width="8"/><path d="M${r%2?900:990} ${r*110}v110" stroke="#a8604b" stroke-width="8"/>`}s+=`<path d="M800 0V1920" stroke="${INK}" stroke-width="14"/>`;
+ let c=R(0,0,670,800,34,'#34464e',14)+R(46,50,578,560,22,TE,10)+G(R(-110,-110,220,220,24,GO,12)+R(-78,-78,156,156,16,C2,9)+eyes(-32,32,-10,24,.9,0,0)+D('M-20 44Q0 28 20 44','none',8),220,220)+G(R(-250,-60,500,120,20,RE,11)+G(fanw(46,t*300),-140,0)+G(fanw(46,t*300),0,0)+G(fanw(46,t*300),140,0),335,480)+T(335,722,'GÜÇ',58,'#6c8790')+R(70,800,110,30,8,INK,0)+R(490,800,110,30,8,INK,0);
+ s+=G(c,x+hit*6,500);
+ if(t>34.4)for(let i=0;i<3;i++){let y=620+i*180,q=((t-34.4)*1.1+i*.27)%1,e=q<.45?q/.45:1,b=cl((q-.45)/.45);s+=G(D(`M-90 0H0M-34 -34L0 0L-34 34`,'none',40)+D(`M-90 0H0M-34 -34L0 0L-34 34`,'none',22,RE),b?L(778,470,eo(b)):L(600,778,e),y+(b?b*70:0),1,b*200,1-cl((b-.6)/.4))}
+ return s+badge(3,t,32.7)+pop(t,34.0,660,410,tag('BOŞLUK YOK',450,CR,70),4)+`<rect x="0" y="0" width="1080" height="1920" fill="${RE}" opacity="${.2*P(t,34.4,1.4)}"/>`}
+function s5(t){if(t<40.12){let v=t<38.5?L(58,71,P(t,36.3,2.1)):L(71,93,eo(P(t,38.55,.8))),hot=P(t,38.9,.4);let s=sun(mix('#124a46','#5d1f1e',hot),mix('#166058','#7d2a25',hot),t),w=860,h=560;
+  let pc=v>=85?RE:v>=70?'#f08a3a':MI;
+  s+=G(monitor(w,h,game(w,h,hot?38.9+Math.floor((t-38.9)*4)/4*.5:t,hot*.5)),110,560);
+  s+=G(R(-262,-150,524,312,26,INK,0)+R(-270,-160,524,312,26,CR,12)+T(-8,-84,'İŞLEMCİ SICAKLIĞI',52)+T(-8,54,Math.round(v)+' °C',140,v>=85?'#d8362c':INK)+R(-230,84,444,40,18,'#dccfb3',8)+R(-230,84,444*cl(v/100),40,18,pc,8),540,800,bk(P(t,36.9,.3))*(1+.1*sin(PI*P(t,38.9,.35))),hot?sin(t*40)*1.2*(1-P(t,39.2,.6)):0);
+  s+=pop(t,39.15,800,1130,tag('ALARM!',330,RE,84,CR),-6);return s+note(t,'Sınır modele göre değişir, çoğunda 95-100 °C')}
+ let k=io(P(t,40.7,1.3)),h=L(.9,0,k),v=L(93,64,k),s=kitchen(t,h,{chef:{mood:t>41.2?'mutlu':'yorgun',sweat:1-k,lx:1,ly:-.3}});
+ s+=G(gauge(L(41,144,io(P(t,41.1,1.1)))+sin(t*6)*2,175,t),830,470)+G(tag(Math.round(v)+' °C',250,v>85?RE:v>72?'#f6a04d':MI,80),530,560,1,-4);
+ s+=G(R(-180,-180,360,360,40,'#34464e',14)+G(fanw(152,t*900*P(t,40.3,.5),MI,'#22343b')),870,770);
+ let on=P(t,40.6,.4);for(let i=0;i<9;i++){let q=(t*1.3+rnd(i))%1,y=640+i*36;s+=D(`M${700-q*640} ${y}q-40 ${-18} -80 0t-80 0`,'none',12,'#d9fff0',`opacity="${sin(q*PI)*on*.85}"`)}
+ for(let i=0;i<6;i++){let q=P(t,40.5+i*.08,.9);if(q>0&&q<1)s+=G(dust(0,0,40,t,i,0),L(880,-80,q),L(780,300+i*120,q)-120*sin(q*PI),1-.3*q)}
+ return s+pop(t,41.36,790,1060,tag('TEMİZ HAVA',450,YE,74),-3)}
+function s6(t){let k=eo(P(t,42.6,.35)),s=`<rect width="1080" height="1920" fill="#124a46"/><path d="M${L(1500,640,k)} -20L${L(1300,470,k)} 1940H1500V-20Z" fill="#8a2a26"/><path d="M${L(1500,640,k)} -20L${L(1300,470,k)} 1940" stroke="${CR}" stroke-width="12"/>`;
+ s+=pop(t,42.7,540,420,T(0,0,'SERİN AŞÇI,',124,CR,'middle',30))+pop(t,42.9,540,560,T(0,0,'YÜKSEK FPS.',124,YE,'middle',30));
+ s+=G(chef(t,{mood:'mutlu'}),290,1180+sin(t*6)*6,.88)+G(gpu(t,{spin:500}),800,1190+sin(t*6+2)*6,.92);
+ return s+pop(t,43.0,540,1370,tag('YouTube @NutzDevGames',700,CR,52))+pop(t,43.15,540,1480,tag('Instagram @nutzdev',580,CR,52))}
+// altyazı
+let W=[];const lines=[[0,3,],[3,6],[6,9],[9,11],[11,14],[14,17],[17,19],[19,21],[21,23],[23,25],[25,27],[27,28],[28,30],[30,33],[33,35],[35,37],[37,39],[39,41],[41,43],[43,45],[45,49],[49,50],[50,51],[51,53],[53,54],[54,57],[57,58],[58,61],[61,64],[64,66],[66,69],[69,71],[71,73],[73,76]];
+const show={'efpiyes':'FPS','Altmış':'60','seksen...':'80...','doksan':'95!','beş!':''};
+function cap(t,t0){let c=null;for(const[a,b]of lines)if(t>=W[a].start-.05)c=[a,b];if(!c||t0>42.55)return'';let s='';for(let i=c[0];i<c[1];i++){let x=show[W[i].text]??W[i].text;if(!x)continue;let on=t>=W[i].start-.03&&(i+1>=c[1]||t<W[i+1].start-.03);s+=`<tspan fill="${on?YE:CR}">${x}</tspan> `}
+ let k=.86+.14*bk(P(t,W[c[0]].start-.05,.16));return G(`<text text-anchor="middle" font-family="B" font-weight="800" font-size="78" stroke="${INK}" stroke-width="22" stroke-linejoin="round" paint-order="stroke">${s.trim()}</text>`,540,1500,k)}
+const wipe=(t,a,c1,c2)=>{let k=(t-a)/.5;if(k<0||k>1)return'';let x=L(-1700,1500,io(k));return`<path d="M${x-240} -20H${x+1260}L${x+1100} 1940H${x-400}Z" fill="${c1}"/><path d="M${x+1260} -20h70L${x+1170} 1940h-70Z" fill="${c2}"/>`};
+const brand=`<text x="48" y="110" font-family="Poppins" font-weight="700" font-size="52" fill="#e9f1f5">nutz<tspan fill="${YE}">?</tspan></text>`+G(R(-187,-25,378,56,10,INK,8)+R(-190,-30,378,54,10,CR,8)+T(0,10,'KASANIN İÇİNDE #4',35),540,172);
+let W0=[];function warp(t){let n=W.length,a=W.map(w=>w.start).concat(W[n-1].end),b=W0.map(w=>w.start).concat(W0[n-1].end);if(t>=a[n])return b[n]+t-a[n];let i=0;while(i<n-1&&t>=a[i+1])i++;return L(b[i],b[i+1],cl((t-a[i])/(a[i+1]-a[i])))}
+function draw(T0){let t=warp(T0);uid=0;let s=t<8.48?s1(t):t<16.84?s2(t):t<24.62?s3(t):t<36.02?s4(t):t<42.6?s5(t):s6(t);
+ s+=wipe(t,8.23,C2,GO)+wipe(t,24.37,RE,YE)+wipe(t,35.77,MI,TE);
+ r.innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${s}${brand}${cap(T0,t)}</svg>`}
+function kapak(){let t=1.2;uid=0;let s=sun('#6a231f','#94342a',0,540,1150)+pop(9,0,540,410,T(0,0,'AŞÇI',200,CR,'middle',40)+T(0,190,'YANIYOR!',200,YE,'middle',40),-3);
+ s+=G(chef(1.2,{heat:.95,mood:'kaygı',sweat:1,lx:.8,ly:.1,nobuh:1}),400,1580,1.42)+G(thermo(95,0,560),860,1440)+pop(9,0,880,1690,tag('95 °C',290,RE,104,CR),-5);
+ for(let i=0;i<5;i++)s+=G(flame(i,1.9,i),110+i*150,1650);r.innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${s}${brand}</svg>`}
+</script>
